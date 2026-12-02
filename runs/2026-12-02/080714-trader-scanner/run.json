@@ -1,0 +1,14 @@
+{
+ "skill": "trader-scanner",
+ "command": "python trader-scanner/scan.py orb --at 10:15",
+ "exit_code": 1,
+ "seconds": 0.1,
+ "started": "2026-12-02 08:07:14",
+ "time_zone": "New York",
+ "python": "3.13.18",
+ "changed_files": [],
+ "exit_code_meaning": "0 = the scan found something, 1 = it found nothing or could not run (the reason is printed)",
+ "stdout": "",
+ "stderr": "scan.py: --at 10:15 is later than now (8:07 AM ET).\n",
+ "github_run_id": "46888076526"
+}
