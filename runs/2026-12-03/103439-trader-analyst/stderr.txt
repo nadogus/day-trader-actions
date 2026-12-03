@@ -1,0 +1,16 @@
+facts: VIK: no quarterly revenue or net income in the XBRL facts
+facts: RETO: no quarterly revenue or net income in the XBRL facts
+facts: GMAB: no quarterly revenue or net income in the XBRL facts
+facts: GFI: no quarterly revenue or net income in the XBRL facts
+facts: EQNR: no quarterly revenue or net income in the XBRL facts
+facts: IBN: SEC has no data at https://data.sec.gov/api/xbrl/companyfacts/CIK0001103838.json (no XBRL filings for this CIK?)
+facts: ARQQ: no quarterly revenue or net income in the XBRL facts
+facts: HLN: no quarterly revenue or net income in the XBRL facts
+facts: JEM: no quarterly revenue or net income in the XBRL facts
+facts: GRFS: no quarterly revenue or net income in the XBRL facts
+facts: TME: no quarterly revenue or net income in the XBRL facts
+facts: YMM: no quarterly revenue or net income in the XBRL facts
+facts: CSIQ: no quarterly revenue or net income in the XBRL facts
+facts: TAC: no quarterly revenue or net income in the XBRL facts
+facts: AEG: no quarterly revenue or net income in the XBRL facts
+facts: EZGO: no quarterly revenue or net income in the XBRL facts
