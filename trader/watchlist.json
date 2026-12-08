@@ -1,2326 +1,1216 @@
 {
   "created_by": "trader-scanner",
-  "created_at": "2026-12-08T02:44:04Z",
-  "mode": "daily",
-  "as_of": "2026-12-07 close",
+  "created_at": "2026-12-08T04:26:11Z",
+  "mode": "orb",
+  "as_of": "2026-12-07 10:15 ET",
   "universe": 5910,
-  "scanned": 1417,
+  "scanned": 2163,
   "failed": 0,
+  "unconfirmed": 854,
   "source": "yahoo",
+  "or_minutes": 15,
+  "interval": "5m",
   "filters": {
     "min_price": 5.0,
-    "min_volume": 1000000
+    "min_volume": 0
   },
   "note": "A scan is a list of charts that match a rule, not a list of stocks to buy.",
   "hits": [
     {
-      "symbol": "META",
+      "symbol": "ANET",
       "setups": [
-        "breakout_20d"
+        "orb"
       ],
-      "price": 650.6,
-      "close_date": "2026-12-07",
-      "rsi": 55.4,
-      "volume": 15720058
+      "price": 190.49,
+      "at": "9:50 AM",
+      "bar_start": "09:45",
+      "bar_index": 3,
+      "or_high": 189.58,
+      "or_low": 186.32,
+      "pct_over": 0.48
     },
     {
-      "symbol": "MSFT",
+      "symbol": "ANT",
       "setups": [
-        "oversold_bounce"
+        "orb"
       ],
-      "price": 458.57,
-      "close_date": "2026-12-07",
-      "rsi": 32.4,
-      "volume": 21706517
-    },
-    {
-      "symbol": "GOOG",
-      "setups": [
-        "reclaim_ma20"
-      ],
-      "price": 283.98,
-      "close_date": "2026-12-07",
-      "rsi": 46.4,
-      "volume": 16650651
-    },
-    {
-      "symbol": "MSTR",
-      "setups": [
-        "oversold",
-        "oversold_bounce"
-      ],
-      "price": 65.07,
-      "close_date": "2026-12-07",
-      "rsi": 25.7,
-      "volume": 44285205
-    },
-    {
-      "symbol": "CSCO",
-      "setups": [
-        "breakout_20d"
-      ],
-      "price": 110.64,
-      "close_date": "2026-12-07",
-      "rsi": 63.8,
-      "volume": 24342508
-    },
-    {
-      "symbol": "MOD",
-      "setups": [
-        "breakout_20d"
-      ],
-      "price": 189.06,
-      "close_date": "2026-12-07",
-      "rsi": 71.0,
-      "volume": 9542491
-    },
-    {
-      "symbol": "MA",
-      "setups": [
-        "breakout_20d"
-      ],
-      "price": 674.55,
-      "close_date": "2026-12-07",
-      "rsi": 63.5,
-      "volume": 2614768
-    },
-    {
-      "symbol": "V",
-      "setups": [
-        "breakout_20d"
-      ],
-      "price": 433.56,
-      "close_date": "2026-12-07",
-      "rsi": 62.1,
-      "volume": 4022390
-    },
-    {
-      "symbol": "RBLX",
-      "setups": [
-        "breakout_20d"
-      ],
-      "price": 64.5,
-      "close_date": "2026-12-07",
-      "rsi": 71.9,
-      "volume": 23364426
-    },
-    {
-      "symbol": "COIN",
-      "setups": [
-        "oversold_bounce"
-      ],
-      "price": 98.55,
-      "close_date": "2026-12-07",
-      "rsi": 34.7,
-      "volume": 15261205
-    },
-    {
-      "symbol": "NOW",
-      "setups": [
-        "oversold"
-      ],
-      "price": 83.49,
-      "close_date": "2026-12-07",
-      "rsi": 24.5,
-      "volume": 17562315
-    },
-    {
-      "symbol": "DIS",
-      "setups": [
-        "breakout_20d"
-      ],
-      "price": 132.94,
-      "close_date": "2026-12-07",
-      "rsi": 74.7,
-      "volume": 9860967
-    },
-    {
-      "symbol": "VZ",
-      "setups": [
-        "breakout_20d"
-      ],
-      "price": 48.72,
-      "close_date": "2026-12-07",
-      "rsi": 65.5,
-      "volume": 24976423
-    },
-    {
-      "symbol": "CRM",
-      "setups": [
-        "oversold"
-      ],
-      "price": 180.21,
-      "close_date": "2026-12-07",
-      "rsi": 29.2,
-      "volume": 6750787
-    },
-    {
-      "symbol": "INSM",
-      "setups": [
-        "bull_flag"
-      ],
-      "price": 170.51,
-      "close_date": "2026-12-07",
-      "rsi": 82.4,
-      "volume": 7072440
-    },
-    {
-      "symbol": "REGN",
-      "setups": [
-        "breakout_20d"
-      ],
-      "price": 1035.23,
-      "close_date": "2026-12-07",
-      "rsi": 71.9,
-      "volume": 1140431
-    },
-    {
-      "symbol": "CMCSA",
-      "setups": [
-        "reclaim_ma20"
-      ],
-      "price": 25.16,
-      "close_date": "2026-12-07",
-      "rsi": 54.7,
-      "volume": 46050083
-    },
-    {
-      "symbol": "PG",
-      "setups": [
-        "breakout_20d"
-      ],
-      "price": 176.77,
-      "close_date": "2026-12-07",
-      "rsi": 70.8,
-      "volume": 6344675
-    },
-    {
-      "symbol": "S",
-      "setups": [
-        "breakout_20d"
-      ],
-      "price": 32.22,
-      "close_date": "2026-12-07",
-      "rsi": 76.7,
-      "volume": 32487693
-    },
-    {
-      "symbol": "COF",
-      "setups": [
-        "oversold_bounce"
-      ],
-      "price": 177.74,
-      "close_date": "2026-12-07",
-      "rsi": 30.9,
-      "volume": 4552433
-    },
-    {
-      "symbol": "ABNB",
-      "setups": [
-        "reclaim_ma20"
-      ],
-      "price": 184.18,
-      "close_date": "2026-12-07",
-      "rsi": 57.0,
-      "volume": 4028020
-    },
-    {
-      "symbol": "CHTR",
-      "setups": [
-        "breakout_20d"
-      ],
-      "price": 160.02,
-      "close_date": "2026-12-07",
-      "rsi": 69.5,
-      "volume": 4457750
-    },
-    {
-      "symbol": "TGT",
-      "setups": [
-        "breakout_20d"
-      ],
-      "price": 178.7,
-      "close_date": "2026-12-07",
-      "rsi": 68.0,
-      "volume": 3677584
-    },
-    {
-      "symbol": "ADP",
-      "setups": [
-        "breakout_20d"
-      ],
-      "price": 320.56,
-      "close_date": "2026-12-07",
-      "rsi": 64.8,
-      "volume": 1951426
-    },
-    {
-      "symbol": "WELL",
-      "setups": [
-        "breakout_20d"
-      ],
-      "price": 254.49,
-      "close_date": "2026-12-07",
-      "rsi": 64.1,
-      "volume": 2362499
-    },
-    {
-      "symbol": "BAH",
-      "setups": [
-        "breakout_20d"
-      ],
-      "price": 105.71,
-      "close_date": "2026-12-07",
-      "rsi": 81.2,
-      "volume": 5449806
-    },
-    {
-      "symbol": "ABT",
-      "setups": [
-        "reclaim_ma20"
-      ],
-      "price": 106.47,
-      "close_date": "2026-12-07",
-      "rsi": 51.7,
-      "volume": 5386224
-    },
-    {
-      "symbol": "CRCL",
-      "setups": [
-        "oversold",
-        "oversold_bounce"
-      ],
-      "price": 45.57,
-      "close_date": "2026-12-07",
-      "rsi": 29.2,
-      "volume": 12487033
-    },
-    {
-      "symbol": "SPGI",
-      "setups": [
-        "breakout_20d"
-      ],
-      "price": 475.33,
-      "close_date": "2026-12-07",
-      "rsi": 61.7,
-      "volume": 1156747
+      "price": 118.93,
+      "at": "9:50 AM",
+      "bar_start": "09:45",
+      "bar_index": 3,
+      "or_high": 118.82,
+      "or_low": 113.73,
+      "pct_over": 0.09
     },
     {
       "symbol": "AXON",
       "setups": [
-        "breakout_20d"
+        "orb"
       ],
-      "price": 380.47,
-      "close_date": "2026-12-07",
-      "rsi": 58.1,
-      "volume": 1386207
+      "price": 379.52,
+      "at": "9:50 AM",
+      "bar_start": "09:45",
+      "bar_index": 3,
+      "or_high": 378.42,
+      "or_low": 367.0,
+      "pct_over": 0.29
     },
     {
-      "symbol": "HLT",
+      "symbol": "CBOE",
       "setups": [
-        "reclaim_ma20"
+        "orb"
       ],
-      "price": 370.13,
-      "close_date": "2026-12-07",
-      "rsi": 56.4,
-      "volume": 1363901
+      "price": 381.07,
+      "at": "9:50 AM",
+      "bar_start": "09:45",
+      "bar_index": 3,
+      "or_high": 381.02,
+      "or_low": 373.88,
+      "pct_over": 0.01
     },
     {
-      "symbol": "BMNR",
+      "symbol": "CDE",
       "setups": [
-        "oversold"
+        "orb"
       ],
-      "price": 11.84,
-      "close_date": "2026-12-07",
-      "rsi": 29.1,
-      "volume": 40703049
+      "price": 13.38,
+      "at": "9:50 AM",
+      "bar_start": "09:45",
+      "bar_index": 3,
+      "or_high": 13.3,
+      "or_low": 13.05,
+      "pct_over": 0.6
     },
     {
-      "symbol": "TEAM",
+      "symbol": "CDNS",
       "setups": [
-        "oversold"
+        "orb"
       ],
-      "price": 133.37,
-      "close_date": "2026-12-07",
-      "rsi": 28.6,
-      "volume": 3434693
+      "price": 290.76,
+      "at": "9:50 AM",
+      "bar_start": "09:45",
+      "bar_index": 3,
+      "or_high": 290.41,
+      "or_low": 285.55,
+      "pct_over": 0.12
     },
     {
-      "symbol": "DG",
+      "symbol": "CHTR",
       "setups": [
-        "breakout_20d"
+        "orb"
       ],
-      "price": 139.56,
-      "close_date": "2026-12-07",
-      "rsi": 57.9,
-      "volume": 3277483
-    },
-    {
-      "symbol": "ZTS",
-      "setups": [
-        "reclaim_ma20"
-      ],
-      "price": 83.32,
-      "close_date": "2026-12-07",
-      "rsi": 56.1,
-      "volume": 5277886
-    },
-    {
-      "symbol": "EW",
-      "setups": [
-        "breakout_20d"
-      ],
-      "price": 107.88,
-      "close_date": "2026-12-07",
-      "rsi": 68.1,
-      "volume": 3763056
-    },
-    {
-      "symbol": "ALNY",
-      "setups": [
-        "breakout_20d"
-      ],
-      "price": 177.53,
-      "close_date": "2026-12-07",
-      "rsi": 53.9,
-      "volume": 2167476
-    },
-    {
-      "symbol": "SE",
-      "setups": [
-        "reclaim_ma20"
-      ],
-      "price": 70.66,
-      "close_date": "2026-12-07",
-      "rsi": 44.3,
-      "volume": 5375314
+      "price": 155.05,
+      "at": "9:50 AM",
+      "bar_start": "09:45",
+      "bar_index": 3,
+      "or_high": 154.49,
+      "or_low": 150.61,
+      "pct_over": 0.36
     },
     {
       "symbol": "CHYM",
       "setups": [
-        "breakout_20d"
+        "orb"
       ],
-      "price": 36.13,
-      "close_date": "2026-12-07",
-      "rsi": 69.8,
-      "volume": 10448069
+      "price": 35.81,
+      "at": "9:50 AM",
+      "bar_start": "09:45",
+      "bar_index": 3,
+      "or_high": 35.74,
+      "or_low": 35.32,
+      "pct_over": 0.18
     },
     {
-      "symbol": "SN",
+      "symbol": "CIEN",
       "setups": [
-        "breakout_20d"
+        "orb"
       ],
-      "price": 264.23,
-      "close_date": "2026-12-07",
-      "rsi": 76.0,
-      "volume": 1425613
+      "price": 267.89,
+      "at": "9:50 AM",
+      "bar_start": "09:45",
+      "bar_index": 3,
+      "or_high": 267.31,
+      "or_low": 259.71,
+      "pct_over": 0.22
     },
     {
-      "symbol": "BILL",
+      "symbol": "CNP",
       "setups": [
-        "bull_flag"
+        "orb"
       ],
-      "price": 61.59,
-      "close_date": "2026-12-07",
-      "rsi": 65.9,
-      "volume": 5930837
+      "price": 42.19,
+      "at": "9:50 AM",
+      "bar_start": "09:45",
+      "bar_index": 3,
+      "or_high": 42.15,
+      "or_low": 41.95,
+      "pct_over": 0.09
     },
     {
-      "symbol": "ROIV",
+      "symbol": "COHR",
       "setups": [
-        "bull_flag"
+        "orb"
       ],
-      "price": 45.93,
-      "close_date": "2026-12-07",
-      "rsi": 68.8,
-      "volume": 7510852
+      "price": 233.67,
+      "at": "9:50 AM",
+      "bar_start": "09:45",
+      "bar_index": 3,
+      "or_high": 231.19,
+      "or_low": 218.66,
+      "pct_over": 1.07
     },
     {
-      "symbol": "U",
+      "symbol": "DHR",
       "setups": [
-        "reclaim_ma20"
+        "orb"
       ],
-      "price": 50.45,
-      "close_date": "2026-12-07",
-      "rsi": 55.7,
-      "volume": 6529169
+      "price": 233.48,
+      "at": "9:50 AM",
+      "bar_start": "09:45",
+      "bar_index": 3,
+      "or_high": 232.81,
+      "or_low": 230.79,
+      "pct_over": 0.29
     },
     {
-      "symbol": "FIVE",
+      "symbol": "DOCU",
       "setups": [
-        "oversold"
+        "orb"
       ],
-      "price": 192.53,
-      "close_date": "2026-12-07",
-      "rsi": 29.8,
-      "volume": 1704690
+      "price": 92.85,
+      "at": "9:50 AM",
+      "bar_start": "09:45",
+      "bar_index": 3,
+      "or_high": 92.49,
+      "or_low": 88.29,
+      "pct_over": 0.39
+    },
+    {
+      "symbol": "DVN",
+      "setups": [
+        "orb"
+      ],
+      "price": 44.13,
+      "at": "9:50 AM",
+      "bar_start": "09:45",
+      "bar_index": 3,
+      "or_high": 44.08,
+      "or_low": 43.74,
+      "pct_over": 0.11
+    },
+    {
+      "symbol": "DXCM",
+      "setups": [
+        "orb"
+      ],
+      "price": 74.72,
+      "at": "9:50 AM",
+      "bar_start": "09:45",
+      "bar_index": 3,
+      "or_high": 73.71,
+      "or_low": 70.66,
+      "pct_over": 1.37
+    },
+    {
+      "symbol": "EQIX",
+      "setups": [
+        "orb"
+      ],
+      "price": 1018.18,
+      "at": "9:50 AM",
+      "bar_start": "09:45",
+      "bar_index": 3,
+      "or_high": 1014.0,
+      "or_low": 1002.5,
+      "pct_over": 0.41
+    },
+    {
+      "symbol": "EQT",
+      "setups": [
+        "orb"
+      ],
+      "price": 50.21,
+      "at": "9:50 AM",
+      "bar_start": "09:45",
+      "bar_index": 3,
+      "or_high": 50.09,
+      "or_low": 49.78,
+      "pct_over": 0.24
+    },
+    {
+      "symbol": "GLW",
+      "setups": [
+        "orb"
+      ],
+      "price": 107.1,
+      "at": "9:50 AM",
+      "bar_start": "09:45",
+      "bar_index": 3,
+      "or_high": 107.02,
+      "or_low": 104.64,
+      "pct_over": 0.07
+    },
+    {
+      "symbol": "HPQ",
+      "setups": [
+        "orb"
+      ],
+      "price": 32.63,
+      "at": "9:50 AM",
+      "bar_start": "09:45",
+      "bar_index": 3,
+      "or_high": 32.52,
+      "or_low": 31.64,
+      "pct_over": 0.34
+    },
+    {
+      "symbol": "HSY",
+      "setups": [
+        "orb"
+      ],
+      "price": 182.16,
+      "at": "9:50 AM",
+      "bar_start": "09:45",
+      "bar_index": 3,
+      "or_high": 182.01,
+      "or_low": 181.37,
+      "pct_over": 0.08
+    },
+    {
+      "symbol": "IDXX",
+      "setups": [
+        "orb"
+      ],
+      "price": 726.18,
+      "at": "9:50 AM",
+      "bar_start": "09:45",
+      "bar_index": 3,
+      "or_high": 725.94,
+      "or_low": 723.04,
+      "pct_over": 0.03
+    },
+    {
+      "symbol": "LITE",
+      "setups": [
+        "orb"
+      ],
+      "price": 549.98,
+      "at": "9:50 AM",
+      "bar_start": "09:45",
+      "bar_index": 3,
+      "or_high": 546.8,
+      "or_low": 524.03,
+      "pct_over": 0.58
+    },
+    {
+      "symbol": "MA",
+      "setups": [
+        "orb"
+      ],
+      "price": 679.0,
+      "at": "9:50 AM",
+      "bar_start": "09:45",
+      "bar_index": 3,
+      "or_high": 678.99,
+      "or_low": 674.49,
+      "pct_over": 0.0
+    },
+    {
+      "symbol": "MPWR",
+      "setups": [
+        "orb"
+      ],
+      "price": 1305.64,
+      "at": "9:50 AM",
+      "bar_start": "09:45",
+      "bar_index": 3,
+      "or_high": 1304.99,
+      "or_low": 1283.3,
+      "pct_over": 0.05
+    },
+    {
+      "symbol": "NDAQ",
+      "setups": [
+        "orb"
+      ],
+      "price": 112.92,
+      "at": "9:50 AM",
+      "bar_start": "09:45",
+      "bar_index": 3,
+      "or_high": 112.91,
+      "or_low": 111.86,
+      "pct_over": 0.01
+    },
+    {
+      "symbol": "NI",
+      "setups": [
+        "orb"
+      ],
+      "price": 45.33,
+      "at": "9:50 AM",
+      "bar_start": "09:45",
+      "bar_index": 3,
+      "or_high": 45.24,
+      "or_low": 44.74,
+      "pct_over": 0.21
+    },
+    {
+      "symbol": "TEL",
+      "setups": [
+        "orb"
+      ],
+      "price": 213.64,
+      "at": "9:50 AM",
+      "bar_start": "09:45",
+      "bar_index": 3,
+      "or_high": 213.51,
+      "or_low": 211.64,
+      "pct_over": 0.06
+    },
+    {
+      "symbol": "TMO",
+      "setups": [
+        "orb"
+      ],
+      "price": 704.95,
+      "at": "9:50 AM",
+      "bar_start": "09:45",
+      "bar_index": 3,
+      "or_high": 703.22,
+      "or_low": 697.02,
+      "pct_over": 0.25
+    },
+    {
+      "symbol": "TRV",
+      "setups": [
+        "orb"
+      ],
+      "price": 413.84,
+      "at": "9:50 AM",
+      "bar_start": "09:45",
+      "bar_index": 3,
+      "or_high": 413.36,
+      "or_low": 410.72,
+      "pct_over": 0.12
+    },
+    {
+      "symbol": "VEEV",
+      "setups": [
+        "orb"
+      ],
+      "price": 281.23,
+      "at": "9:50 AM",
+      "bar_start": "09:45",
+      "bar_index": 3,
+      "or_high": 280.03,
+      "or_low": 272.0,
+      "pct_over": 0.43
+    },
+    {
+      "symbol": "ABNB",
+      "setups": [
+        "orb"
+      ],
+      "price": 184.96,
+      "at": "9:55 AM",
+      "bar_start": "09:50",
+      "bar_index": 4,
+      "or_high": 184.36,
+      "or_low": 181.57,
+      "pct_over": 0.33
+    },
+    {
+      "symbol": "ABT",
+      "setups": [
+        "orb"
+      ],
+      "price": 106.73,
+      "at": "9:55 AM",
+      "bar_start": "09:50",
+      "bar_index": 4,
+      "or_high": 106.61,
+      "or_low": 104.9,
+      "pct_over": 0.11
+    },
+    {
+      "symbol": "ADBE",
+      "setups": [
+        "orb"
+      ],
+      "price": 226.85,
+      "at": "9:55 AM",
+      "bar_start": "09:50",
+      "bar_index": 4,
+      "or_high": 225.36,
+      "or_low": 220.96,
+      "pct_over": 0.66
+    },
+    {
+      "symbol": "ALNY",
+      "setups": [
+        "orb"
+      ],
+      "price": 175.63,
+      "at": "9:55 AM",
+      "bar_start": "09:50",
+      "bar_index": 4,
+      "or_high": 175.12,
+      "or_low": 172.49,
+      "pct_over": 0.29
+    },
+    {
+      "symbol": "AMGN",
+      "setups": [
+        "orb"
+      ],
+      "price": 486.75,
+      "at": "9:55 AM",
+      "bar_start": "09:50",
+      "bar_index": 4,
+      "or_high": 485.21,
+      "or_low": 482.52,
+      "pct_over": 0.32
+    },
+    {
+      "symbol": "CME",
+      "setups": [
+        "orb"
+      ],
+      "price": 323.96,
+      "at": "9:55 AM",
+      "bar_start": "09:50",
+      "bar_index": 4,
+      "or_high": 323.83,
+      "or_low": 322.39,
+      "pct_over": 0.04
+    },
+    {
+      "symbol": "COIN",
+      "setups": [
+        "orb"
+      ],
+      "price": 93.79,
+      "at": "9:55 AM",
+      "bar_start": "09:50",
+      "bar_index": 4,
+      "or_high": 93.49,
+      "or_low": 90.32,
+      "pct_over": 0.32
+    },
+    {
+      "symbol": "CPRT",
+      "setups": [
+        "orb"
+      ],
+      "price": 29.51,
+      "at": "9:55 AM",
+      "bar_start": "09:50",
+      "bar_index": 4,
+      "or_high": 29.34,
+      "or_low": 28.59,
+      "pct_over": 0.58
     },
     {
       "symbol": "DGX",
       "setups": [
-        "breakout_20d"
+        "orb"
       ],
-      "price": 270.64,
-      "close_date": "2026-12-07",
-      "rsi": 66.8,
-      "volume": 1159538
+      "price": 274.72,
+      "at": "9:55 AM",
+      "bar_start": "09:50",
+      "bar_index": 4,
+      "or_high": 274.53,
+      "or_low": 272.42,
+      "pct_over": 0.07
     },
     {
-      "symbol": "GKOS",
+      "symbol": "EOG",
       "setups": [
-        "breakout_20d"
+        "orb"
       ],
-      "price": 270.14,
-      "close_date": "2026-12-07",
-      "rsi": 71.9,
-      "volume": 1151843
+      "price": 152.16,
+      "at": "9:55 AM",
+      "bar_start": "09:50",
+      "bar_index": 4,
+      "or_high": 152.06,
+      "or_low": 150.89,
+      "pct_over": 0.07
     },
     {
-      "symbol": "VIK",
+      "symbol": "MAR",
       "setups": [
-        "bull_flag"
+        "orb"
       ],
-      "price": 100.1,
-      "close_date": "2026-12-07",
-      "rsi": 60.7,
-      "volume": 2976563
+      "price": 425.71,
+      "at": "9:55 AM",
+      "bar_start": "09:50",
+      "bar_index": 4,
+      "or_high": 425.64,
+      "or_low": 423.21,
+      "pct_over": 0.02
     },
     {
-      "symbol": "OMC",
+      "symbol": "MCK",
       "setups": [
-        "breakout_20d"
+        "orb"
       ],
-      "price": 94.44,
-      "close_date": "2026-12-07",
-      "rsi": 68.7,
-      "volume": 3093415
+      "price": 1084.79,
+      "at": "9:55 AM",
+      "bar_start": "09:50",
+      "bar_index": 4,
+      "or_high": 1084.45,
+      "or_low": 1077.72,
+      "pct_over": 0.03
     },
     {
-      "symbol": "WSM",
+      "symbol": "MET",
       "setups": [
-        "oversold"
+        "orb"
       ],
-      "price": 188.98,
-      "close_date": "2026-12-07",
-      "rsi": 26.0,
-      "volume": 1536417
+      "price": 101.11,
+      "at": "9:55 AM",
+      "bar_start": "09:50",
+      "bar_index": 4,
+      "or_high": 100.35,
+      "or_low": 99.72,
+      "pct_over": 0.76
     },
     {
-      "symbol": "CELH",
+      "symbol": "MMM",
       "setups": [
-        "breakout_20d"
+        "orb"
       ],
-      "price": 35.69,
-      "close_date": "2026-12-07",
-      "rsi": 66.1,
-      "volume": 7991032
+      "price": 192.61,
+      "at": "9:55 AM",
+      "bar_start": "09:50",
+      "bar_index": 4,
+      "or_high": 192.32,
+      "or_low": 189.59,
+      "pct_over": 0.15
     },
     {
-      "symbol": "UL",
+      "symbol": "NEM",
       "setups": [
-        "breakout_20d"
+        "orb"
       ],
-      "price": 67.64,
-      "close_date": "2026-12-07",
-      "rsi": 60.1,
-      "volume": 4188727
+      "price": 114.08,
+      "at": "9:55 AM",
+      "bar_start": "09:50",
+      "bar_index": 4,
+      "or_high": 113.68,
+      "or_low": 112.53,
+      "pct_over": 0.35
     },
     {
-      "symbol": "AWK",
+      "symbol": "OKE",
       "setups": [
-        "breakout_20d"
+        "orb"
       ],
-      "price": 159.0,
-      "close_date": "2026-12-07",
-      "rsi": 68.9,
-      "volume": 1638873
+      "price": 93.68,
+      "at": "9:55 AM",
+      "bar_start": "09:50",
+      "bar_index": 4,
+      "or_high": 93.33,
+      "or_low": 92.57,
+      "pct_over": 0.38
     },
     {
-      "symbol": "A",
+      "symbol": "PGR",
       "setups": [
-        "breakout_20d"
+        "orb"
       ],
-      "price": 184.95,
-      "close_date": "2026-12-07",
-      "rsi": 59.8,
-      "volume": 1408144
+      "price": 234.91,
+      "at": "9:55 AM",
+      "bar_start": "09:50",
+      "bar_index": 4,
+      "or_high": 233.85,
+      "or_low": 231.84,
+      "pct_over": 0.46
     },
     {
-      "symbol": "FOXA",
+      "symbol": "PYPL",
       "setups": [
-        "breakout_20d"
+        "orb"
       ],
-      "price": 69.8,
-      "close_date": "2026-12-07",
-      "rsi": 61.3,
-      "volume": 3714265
+      "price": 58.69,
+      "at": "9:55 AM",
+      "bar_start": "09:50",
+      "bar_index": 4,
+      "or_high": 58.68,
+      "or_low": 57.88,
+      "pct_over": 0.02
     },
     {
-      "symbol": "CDW",
+      "symbol": "REGN",
       "setups": [
-        "breakout_20d"
+        "orb"
       ],
-      "price": 184.04,
-      "close_date": "2026-12-07",
-      "rsi": 62.9,
-      "volume": 1404971
+      "price": 1032.82,
+      "at": "9:55 AM",
+      "bar_start": "09:50",
+      "bar_index": 4,
+      "or_high": 1032.3,
+      "or_low": 1018.0,
+      "pct_over": 0.05
     },
     {
-      "symbol": "SYF",
+      "symbol": "RKT",
       "setups": [
-        "oversold_bounce"
+        "orb"
       ],
-      "price": 66.47,
-      "close_date": "2026-12-07",
-      "rsi": 32.7,
-      "volume": 3852659
+      "price": 15.39,
+      "at": "9:55 AM",
+      "bar_start": "09:50",
+      "bar_index": 4,
+      "or_high": 15.31,
+      "or_low": 15.01,
+      "pct_over": 0.52
     },
     {
-      "symbol": "DBX",
+      "symbol": "SCHW",
       "setups": [
-        "breakout_20d"
+        "orb"
       ],
-      "price": 38.01,
-      "close_date": "2026-12-07",
-      "rsi": 63.4,
-      "volume": 6662309
+      "price": 91.41,
+      "at": "9:55 AM",
+      "bar_start": "09:50",
+      "bar_index": 4,
+      "or_high": 91.33,
+      "or_low": 90.34,
+      "pct_over": 0.09
     },
     {
-      "symbol": "MDLN",
+      "symbol": "SE",
       "setups": [
-        "reclaim_ma20"
+        "orb"
       ],
-      "price": 39.7,
-      "close_date": "2026-12-07",
-      "rsi": 55.2,
-      "volume": 6358877
+      "price": 72.45,
+      "at": "9:55 AM",
+      "bar_start": "09:50",
+      "bar_index": 4,
+      "or_high": 71.81,
+      "or_low": 68.52,
+      "pct_over": 0.89
     },
     {
-      "symbol": "COO",
+      "symbol": "SHOP",
       "setups": [
-        "reclaim_ma20"
+        "orb"
       ],
-      "price": 61.77,
-      "close_date": "2026-12-07",
-      "rsi": 53.1,
-      "volume": 3948774
+      "price": 155.65,
+      "at": "9:55 AM",
+      "bar_start": "09:50",
+      "bar_index": 4,
+      "or_high": 153.6,
+      "or_low": 148.48,
+      "pct_over": 1.34
     },
     {
-      "symbol": "SM",
+      "symbol": "SPCX",
       "setups": [
-        "reclaim_ma20"
+        "orb"
       ],
-      "price": 31.74,
-      "close_date": "2026-12-07",
-      "rsi": 51.2,
-      "volume": 7620360
+      "price": 132.15,
+      "at": "9:55 AM",
+      "bar_start": "09:50",
+      "bar_index": 4,
+      "or_high": 131.67,
+      "or_low": 126.88,
+      "pct_over": 0.36
     },
     {
-      "symbol": "ELAN",
+      "symbol": "SPGI",
       "setups": [
-        "breakout_20d"
+        "orb"
       ],
-      "price": 28.02,
-      "close_date": "2026-12-07",
-      "rsi": 69.4,
-      "volume": 8098456
+      "price": 479.51,
+      "at": "9:55 AM",
+      "bar_start": "09:50",
+      "bar_index": 4,
+      "or_high": 478.18,
+      "or_low": 472.97,
+      "pct_over": 0.28
     },
     {
-      "symbol": "MAT",
+      "symbol": "SPOT",
       "setups": [
-        "reclaim_ma20"
+        "orb"
       ],
-      "price": 14.78,
-      "close_date": "2026-12-07",
-      "rsi": 52.2,
-      "volume": 14947987
+      "price": 647.63,
+      "at": "9:55 AM",
+      "bar_start": "09:50",
+      "bar_index": 4,
+      "or_high": 647.0,
+      "or_low": 633.57,
+      "pct_over": 0.1
     },
     {
-      "symbol": "INFY",
+      "symbol": "SRE",
       "setups": [
-        "breakout_20d"
+        "orb"
       ],
-      "price": 13.18,
-      "close_date": "2026-12-07",
-      "rsi": 64.2,
-      "volume": 16738648
+      "price": 82.03,
+      "at": "9:55 AM",
+      "bar_start": "09:50",
+      "bar_index": 4,
+      "or_high": 82.02,
+      "or_low": 81.52,
+      "pct_over": 0.01
     },
     {
-      "symbol": "ACM",
+      "symbol": "SSNC",
       "setups": [
-        "breakout_20d",
-        "bull_flag"
+        "orb"
       ],
-      "price": 86.29,
-      "close_date": "2026-12-07",
-      "rsi": 75.5,
-      "volume": 2539732
+      "price": 78.09,
+      "at": "9:55 AM",
+      "bar_start": "09:50",
+      "bar_index": 4,
+      "or_high": 77.78,
+      "or_low": 76.9,
+      "pct_over": 0.4
     },
     {
-      "symbol": "TKO",
+      "symbol": "WAT",
       "setups": [
-        "breakout_20d"
+        "orb"
       ],
-      "price": 210.28,
-      "close_date": "2026-12-07",
-      "rsi": 70.1,
-      "volume": 1021812
+      "price": 486.56,
+      "at": "9:55 AM",
+      "bar_start": "09:50",
+      "bar_index": 4,
+      "or_high": 485.95,
+      "or_low": 481.99,
+      "pct_over": 0.13
     },
     {
-      "symbol": "BR",
+      "symbol": "WST",
       "setups": [
-        "reclaim_ma20"
+        "orb"
       ],
-      "price": 186.75,
-      "close_date": "2026-12-07",
-      "rsi": 55.0,
-      "volume": 1084692
+      "price": 371.41,
+      "at": "9:55 AM",
+      "bar_start": "09:50",
+      "bar_index": 4,
+      "or_high": 367.69,
+      "or_low": 362.95,
+      "pct_over": 1.01
     },
     {
-      "symbol": "FHN",
+      "symbol": "XOM",
       "setups": [
-        "oversold"
+        "orb"
       ],
-      "price": 21.08,
-      "close_date": "2026-12-07",
-      "rsi": 28.6,
-      "volume": 9432091
+      "price": 164.68,
+      "at": "9:55 AM",
+      "bar_start": "09:50",
+      "bar_index": 4,
+      "or_high": 164.53,
+      "or_low": 162.81,
+      "pct_over": 0.09
     },
     {
-      "symbol": "CLX",
+      "symbol": "XYZ",
       "setups": [
-        "breakout_20d"
+        "orb"
       ],
-      "price": 113.67,
-      "close_date": "2026-12-07",
-      "rsi": 70.5,
-      "volume": 1677092
+      "price": 79.12,
+      "at": "9:55 AM",
+      "bar_start": "09:50",
+      "bar_index": 4,
+      "or_high": 78.97,
+      "or_low": 76.52,
+      "pct_over": 0.19
     },
     {
-      "symbol": "MGNI",
+      "symbol": "ZTS",
       "setups": [
-        "breakout_20d"
+        "orb"
       ],
-      "price": 30.25,
-      "close_date": "2026-12-07",
-      "rsi": 68.4,
-      "volume": 6142952
+      "price": 82.58,
+      "at": "9:55 AM",
+      "bar_start": "09:50",
+      "bar_index": 4,
+      "or_high": 82.36,
+      "or_low": 81.69,
+      "pct_over": 0.27
     },
     {
-      "symbol": "CCEP",
+      "symbol": "APP",
       "setups": [
-        "breakout_20d"
+        "orb"
       ],
-      "price": 122.21,
-      "close_date": "2026-12-07",
-      "rsi": 66.7,
-      "volume": 1510767
+      "price": 405.13,
+      "at": "10:00 AM",
+      "bar_start": "09:55",
+      "bar_index": 5,
+      "or_high": 402.47,
+      "or_low": 384.6,
+      "pct_over": 0.66
     },
     {
-      "symbol": "CTVA",
+      "symbol": "ASML",
       "setups": [
-        "oversold"
+        "orb"
       ],
-      "price": 8.01,
-      "close_date": "2026-12-07",
-      "rsi": 27.4,
-      "volume": 21426791
+      "price": 1319.76,
+      "at": "10:00 AM",
+      "bar_start": "09:55",
+      "bar_index": 5,
+      "or_high": 1319.5,
+      "or_low": 1305.16,
+      "pct_over": 0.02
     },
     {
-      "symbol": "FRO",
+      "symbol": "BAH",
       "setups": [
-        "breakout_20d"
+        "orb"
       ],
-      "price": 50.43,
-      "close_date": "2026-12-07",
-      "rsi": 57.2,
-      "volume": 3401844
+      "price": 105.82,
+      "at": "10:00 AM",
+      "bar_start": "09:55",
+      "bar_index": 5,
+      "or_high": 105.68,
+      "or_low": 103.65,
+      "pct_over": 0.13
     },
     {
-      "symbol": "JLHL",
+      "symbol": "CB",
       "setups": [
-        "breakout_20d",
-        "reclaim_ma20"
+        "orb"
       ],
-      "price": 9.42,
-      "close_date": "2026-12-07",
-      "rsi": 72.6,
-      "volume": 18090386
+      "price": 383.14,
+      "at": "10:00 AM",
+      "bar_start": "09:55",
+      "bar_index": 5,
+      "or_high": 383.02,
+      "or_low": 380.54,
+      "pct_over": 0.03
     },
     {
-      "symbol": "MMSI",
+      "symbol": "CMG",
       "setups": [
-        "breakout_20d",
-        "reclaim_ma20"
+        "orb"
       ],
-      "price": 91.09,
-      "close_date": "2026-12-07",
-      "rsi": 61.1,
-      "volume": 1869238
+      "price": 39.17,
+      "at": "10:00 AM",
+      "bar_start": "09:55",
+      "bar_index": 5,
+      "or_high": 39.03,
+      "or_low": 38.16,
+      "pct_over": 0.37
     },
     {
-      "symbol": "TCOM",
+      "symbol": "CRCL",
       "setups": [
-        "reclaim_ma20"
+        "orb"
       ],
-      "price": 42.19,
-      "close_date": "2026-12-07",
-      "rsi": 54.6,
-      "volume": 3990746
+      "price": 46.38,
+      "at": "10:00 AM",
+      "bar_start": "09:55",
+      "bar_index": 5,
+      "or_high": 46.23,
+      "or_low": 44.0,
+      "pct_over": 0.31
     },
     {
-      "symbol": "BKV",
+      "symbol": "CVNA",
       "setups": [
-        "oversold"
+        "orb"
       ],
-      "price": 11.44,
-      "close_date": "2026-12-07",
-      "rsi": 16.6,
-      "volume": 14375751
+      "price": 74.43,
+      "at": "10:00 AM",
+      "bar_start": "09:55",
+      "bar_index": 5,
+      "or_high": 74.33,
+      "or_low": 72.99,
+      "pct_over": 0.13
     },
     {
-      "symbol": "AHR",
+      "symbol": "MCD",
       "setups": [
-        "breakout_20d"
+        "orb"
       ],
-      "price": 62.28,
-      "close_date": "2026-12-07",
-      "rsi": 69.6,
-      "volume": 2587423
+      "price": 288.6,
+      "at": "10:00 AM",
+      "bar_start": "09:55",
+      "bar_index": 5,
+      "or_high": 288.26,
+      "or_low": 286.89,
+      "pct_over": 0.12
     },
     {
-      "symbol": "RH",
+      "symbol": "MELI",
       "setups": [
-        "oversold"
+        "orb"
       ],
-      "price": 90.39,
-      "close_date": "2026-12-07",
-      "rsi": 27.6,
-      "volume": 1681072
+      "price": 1498.85,
+      "at": "10:00 AM",
+      "bar_start": "09:55",
+      "bar_index": 5,
+      "or_high": 1494.33,
+      "or_low": 1471.99,
+      "pct_over": 0.3
     },
     {
-      "symbol": "NTNX",
+      "symbol": "MO",
       "setups": [
-        "oversold"
+        "orb"
       ],
-      "price": 46.07,
-      "close_date": "2026-12-07",
-      "rsi": 26.3,
-      "volume": 3271823
+      "price": 80.22,
+      "at": "10:00 AM",
+      "bar_start": "09:55",
+      "bar_index": 5,
+      "or_high": 80.1,
+      "or_low": 79.65,
+      "pct_over": 0.16
     },
     {
-      "symbol": "COGT",
+      "symbol": "OXY",
       "setups": [
-        "bull_flag"
+        "orb"
       ],
-      "price": 38.47,
-      "close_date": "2026-12-07",
-      "rsi": 66.0,
-      "volume": 3777994
+      "price": 55.12,
+      "at": "10:00 AM",
+      "bar_start": "09:55",
+      "bar_index": 5,
+      "or_high": 55.11,
+      "or_low": 54.59,
+      "pct_over": 0.03
     },
     {
-      "symbol": "TRMB",
+      "symbol": "BMNR",
       "setups": [
-        "reclaim_ma20"
+        "orb"
       ],
-      "price": 54.82,
-      "close_date": "2026-12-07",
-      "rsi": 45.5,
-      "volume": 2651192
+      "price": 12.26,
+      "at": "10:05 AM",
+      "bar_start": "10:00",
+      "bar_index": 6,
+      "or_high": 12.19,
+      "or_low": 11.8,
+      "pct_over": 0.53
     },
     {
-      "symbol": "LIND",
+      "symbol": "CSCO",
       "setups": [
-        "bull_flag"
+        "orb"
       ],
-      "price": 40.43,
-      "close_date": "2026-12-07",
-      "rsi": 66.5,
-      "volume": 3557800
+      "price": 113.22,
+      "at": "10:05 AM",
+      "bar_start": "10:00",
+      "bar_index": 6,
+      "or_high": 112.88,
+      "or_low": 108.64,
+      "pct_over": 0.3
     },
     {
-      "symbol": "GSK",
+      "symbol": "HWM",
       "setups": [
-        "breakout_20d"
+        "orb"
       ],
-      "price": 52.19,
-      "close_date": "2026-12-07",
-      "rsi": 61.8,
-      "volume": 2732149
+      "price": 227.39,
+      "at": "10:05 AM",
+      "bar_start": "10:00",
+      "bar_index": 6,
+      "or_high": 226.91,
+      "or_low": 222.35,
+      "pct_over": 0.21
     },
     {
-      "symbol": "HLN",
+      "symbol": "MSTR",
       "setups": [
-        "breakout_20d"
+        "orb"
       ],
-      "price": 9.8,
-      "close_date": "2026-12-07",
-      "rsi": 63.3,
-      "volume": 14140667
+      "price": 64.6,
+      "at": "10:05 AM",
+      "bar_start": "10:00",
+      "bar_index": 6,
+      "or_high": 64.31,
+      "or_low": 62.32,
+      "pct_over": 0.44
     },
     {
-      "symbol": "LFST",
+      "symbol": "NOK",
       "setups": [
-        "breakout_20d"
+        "orb"
       ],
-      "price": 14.63,
-      "close_date": "2026-12-07",
-      "rsi": 57.4,
-      "volume": 9364983
+      "price": 7.8,
+      "at": "10:05 AM",
+      "bar_start": "10:00",
+      "bar_index": 6,
+      "or_high": 7.79,
+      "or_low": 7.66,
+      "pct_over": 0.06
     },
     {
-      "symbol": "HDB",
+      "symbol": "NTAP",
       "setups": [
-        "bull_flag"
+        "orb"
       ],
-      "price": 28.49,
-      "close_date": "2026-12-07",
-      "rsi": 69.6,
-      "volume": 4732764
+      "price": 172.65,
+      "at": "10:05 AM",
+      "bar_start": "10:00",
+      "bar_index": 6,
+      "or_high": 171.96,
+      "or_low": 167.71,
+      "pct_over": 0.4
     },
     {
-      "symbol": "GTX",
+      "symbol": "PLTR",
       "setups": [
-        "breakout_20d"
+        "orb"
       ],
-      "price": 22.21,
-      "close_date": "2026-12-07",
-      "rsi": 54.1,
-      "volume": 5986789
+      "price": 180.4,
+      "at": "10:05 AM",
+      "bar_start": "10:00",
+      "bar_index": 6,
+      "or_high": 179.15,
+      "or_low": 174.36,
+      "pct_over": 0.7
     },
     {
-      "symbol": "BIP",
+      "symbol": "RKLB",
       "setups": [
-        "bull_flag"
+        "orb"
       ],
-      "price": 47.73,
-      "close_date": "2026-12-07",
-      "rsi": 70.5,
-      "volume": 2751047
+      "price": 55.89,
+      "at": "10:05 AM",
+      "bar_start": "10:00",
+      "bar_index": 6,
+      "or_high": 55.44,
+      "or_low": 52.91,
+      "pct_over": 0.81
     },
     {
-      "symbol": "ASST",
+      "symbol": "S",
       "setups": [
-        "oversold"
+        "orb"
       ],
-      "price": 10.3,
-      "close_date": "2026-12-07",
-      "rsi": 25.4,
-      "volume": 12372524
+      "price": 33.33,
+      "at": "10:05 AM",
+      "bar_start": "10:00",
+      "bar_index": 6,
+      "or_high": 33.15,
+      "or_low": 31.89,
+      "pct_over": 0.54
     },
     {
-      "symbol": "SOLV",
+      "symbol": "WMB",
       "setups": [
-        "reclaim_ma20"
+        "orb"
       ],
-      "price": 87.98,
-      "close_date": "2026-12-07",
-      "rsi": 54.5,
-      "volume": 1440168
+      "price": 73.43,
+      "at": "10:05 AM",
+      "bar_start": "10:00",
+      "bar_index": 6,
+      "or_high": 73.41,
+      "or_low": 72.6,
+      "pct_over": 0.04
     },
     {
-      "symbol": "SNY",
+      "symbol": "ICE",
       "setups": [
-        "bull_flag"
+        "orb"
       ],
-      "price": 53.92,
-      "close_date": "2026-12-07",
-      "rsi": 71.8,
-      "volume": 2341917
+      "price": 179.49,
+      "at": "10:10 AM",
+      "bar_start": "10:05",
+      "bar_index": 7,
+      "or_high": 179.32,
+      "or_low": 177.81,
+      "pct_over": 0.1
     },
     {
-      "symbol": "BIDU",
+      "symbol": "MRNA",
       "setups": [
-        "oversold_bounce"
+        "orb"
       ],
-      "price": 63.82,
-      "close_date": "2026-12-07",
-      "rsi": 33.7,
-      "volume": 1972746
+      "price": 254.39,
+      "at": "10:10 AM",
+      "bar_start": "10:05",
+      "bar_index": 7,
+      "or_high": 254.23,
+      "or_low": 245.85,
+      "pct_over": 0.06
     },
     {
-      "symbol": "ATEN",
+      "symbol": "NFLX",
       "setups": [
-        "breakout_20d"
+        "orb"
       ],
-      "price": 36.66,
-      "close_date": "2026-12-07",
-      "rsi": 74.6,
-      "volume": 3425796
+      "price": 59.07,
+      "at": "10:10 AM",
+      "bar_start": "10:05",
+      "bar_index": 7,
+      "or_high": 58.77,
+      "or_low": 58.02,
+      "pct_over": 0.51
     },
     {
-      "symbol": "LQDA",
+      "symbol": "V",
       "setups": [
-        "breakout_20d"
+        "orb"
       ],
-      "price": 62.9,
-      "close_date": "2026-12-07",
-      "rsi": 69.2,
-      "volume": 1986751
+      "price": 437.51,
+      "at": "10:10 AM",
+      "bar_start": "10:05",
+      "bar_index": 7,
+      "or_high": 437.25,
+      "or_low": 434.52,
+      "pct_over": 0.06
     },
     {
-      "symbol": "VEEA",
+      "symbol": "AMD",
       "setups": [
-        "breakout_20d"
+        "orb"
       ],
-      "price": 7.19,
-      "close_date": "2026-12-07",
-      "rsi": 64.5,
-      "volume": 17231132
+      "price": 427.8,
+      "at": "10:15 AM",
+      "bar_start": "10:10",
+      "bar_index": 8,
+      "or_high": 427.3,
+      "or_low": 417.72,
+      "pct_over": 0.12
     },
     {
-      "symbol": "WTRG",
+      "symbol": "HONA",
       "setups": [
-        "breakout_20d"
+        "orb"
       ],
-      "price": 48.03,
-      "close_date": "2026-12-07",
-      "rsi": 69.4,
-      "volume": 2565562
+      "price": 166.63,
+      "at": "10:15 AM",
+      "bar_start": "10:10",
+      "bar_index": 8,
+      "or_high": 166.36,
+      "or_low": 162.53,
+      "pct_over": 0.17
     },
     {
-      "symbol": "AG",
+      "symbol": "MRVL",
       "setups": [
-        "reclaim_ma20"
+        "orb"
       ],
-      "price": 12.76,
-      "close_date": "2026-12-07",
-      "rsi": 45.3,
-      "volume": 9610899
+      "price": 144.85,
+      "at": "10:15 AM",
+      "bar_start": "10:10",
+      "bar_index": 8,
+      "or_high": 144.62,
+      "or_low": 138.97,
+      "pct_over": 0.16
     },
     {
-      "symbol": "BMRN",
+      "symbol": "MSCI",
       "setups": [
-        "bull_flag"
+        "orb"
       ],
-      "price": 65.8,
-      "close_date": "2026-12-07",
-      "rsi": 61.6,
-      "volume": 1851978
-    },
-    {
-      "symbol": "SSB",
-      "setups": [
-        "oversold"
-      ],
-      "price": 94.35,
-      "close_date": "2026-12-07",
-      "rsi": 26.2,
-      "volume": 1280963
-    },
-    {
-      "symbol": "HIMS",
-      "setups": [
-        "oversold"
-      ],
-      "price": 14.49,
-      "close_date": "2026-12-07",
-      "rsi": 28.7,
-      "volume": 8209939
-    },
-    {
-      "symbol": "WY",
-      "setups": [
-        "reclaim_ma20"
-      ],
-      "price": 20.45,
-      "close_date": "2026-12-07",
-      "rsi": 50.6,
-      "volume": 5639829
-    },
-    {
-      "symbol": "VVV",
-      "setups": [
-        "breakout_20d"
-      ],
-      "price": 39.52,
-      "close_date": "2026-12-07",
-      "rsi": 67.5,
-      "volume": 2915571
-    },
-    {
-      "symbol": "YUMC",
-      "setups": [
-        "breakout_20d"
-      ],
-      "price": 52.94,
-      "close_date": "2026-12-07",
-      "rsi": 65.6,
-      "volume": 2114807
-    },
-    {
-      "symbol": "ZION",
-      "setups": [
-        "oversold"
-      ],
-      "price": 59.21,
-      "close_date": "2026-12-07",
-      "rsi": 28.4,
-      "volume": 1850852
-    },
-    {
-      "symbol": "WAL",
-      "setups": [
-        "oversold"
-      ],
-      "price": 64.52,
-      "close_date": "2026-12-07",
-      "rsi": 27.4,
-      "volume": 1636395
-    },
-    {
-      "symbol": "SRRK",
-      "setups": [
-        "bull_flag"
-      ],
-      "price": 53.83,
-      "close_date": "2026-12-07",
-      "rsi": 61.0,
-      "volume": 1897346
-    },
-    {
-      "symbol": "MBGL",
-      "setups": [
-        "breakout_20d"
-      ],
-      "price": 24.98,
-      "close_date": "2026-12-07",
-      "rsi": 73.7,
-      "volume": 3898634
-    },
-    {
-      "symbol": "RARE",
-      "setups": [
-        "breakout_20d"
-      ],
-      "price": 19.27,
-      "close_date": "2026-12-07",
-      "rsi": 67.5,
-      "volume": 4934056
-    },
-    {
-      "symbol": "COLB",
-      "setups": [
-        "oversold"
-      ],
-      "price": 27.07,
-      "close_date": "2026-12-07",
-      "rsi": 25.5,
-      "volume": 3441204
-    },
-    {
-      "symbol": "ONB",
-      "setups": [
-        "oversold"
-      ],
-      "price": 22.44,
-      "close_date": "2026-12-07",
-      "rsi": 28.0,
-      "volume": 4071894
-    },
-    {
-      "symbol": "FNB",
-      "setups": [
-        "oversold"
-      ],
-      "price": 15.87,
-      "close_date": "2026-12-07",
-      "rsi": 25.0,
-      "volume": 5517169
-    },
-    {
-      "symbol": "VRDN",
-      "setups": [
-        "breakout_20d",
-        "bull_flag"
-      ],
-      "price": 38.99,
-      "close_date": "2026-12-07",
-      "rsi": 76.7,
-      "volume": 2222990
-    },
-    {
-      "symbol": "TDS",
-      "setups": [
-        "breakout_20d"
-      ],
-      "price": 34.67,
-      "close_date": "2026-12-07",
-      "rsi": 59.6,
-      "volume": 2486691
-    },
-    {
-      "symbol": "OHI",
-      "setups": [
-        "breakout_20d"
-      ],
-      "price": 48.87,
-      "close_date": "2026-12-07",
-      "rsi": 61.9,
-      "volume": 1759148
-    },
-    {
-      "symbol": "UGI",
-      "setups": [
-        "oversold"
-      ],
-      "price": 33.28,
-      "close_date": "2026-12-07",
-      "rsi": 27.7,
-      "volume": 2512144
-    },
-    {
-      "symbol": "CZR",
-      "setups": [
-        "breakout_20d"
-      ],
-      "price": 29.45,
-      "close_date": "2026-12-07",
-      "rsi": 57.1,
-      "volume": 2815026
-    },
-    {
-      "symbol": "HWC",
-      "setups": [
-        "oversold"
-      ],
-      "price": 56.24,
-      "close_date": "2026-12-07",
-      "rsi": 19.8,
-      "volume": 1422349
-    },
-    {
-      "symbol": "BZ",
-      "setups": [
-        "reclaim_ma20"
-      ],
-      "price": 14.31,
-      "close_date": "2026-12-07",
-      "rsi": 47.8,
-      "volume": 5509901
-    },
-    {
-      "symbol": "NAVN",
-      "setups": [
-        "bull_flag"
-      ],
-      "price": 29.21,
-      "close_date": "2026-12-07",
-      "rsi": 62.3,
-      "volume": 2664760
-    },
-    {
-      "symbol": "AMBA",
-      "setups": [
-        "oversold"
-      ],
-      "price": 31.69,
-      "close_date": "2026-12-07",
-      "rsi": 26.3,
-      "volume": 2446426
-    },
-    {
-      "symbol": "AI",
-      "setups": [
-        "oversold"
-      ],
-      "price": 6.1,
-      "close_date": "2026-12-07",
-      "rsi": 23.6,
-      "volume": 12659477
-    },
-    {
-      "symbol": "GPK",
-      "setups": [
-        "bull_flag"
-      ],
-      "price": 11.47,
-      "close_date": "2026-12-07",
-      "rsi": 59.9,
-      "volume": 6729514
-    },
-    {
-      "symbol": "ACI",
-      "setups": [
-        "reclaim_ma20"
-      ],
-      "price": 12.71,
-      "close_date": "2026-12-07",
-      "rsi": 51.3,
-      "volume": 6068147
-    },
-    {
-      "symbol": "FHB",
-      "setups": [
-        "oversold"
-      ],
-      "price": 22.23,
-      "close_date": "2026-12-07",
-      "rsi": 27.1,
-      "volume": 3402674
-    },
-    {
-      "symbol": "RELX",
-      "setups": [
-        "breakout_20d"
-      ],
-      "price": 42.39,
-      "close_date": "2026-12-07",
-      "rsi": 65.9,
-      "volume": 1723833
-    },
-    {
-      "symbol": "DHT",
-      "setups": [
-        "breakout_20d"
-      ],
-      "price": 22.91,
-      "close_date": "2026-12-07",
-      "rsi": 56.3,
-      "volume": 3163262
-    },
-    {
-      "symbol": "LIFE",
-      "setups": [
-        "breakout_20d"
-      ],
-      "price": 38.2,
-      "close_date": "2026-12-07",
-      "rsi": 59.2,
-      "volume": 1834048
-    },
-    {
-      "symbol": "SFNC",
-      "setups": [
-        "oversold"
-      ],
-      "price": 19.84,
-      "close_date": "2026-12-07",
-      "rsi": 18.6,
-      "volume": 3488888
-    },
-    {
-      "symbol": "SLG",
-      "setups": [
-        "reclaim_ma20"
-      ],
-      "price": 49.6,
-      "close_date": "2026-12-07",
-      "rsi": 54.6,
-      "volume": 1382790
-    },
-    {
-      "symbol": "RELY",
-      "setups": [
-        "breakout_20d"
-      ],
-      "price": 24.63,
-      "close_date": "2026-12-07",
-      "rsi": 60.9,
-      "volume": 2751681
-    },
-    {
-      "symbol": "ERIC",
-      "setups": [
-        "reclaim_ma20"
-      ],
-      "price": 10.43,
-      "close_date": "2026-12-07",
-      "rsi": 51.5,
-      "volume": 6335232
-    },
-    {
-      "symbol": "EMBJ",
-      "setups": [
-        "oversold"
-      ],
-      "price": 19.35,
-      "close_date": "2026-12-07",
-      "rsi": 19.2,
-      "volume": 3363814
-    },
-    {
-      "symbol": "ALH",
-      "setups": [
-        "bull_flag"
-      ],
-      "price": 26.0,
-      "close_date": "2026-12-07",
-      "rsi": 66.6,
-      "volume": 2493396
-    },
-    {
-      "symbol": "REPL",
-      "setups": [
-        "breakout_20d"
-      ],
-      "price": 26.9,
-      "close_date": "2026-12-07",
-      "rsi": 76.8,
-      "volume": 2407783
-    },
-    {
-      "symbol": "NUAI",
-      "setups": [
-        "breakout_20d"
-      ],
-      "price": 5.73,
-      "close_date": "2026-12-07",
-      "rsi": 70.3,
-      "volume": 10728510
-    },
-    {
-      "symbol": "CNX",
-      "setups": [
-        "reclaim_ma20"
-      ],
-      "price": 36.03,
-      "close_date": "2026-12-07",
-      "rsi": 50.5,
-      "volume": 1693929
-    },
-    {
-      "symbol": "CUZ",
-      "setups": [
-        "reclaim_ma20"
-      ],
-      "price": 29.64,
-      "close_date": "2026-12-07",
-      "rsi": 52.5,
-      "volume": 2015007
-    },
-    {
-      "symbol": "ZIM",
-      "setups": [
-        "breakout_20d"
-      ],
-      "price": 31.79,
-      "close_date": "2026-12-07",
-      "rsi": 64.2,
-      "volume": 1866962
-    },
-    {
-      "symbol": "GLNG",
-      "setups": [
-        "reclaim_ma20"
-      ],
-      "price": 41.3,
-      "close_date": "2026-12-07",
-      "rsi": 43.9,
-      "volume": 1418678
-    },
-    {
-      "symbol": "CBSH",
-      "setups": [
-        "oversold"
-      ],
-      "price": 48.57,
-      "close_date": "2026-12-07",
-      "rsi": 23.0,
-      "volume": 1199029
-    },
-    {
-      "symbol": "CAI",
-      "setups": [
-        "oversold"
-      ],
-      "price": 17.38,
-      "close_date": "2026-12-07",
-      "rsi": 27.7,
-      "volume": 3343633
-    },
-    {
-      "symbol": "TU",
-      "setups": [
-        "bull_flag"
-      ],
-      "price": 10.22,
-      "close_date": "2026-12-07",
-      "rsi": 55.6,
-      "volume": 5645653
-    },
-    {
-      "symbol": "BRBR",
-      "setups": [
-        "breakout_20d"
-      ],
-      "price": 17.48,
-      "close_date": "2026-12-07",
-      "rsi": 82.4,
-      "volume": 3284262
-    },
-    {
-      "symbol": "SBRA",
-      "setups": [
-        "breakout_20d"
-      ],
-      "price": 22.27,
-      "close_date": "2026-12-07",
-      "rsi": 70.9,
-      "volume": 2570545
-    },
-    {
-      "symbol": "VSNT",
-      "setups": [
-        "reclaim_ma20"
-      ],
-      "price": 35.84,
-      "close_date": "2026-12-07",
-      "rsi": 56.3,
-      "volume": 1595693
-    },
-    {
-      "symbol": "CVI",
-      "setups": [
-        "oversold"
-      ],
-      "price": 30.07,
-      "close_date": "2026-12-07",
-      "rsi": 24.2,
-      "volume": 1829640
-    },
-    {
-      "symbol": "RDY",
-      "setups": [
-        "breakout_20d"
-      ],
-      "price": 15.6,
-      "close_date": "2026-12-07",
-      "rsi": 70.8,
-      "volume": 3506013
-    },
-    {
-      "symbol": "SSRM",
-      "setups": [
-        "reclaim_ma20"
-      ],
-      "price": 25.46,
-      "close_date": "2026-12-07",
-      "rsi": 46.6,
-      "volume": 2141142
-    },
-    {
-      "symbol": "CON",
-      "setups": [
-        "breakout_20d"
-      ],
-      "price": 44.54,
-      "close_date": "2026-12-07",
-      "rsi": 64.0,
-      "volume": 1195209
-    },
-    {
-      "symbol": "SILC",
-      "setups": [
-        "breakout_20d"
-      ],
-      "price": 45.36,
-      "close_date": "2026-12-07",
-      "rsi": 68.7,
-      "volume": 1156249
-    },
-    {
-      "symbol": "APLE",
-      "setups": [
-        "breakout_20d"
-      ],
-      "price": 20.18,
-      "close_date": "2026-12-07",
-      "rsi": 67.3,
-      "volume": 2543847
-    },
-    {
-      "symbol": "BLBD",
-      "setups": [
-        "oversold"
-      ],
-      "price": 41.71,
-      "close_date": "2026-12-07",
-      "rsi": 23.9,
-      "volume": 1229965
-    },
-    {
-      "symbol": "NG",
-      "setups": [
-        "reclaim_ma20"
-      ],
-      "price": 5.45,
-      "close_date": "2026-12-07",
-      "rsi": 47.5,
-      "volume": 9403966
-    },
-    {
-      "symbol": "LBTYA",
-      "setups": [
-        "breakout_20d"
-      ],
-      "price": 10.88,
-      "close_date": "2026-12-07",
-      "rsi": 67.3,
-      "volume": 4646743
-    },
-    {
-      "symbol": "WMG",
-      "setups": [
-        "breakout_20d"
-      ],
-      "price": 33.8,
-      "close_date": "2026-12-07",
-      "rsi": 70.1,
-      "volume": 1417811
-    },
-    {
-      "symbol": "JAN",
-      "setups": [
-        "breakout_20d"
-      ],
-      "price": 35.23,
-      "close_date": "2026-12-07",
-      "rsi": 72.5,
-      "volume": 1316647
-    },
-    {
-      "symbol": "NAT",
-      "setups": [
-        "breakout_20d"
-      ],
-      "price": 7.14,
-      "close_date": "2026-12-07",
-      "rsi": 57.6,
-      "volume": 6482146
-    },
-    {
-      "symbol": "RCI",
-      "setups": [
-        "breakout_20d"
-      ],
-      "price": 36.68,
-      "close_date": "2026-12-07",
-      "rsi": 66.0,
-      "volume": 1253972
-    },
-    {
-      "symbol": "CRTO",
-      "setups": [
-        "breakout_20d"
-      ],
-      "price": 22.36,
-      "close_date": "2026-12-07",
-      "rsi": 71.7,
-      "volume": 1980317
-    },
-    {
-      "symbol": "QDEL",
-      "setups": [
-        "reclaim_ma20"
-      ],
-      "price": 9.75,
-      "close_date": "2026-12-07",
-      "rsi": 47.0,
-      "volume": 4378598
-    },
-    {
-      "symbol": "PD",
-      "setups": [
-        "breakout_20d"
-      ],
-      "price": 16.88,
-      "close_date": "2026-12-07",
-      "rsi": 61.4,
-      "volume": 2525829
-    },
-    {
-      "symbol": "RSI",
-      "setups": [
-        "breakout_20d"
-      ],
-      "price": 13.14,
-      "close_date": "2026-12-07",
-      "rsi": 51.1,
-      "volume": 3136832
-    },
-    {
-      "symbol": "ZLAB",
-      "setups": [
-        "reclaim_ma20"
-      ],
-      "price": 24.97,
-      "close_date": "2026-12-07",
-      "rsi": 57.6,
-      "volume": 1624145
-    },
-    {
-      "symbol": "SHOO",
-      "setups": [
-        "oversold"
-      ],
-      "price": 33.46,
-      "close_date": "2026-12-07",
-      "rsi": 29.8,
-      "volume": 1210881
-    },
-    {
-      "symbol": "ADPT",
-      "setups": [
-        "breakout_20d"
-      ],
-      "price": 31.65,
-      "close_date": "2026-12-07",
-      "rsi": 63.9,
-      "volume": 1279295
-    },
-    {
-      "symbol": "SNEX",
-      "setups": [
-        "oversold",
-        "oversold_bounce"
-      ],
-      "price": 37.22,
-      "close_date": "2026-12-07",
-      "rsi": 28.0,
-      "volume": 1064923
-    },
-    {
-      "symbol": "ASB",
-      "setups": [
-        "oversold"
-      ],
-      "price": 27.38,
-      "close_date": "2026-12-07",
-      "rsi": 26.5,
-      "volume": 1407195
-    },
-    {
-      "symbol": "AGLT",
-      "setups": [
-        "bull_flag"
-      ],
-      "price": 8.87,
-      "close_date": "2026-12-07",
-      "rsi": 53.7,
-      "volume": 4319885
-    },
-    {
-      "symbol": "STOK",
-      "setups": [
-        "bull_flag"
-      ],
-      "price": 36.74,
-      "close_date": "2026-12-07",
-      "rsi": 73.0,
-      "volume": 1029435
-    },
-    {
-      "symbol": "GDS",
-      "setups": [
-        "oversold",
-        "oversold_bounce"
-      ],
-      "price": 13.04,
-      "close_date": "2026-12-07",
-      "rsi": 29.3,
-      "volume": 2887044
-    },
-    {
-      "symbol": "SHC",
-      "setups": [
-        "breakout_20d"
-      ],
-      "price": 16.85,
-      "close_date": "2026-12-07",
-      "rsi": 52.7,
-      "volume": 2233558
-    },
-    {
-      "symbol": "HOMB",
-      "setups": [
-        "oversold"
-      ],
-      "price": 27.43,
-      "close_date": "2026-12-07",
-      "rsi": 26.9,
-      "volume": 1276165
-    },
-    {
-      "symbol": "REYN",
-      "setups": [
-        "breakout_20d"
-      ],
-      "price": 26.09,
-      "close_date": "2026-12-07",
-      "rsi": 64.1,
-      "volume": 1327277
-    },
-    {
-      "symbol": "TAL",
-      "setups": [
-        "oversold_bounce"
-      ],
-      "price": 9.4,
-      "close_date": "2026-12-07",
-      "rsi": 36.9,
-      "volume": 3637985
-    },
-    {
-      "symbol": "FFBC",
-      "setups": [
-        "oversold"
-      ],
-      "price": 29.03,
-      "close_date": "2026-12-07",
-      "rsi": 24.8,
-      "volume": 1169041
-    },
-    {
-      "symbol": "CVBF",
-      "setups": [
-        "oversold"
-      ],
-      "price": 20.21,
-      "close_date": "2026-12-07",
-      "rsi": 25.4,
-      "volume": 1508424
-    },
-    {
-      "symbol": "TRIP",
-      "setups": [
-        "bull_flag"
-      ],
-      "price": 7.84,
-      "close_date": "2026-12-07",
-      "rsi": 50.5,
-      "volume": 3857221
-    },
-    {
-      "symbol": "BGC",
-      "setups": [
-        "reclaim_ma20"
-      ],
-      "price": 11.54,
-      "close_date": "2026-12-07",
-      "rsi": 52.2,
-      "volume": 2600692
-    },
-    {
-      "symbol": "RVLV",
-      "setups": [
-        "reclaim_ma20"
-      ],
-      "price": 19.73,
-      "close_date": "2026-12-07",
-      "rsi": 50.1,
-      "volume": 1506047
-    },
-    {
-      "symbol": "RTO",
-      "setups": [
-        "breakout_20d"
-      ],
-      "price": 25.48,
-      "close_date": "2026-12-07",
-      "rsi": 70.7,
-      "volume": 1147839
-    },
-    {
-      "symbol": "CAE",
-      "setups": [
-        "breakout_20d"
-      ],
-      "price": 28.91,
-      "close_date": "2026-12-07",
-      "rsi": 69.2,
-      "volume": 1010309
-    },
-    {
-      "symbol": "FFIN",
-      "setups": [
-        "oversold"
-      ],
-      "price": 27.55,
-      "close_date": "2026-12-07",
-      "rsi": 22.7,
-      "volume": 1049853
-    },
-    {
-      "symbol": "FULT",
-      "setups": [
-        "oversold"
-      ],
-      "price": 21.29,
-      "close_date": "2026-12-07",
-      "rsi": 26.6,
-      "volume": 1351995
-    },
-    {
-      "symbol": "BANC",
-      "setups": [
-        "oversold"
-      ],
-      "price": 15.35,
-      "close_date": "2026-12-07",
-      "rsi": 24.2,
-      "volume": 1862598
-    },
-    {
-      "symbol": "PAGP",
-      "setups": [
-        "reclaim_ma20"
-      ],
-      "price": 25.91,
-      "close_date": "2026-12-07",
-      "rsi": 44.6,
-      "volume": 1103141
-    },
-    {
-      "symbol": "SGHC",
-      "setups": [
-        "breakout_20d"
-      ],
-      "price": 11.86,
-      "close_date": "2026-12-07",
-      "rsi": 61.4,
-      "volume": 2397879
-    },
-    {
-      "symbol": "CERT",
-      "setups": [
-        "reclaim_ma20"
-      ],
-      "price": 11.31,
-      "close_date": "2026-12-07",
-      "rsi": 54.8,
-      "volume": 2409459
-    },
-    {
-      "symbol": "PAGS",
-      "setups": [
-        "reclaim_ma20"
-      ],
-      "price": 7.95,
-      "close_date": "2026-12-07",
-      "rsi": 45.5,
-      "volume": 3419330
-    },
-    {
-      "symbol": "HLF",
-      "setups": [
-        "breakout_20d",
-        "bull_flag"
-      ],
-      "price": 18.73,
-      "close_date": "2026-12-07",
-      "rsi": 74.1,
-      "volume": 1431254
-    },
-    {
-      "symbol": "FBP",
-      "setups": [
-        "oversold"
-      ],
-      "price": 23.12,
-      "close_date": "2026-12-07",
-      "rsi": 21.3,
-      "volume": 1144753
-    },
-    {
-      "symbol": "STUB",
-      "setups": [
-        "reclaim_ma20"
-      ],
-      "price": 5.05,
-      "close_date": "2026-12-07",
-      "rsi": 47.4,
-      "volume": 5214890
-    },
-    {
-      "symbol": "SHO",
-      "setups": [
-        "breakout_20d"
-      ],
-      "price": 13.56,
-      "close_date": "2026-12-07",
-      "rsi": 69.3,
-      "volume": 1855090
-    },
-    {
-      "symbol": "ETOR",
-      "setups": [
-        "oversold"
-      ],
-      "price": 17.9,
-      "close_date": "2026-12-07",
-      "rsi": 29.3,
-      "volume": 1403129
-    },
-    {
-      "symbol": "OXM",
-      "setups": [
-        "oversold"
-      ],
-      "price": 22.01,
-      "close_date": "2026-12-07",
-      "rsi": 29.2,
-      "volume": 1024134
-    },
-    {
-      "symbol": "SMPL",
-      "setups": [
-        "breakout_20d"
-      ],
-      "price": 13.22,
-      "close_date": "2026-12-07",
-      "rsi": 64.3,
-      "volume": 1652928
-    },
-    {
-      "symbol": "PFS",
-      "setups": [
-        "oversold"
-      ],
-      "price": 20.55,
-      "close_date": "2026-12-07",
-      "rsi": 26.0,
-      "volume": 1013261
-    },
-    {
-      "symbol": "EC",
-      "setups": [
-        "oversold"
-      ],
-      "price": 12.51,
-      "close_date": "2026-12-07",
-      "rsi": 26.4,
-      "volume": 1630165
-    },
-    {
-      "symbol": "GNL",
-      "setups": [
-        "oversold"
-      ],
-      "price": 6.12,
-      "close_date": "2026-12-07",
-      "rsi": 29.5,
-      "volume": 3317853
-    },
-    {
-      "symbol": "ARX",
-      "setups": [
-        "breakout_20d"
-      ],
-      "price": 20.04,
-      "close_date": "2026-12-07",
-      "rsi": 69.8,
-      "volume": 1011633
-    },
-    {
-      "symbol": "FCF",
-      "setups": [
-        "oversold"
-      ],
-      "price": 19.14,
-      "close_date": "2026-12-07",
-      "rsi": 25.0,
-      "volume": 1042600
-    },
-    {
-      "symbol": "LBTYK",
-      "setups": [
-        "breakout_20d"
-      ],
-      "price": 10.79,
-      "close_date": "2026-12-07",
-      "rsi": 69.6,
-      "volume": 1845813
-    },
-    {
-      "symbol": "RSKD",
-      "setups": [
-        "bull_flag"
-      ],
-      "price": 10.41,
-      "close_date": "2026-12-07",
-      "rsi": 60.7,
-      "volume": 1775453
-    },
-    {
-      "symbol": "ELRY",
-      "setups": [
-        "oversold_bounce"
-      ],
-      "price": 6.95,
-      "close_date": "2026-12-07",
-      "rsi": 39.0,
-      "volume": 2497822
-    },
-    {
-      "symbol": "WSE",
-      "setups": [
-        "breakout_20d"
-      ],
-      "price": 11.9,
-      "close_date": "2026-12-07",
-      "rsi": 58.4,
-      "volume": 1457147
-    },
-    {
-      "symbol": "BLMN",
-      "setups": [
-        "bull_flag"
-      ],
-      "price": 11.0,
-      "close_date": "2026-12-07",
-      "rsi": 54.5,
-      "volume": 1554916
-    },
-    {
-      "symbol": "ETD",
-      "setups": [
-        "oversold_bounce"
-      ],
-      "price": 14.52,
-      "close_date": "2026-12-07",
-      "rsi": 30.3,
-      "volume": 1165883
-    },
-    {
-      "symbol": "MNRO",
-      "setups": [
-        "oversold"
-      ],
-      "price": 6.5,
-      "close_date": "2026-12-07",
-      "rsi": 25.5,
-      "volume": 2598088
-    },
-    {
-      "symbol": "NOMD",
-      "setups": [
-        "breakout_20d"
-      ],
-      "price": 12.37,
-      "close_date": "2026-12-07",
-      "rsi": 62.1,
-      "volume": 1320636
-    },
-    {
-      "symbol": "GDYN",
-      "setups": [
-        "breakout_20d"
-      ],
-      "price": 14.88,
-      "close_date": "2026-12-07",
-      "rsi": 70.3,
-      "volume": 1054473
-    },
-    {
-      "symbol": "NAVI",
-      "setups": [
-        "oversold"
-      ],
-      "price": 5.32,
-      "close_date": "2026-12-07",
-      "rsi": 28.5,
-      "volume": 2868457
-    },
-    {
-      "symbol": "GRFS",
-      "setups": [
-        "oversold_bounce"
-      ],
-      "price": 7.05,
-      "close_date": "2026-12-07",
-      "rsi": 32.8,
-      "volume": 2137724
-    },
-    {
-      "symbol": "XIFR",
-      "setups": [
-        "oversold"
-      ],
-      "price": 6.03,
-      "close_date": "2026-12-07",
-      "rsi": 22.3,
-      "volume": 2403010
-    },
-    {
-      "symbol": "SHOE",
-      "setups": [
-        "oversold"
-      ],
-      "price": 10.07,
-      "close_date": "2026-12-07",
-      "rsi": 29.1,
-      "volume": 1261093
-    },
-    {
-      "symbol": "APPS",
-      "setups": [
-        "reclaim_ma20"
-      ],
-      "price": 7.1,
-      "close_date": "2026-12-07",
-      "rsi": 44.9,
-      "volume": 1724946
-    },
-    {
-      "symbol": "VITL",
-      "setups": [
-        "reclaim_ma20"
-      ],
-      "price": 9.21,
-      "close_date": "2026-12-07",
-      "rsi": 51.7,
-      "volume": 1313799
-    },
-    {
-      "symbol": "ARVN",
-      "setups": [
-        "breakout_20d"
-      ],
-      "price": 8.35,
-      "close_date": "2026-12-07",
-      "rsi": 65.4,
-      "volume": 1433890
-    },
-    {
-      "symbol": "CRCT",
-      "setups": [
-        "breakout_20d"
-      ],
-      "price": 9.88,
-      "close_date": "2026-12-07",
-      "rsi": 76.0,
-      "volume": 1211692
-    },
-    {
-      "symbol": "GSBD",
-      "setups": [
-        "oversold"
-      ],
-      "price": 7.14,
-      "close_date": "2026-12-07",
-      "rsi": 19.0,
-      "volume": 1640122
-    },
-    {
-      "symbol": "EDHL",
-      "setups": [
-        "bull_flag"
-      ],
-      "price": 7.69,
-      "close_date": "2026-12-07",
-      "rsi": 73.7,
-      "volume": 1458546
-    },
-    {
-      "symbol": "STFS",
-      "setups": [
-        "breakout_20d"
-      ],
-      "price": 5.97,
-      "close_date": "2026-12-07",
-      "rsi": 71.4,
-      "volume": 1828833
-    },
-    {
-      "symbol": "SB",
-      "setups": [
-        "breakout_20d"
-      ],
-      "price": 8.38,
-      "close_date": "2026-12-07",
-      "rsi": 60.9,
-      "volume": 1302221
-    },
-    {
-      "symbol": "MNTN",
-      "setups": [
-        "breakout_20d"
-      ],
-      "price": 5.63,
-      "close_date": "2026-12-07",
-      "rsi": 43.2,
-      "volume": 1929234
-    },
-    {
-      "symbol": "PAX",
-      "setups": [
-        "bull_flag"
-      ],
-      "price": 9.8,
-      "close_date": "2026-12-07",
-      "rsi": 51.3,
-      "volume": 1012320
-    },
-    {
-      "symbol": "CWH",
-      "setups": [
-        "breakout_20d"
-      ],
-      "price": 5.09,
-      "close_date": "2026-12-07",
-      "rsi": 60.4,
-      "volume": 1917785
-    },
-    {
-      "symbol": "GTN",
-      "setups": [
-        "bull_flag"
-      ],
-      "price": 6.88,
-      "close_date": "2026-12-07",
-      "rsi": 73.3,
-      "volume": 1338082
-    },
-    {
-      "symbol": "GOOD",
-      "setups": [
-        "oversold"
-      ],
-      "price": 8.93,
-      "close_date": "2026-12-07",
-      "rsi": 26.7,
-      "volume": 1028171
-    },
-    {
-      "symbol": "SMWB",
-      "setups": [
-        "reclaim_ma20"
-      ],
-      "price": 8.11,
-      "close_date": "2026-12-07",
-      "rsi": 48.4,
-      "volume": 1126217
-    },
-    {
-      "symbol": "CRMD",
-      "setups": [
-        "bull_flag"
-      ],
-      "price": 5.7,
-      "close_date": "2026-12-07",
-      "rsi": 49.2,
-      "volume": 1445153
-    },
-    {
-      "symbol": "CDNL",
-      "setups": [
-        "oversold"
-      ],
-      "price": 5.01,
-      "close_date": "2026-12-07",
-      "rsi": 27.3,
-      "volume": 1488510
-    },
-    {
-      "symbol": "ACCO",
-      "setups": [
-        "reclaim_ma20"
-      ],
-      "price": 5.51,
-      "close_date": "2026-12-07",
-      "rsi": 58.8,
-      "volume": 1084156
+      "price": 671.1,
+      "at": "10:15 AM",
+      "bar_start": "10:10",
+      "bar_index": 8,
+      "or_high": 670.88,
+      "or_low": 666.4,
+      "pct_over": 0.03
     }
   ]
 }
