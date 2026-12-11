@@ -1,0 +1,21 @@
+facts: BIRK: no quarterly revenue or net income in the XBRL facts
+facts: SNY: no quarterly revenue or net income in the XBRL facts
+facts: GMAB: no quarterly revenue or net income in the XBRL facts
+facts: ZTO: no quarterly revenue or net income in the XBRL facts
+facts: BIP: no quarterly revenue or net income in the XBRL facts
+facts: BNS: no quarterly revenue or net income in the XBRL facts
+facts: MNDY: no quarterly revenue or net income in the XBRL facts
+facts: MDA: no quarterly revenue or net income in the XBRL facts
+facts: EMBJ: no quarterly revenue or net income in the XBRL facts
+facts: OZK: SEC has no data at https://data.sec.gov/api/xbrl/companyfacts/CIK0001569650.json (no XBRL filings for this CIK?)
+facts: BEPC: no quarterly revenue or net income in the XBRL facts
+facts: YMM: no quarterly revenue or net income in the XBRL facts
+facts: GGAL: no quarterly revenue or net income in the XBRL facts
+facts: HAFN: no quarterly revenue or net income in the XBRL facts
+facts: NMZ: no quarterly revenue or net income in the XBRL facts
+facts: GDS: no quarterly revenue or net income in the XBRL facts
+facts: QFIN: no quarterly revenue or net income in the XBRL facts
+facts: EGG: no quarterly revenue or net income in the XBRL facts
+facts: OXLC: no quarterly revenue or net income in the XBRL facts
+facts: EDHL: no quarterly revenue or net income in the XBRL facts
+facts: WB: no quarterly revenue or net income in the XBRL facts
