@@ -71,9 +71,9 @@ jobs:
           python .github/automation/run_chain.py --data data "${flags[@]}" "${LIST[@]}"
 
       - name: Short list (shadow trial, never fails the job)
-        if: always() && inputs.short_list
+        if: ${{ !cancelled() && inputs.short_list }}
         continue-on-error: true
-        timeout-minutes: 20
+        timeout-minutes: 10
         run: python .github/automation/shadow_short.py --data data
 
       - name: Artifact

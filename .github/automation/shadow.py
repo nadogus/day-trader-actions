@@ -494,7 +494,7 @@ def main(argv=None):
                         or str(swl.get("date") or day.isoformat()) != day.isoformat():
                     raise ValueError("it is not the short list of %s" % day.isoformat())
             except (OSError, ValueError) as e:
-                raise ShortListMissing("%s: %s" % (swl_path, e))
+                raise ShortListMissing("%s: %s" % (os.path.basename(swl_path), e))
             ssyms = []
             for h in swl.get("hits", []):
                 s_ = str(h.get("symbol") or "").upper()
