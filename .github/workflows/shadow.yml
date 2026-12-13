@@ -27,7 +27,7 @@ concurrency:
 jobs:
   shadow:
     runs-on: ubuntu-latest
-    timeout-minutes: 30
+    timeout-minutes: 45
     steps:
       - name: Code (main)
         uses: actions/checkout@v5
@@ -51,9 +51,9 @@ jobs:
           DAY: ${{ inputs.date }}
         run: |
           if [ -n "$DAY" ]; then
-            python .github/automation/shadow.py --data data --date "$DAY"
+            python .github/automation/shadow.py --data data --date "$DAY" --short
           else
-            python .github/automation/shadow.py --data data
+            python .github/automation/shadow.py --data data --short
           fi
 
       - name: Save to the results branch

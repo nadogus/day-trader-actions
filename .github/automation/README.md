@@ -77,3 +77,45 @@ Sonuçlar `results` dalında: `shadow/trades.csv` (her hisse bir satır) ve
 `shadow/summary.md` (kazanma oranı, ortalama R, toplam R, en kötü düşüş; ayrıca
 her günün ilk 3 sinyali). Geçmiş bir gün elle yeniden çalıştırılabilir
 (Actions > Shadow test > Run workflow > tarih).
+
+### Satış (short) kolu - deneme
+
+`shadow.yml` artık `shadow.py --short` ile çalışır: alışın birebir aynası, sanal.
+Orijinal araçlar sadece alış yönünde olduğu için ayna kural `shadow_short.py`
+içindedir (orijinal dosyalara dokunulmadı, `trader-*` klasörleri aynı).
+
+- Liste: alış taramasıyla aynı evren (`trader/universe.txt`), aynı 5 dakikalık
+  veri, aynı filtreler (en az 5 dolar, hacim tabanı), aynı en çok işlem gören
+  200 aday sınırı, aynı 10:15 kesimi. Fark: açılış aralığının ALTINA ilk kapanan
+  mum "short sinyali" olur. Liste CANLI, 10:15 işinde (`orb.yml`, alış
+  taramasından sonra ayrı bir adım, `continue-on-error`) `shadow_short.py
+  --data data` ile kurulur ve `shadow/short_watchlist.json` olarak kaydedilir.
+  16:20'de tarama YAPILMAZ: hacim o günün tamamı olurdu (geleceği görmek).
+  `shadow.py --short` sadece o günün kayıtlı listesini okur; dosya yoksa ya da
+  başka günün ise short kolu o gün atlanır (`today.md`: "short listesi
+  10:15'te alinamadi"), alış çıktıları etkilenmez.
+- Giriş: `trader-entry` kuralı, grafiğin fiyatları -1 ile çarpılmış hâline
+  uygulanır ve sonuç geri çevrilir (aynı 09:45 ile 15:30 pencereleri).
+- Plan: stop = aralık ortası (yukarı yuvarlanır), hedef = girişin 2R altı,
+  15:55'te kapanış. Aynı mumda stop ve hedef = stop. Maliyet ve "risk yok"
+  kuralı alışla aynı. 10:15'ten önce tetiklenen, 10:15 mumunun açılışından
+  girilir; fiyat o an stopun üstündeyse işlem yok (`stale`).
+- Yeni dosyalar (`results` dalı, `shadow/`): `trades_short.csv` (alışla aynı
+  sütunlar), `short_watchlist.json` (10:15'te kaydedilen short listesi). `trades.csv` hiç
+  değişmez. `summary.md`'ye "Satış (short) kolu - deneme", karşılaştırma ve
+  günlük long/short tabloları eklenir. Önce alış çıktıları (`trades.csv`,
+  `summary.md`, `today.md`) yazılır, sonra short kolu çalışır ve `summary.md` /
+  `today.md` short bölümüyle yeniden yazılır. Short kolu hata verirse uyarı ve
+  sebep yazılır, kayıtlı eski short satırları özette kalır.
+
+Sınırlar:
+
+- Geçmişe dönük doldurma (backfill) yok: liste sadece canlı 10:15'te kurulur
+  (Yahoo'nun ücretsiz 5 dakikalık geçmişi de yaklaşık 5 işlem günüdür), kol
+  çalıştığı günden itibaren birikir. İş geç başlarsa mumlar yine 10:15'te
+  kesilir ama hacim yedeği (Yahoo toplam hacmi) o anki değer olur.
+- Gölge takip açığa satış kısıtlarını yok sayar: ödünç hisse bulunamaması,
+  ödünç ücreti, SSR (%10 düşüşte uptick kuralı), zor ödünç (HTB) listeleri.
+  Gerçek sonuç daha kötü olabilir.
+- İki kol birbirinden bağımsızdır. "Birlikte" satırı düz toplamdır, bir
+  portföy simülasyonu değildir (sermaye, aynı anda açık pozisyon yok sayılır).
