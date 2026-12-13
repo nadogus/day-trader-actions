@@ -21,6 +21,10 @@ A trade whose risk (entry - stop) is below one cent or the round-trip cost is "n
 
 Writes data/shadow/trades.csv (one row per hit, re-running a day replaces that
 day) and data/shadow/summary.md.
+
+--short adds the mirror image (satış kolu, see shadow_short.py): breakdowns below
+the opening-range low, written to data/shadow/trades_short.csv and short_watchlist.json.
+trades.csv does not change.
 """
 
 import argparse
@@ -67,6 +71,14 @@ def reclassify(rows, cost):
 
 def load_entry_module():
     spec = importlib.util.spec_from_file_location("trader_entry", os.path.join(ROOT, "trader-entry", "entry.py"))
+    mod = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(mod)
+    return mod
+
+
+def load_short_module():
+    spec = importlib.util.spec_from_file_location("shadow_short", os.path.join(os.path.dirname(os.path.abspath(__file__)),
+                                                                              "shadow_short.py"))
     mod = importlib.util.module_from_spec(spec)
     spec.loader.exec_module(mod)
     return mod
@@ -184,7 +196,50 @@ def stats(rows):
             "avg_loss": sum(losses) / len(losses) if losses else 0.0, "max_dd": dd}
 
 
-def write_summary(path, rows, cost):
+def _row_order(r):
+    return (r["date"], clock_minutes(r["trigger_time"]), r["symbol"])
+
+
+def short_summary(lines, block, rows, short_rows):
+    """Appends the short arm (deneme): its two blocks, a comparison on the days both arms ran, a daily table."""
+    traded_l = [r for r in rows if r["status"] == "traded"]
+    traded_s = [r for r in short_rows if r["status"] == "traded"]
+    days_s = sorted({r["date"] for r in short_rows})
+    first3 = []
+    for d in days_s:
+        first3 += first_three([r for r in traded_s if r["date"] == d])
+    lines += ["", "## Satış (short) kolu - deneme", "",
+              "Kural: alışın aynası. 10:15 listesi = açılış aralığının altına kapanan ilk mum; stop = aralık ortası "
+              "(yukarı yuvarlanır), hedef = girişin 2R altı, 15:55'te kapanış. Aynı mumda stop ve hedef = stop. Aynı maliyet.", "",
+              "Gölge takip açığa satış kısıtlarını yok sayar: ödünç hisse bulunamaması, ödünç ücreti, SSR (%10 düşüşte "
+              "uptick kuralı), HTB listeleri. Gerçek sonuç daha kötü olabilir.", ""]
+    block("Tüm sinyaller", traded_s, "###")
+    block("İlk 3 sinyal", first3, "###")
+    both = sorted({r["date"] for r in rows} & set(days_s))
+    lines += ["## Karşılaştırma (yalnızca iki kolun da olduğu günler)", ""]
+    if not both:
+        lines += ["Henüz ortak gün yok.", ""]
+    else:
+        lg = [r for r in traded_l if r["date"] in both]
+        sh_ = [r for r in traded_s if r["date"] in both]
+        lines += ["| Kol | İşlem | Kazanma | Ort. R | Toplam R | En kötü düşüş |", "| --- | --- | --- | --- | --- | --- |"]
+        for name, rs in (("Alış (long)", lg), ("Satış (short)", sh_),
+                         ("Birlikte", sorted(lg + sh_, key=_row_order))):
+            s = stats(rs)
+            lines.append("| %s | %s |" % (name, ("%d | %%%.0f | %+.2f | %+.1f | %.1f" % (
+                s["n"], s["win_rate"], s["avg"], s["total"], s["max_dd"])) if s else "0 | - | - | - | -"))
+        lines.append("")
+    all_days = sorted({r["date"] for r in rows} | set(days_s))
+    lines += ["## Günlük (long / short)", "", "| Gün | Long R | Short R | Toplam |", "| --- | --- | --- | --- |"]
+    for d in all_days[-30:]:
+        sl = stats([r for r in traded_l if r["date"] == d])
+        ss = stats([r for r in traded_s if r["date"] == d])
+        tot = (sl["total"] if sl else 0.0) + (ss["total"] if ss else 0.0)
+        lines.append("| %s | %s | %s | %s |" % (d, "%+.1f" % sl["total"] if sl else "-",
+                                               "%+.1f" % ss["total"] if ss else "-", "%+.1f" % tot if sl or ss else "-"))
+
+
+def write_summary(path, rows, cost, short_rows=None):
     traded = [r for r in rows if r["status"] == "traded"]
     days = sorted({r["date"] for r in rows})
     first3 = []
@@ -196,9 +251,9 @@ def write_summary(path, rows, cost):
              "(stop aynı, hedef yeni girişe göre 2R; fiyat o an stopun altındaysa işlem yok). Aynı mumda stop ve hedef = stop sayılır. Taraf başı maliyet %%%.2f. Riski gidiş-dönüş maliyetinden (veya 1 sentten) küçük olan işlem sayılmaz." % (cost * 100), "",
              "Gün sayısı: %d. Toplam tarama sonucu: %d, işleme dönüşen: %d." % (len(days), len(rows), len(traded)), ""]
 
-    def block(title, rs):
+    def block(title, rs, h="##"):
         s = stats(rs)
-        lines.append("## " + title)
+        lines.append(h + " " + title)
         lines.append("")
         if not s:
             lines.append("Henüz işlem yok.")
@@ -215,11 +270,25 @@ def write_summary(path, rows, cost):
     for d in days[-30:]:
         s = stats([r for r in traded if r["date"] == d])
         lines.append("| %s | %d | %s |" % (d, s["n"] if s else 0, "%+.1f" % s["total"] if s else "-"))
+    if short_rows is not None:
+        short_summary(lines, block, rows, short_rows)
     lines += ["", "1R = giriş ile stop arasındaki fark. +2R = riske edilenin iki katı kazanç.",
               "Bu bir geçmiş kaydıdır, tahmin değildir."]
     with open(path, "w", encoding="utf-8") as fh:
         fh.write("\n".join(lines) + "\n")
     return lines
+
+
+class _Self(object):
+    """The few shadow functions the short arm reuses (passed in, so shadow_short never imports shadow)."""
+    min_risk = staticmethod(min_risk)
+    no_risk_note = staticmethod(no_risk_note)
+    clock_minutes = staticmethod(clock_minutes)
+    late_entry = staticmethod(late_entry)
+    walk = staticmethod(walk)
+
+
+SELF = _Self()
 
 
 def main(argv=None):
@@ -232,6 +301,11 @@ def main(argv=None):
                     help="New York time the watchlist exists (default 10:15): setups that triggered earlier "
                          "are entered at the open of the first bar from this time, not at their old trigger")
     ap.add_argument("--cost", type=float, default=0.0005, help="cost per side as a fraction (default 0.0005)")
+    ap.add_argument("--short", action="store_true",
+                    help="also run the mirror-image short arm (trades_short.csv, short_watchlist.json)")
+    ap.add_argument("--short-watchlist", help="a ready short list (tests/offline): skips the universe scan")
+    ap.add_argument("--max-confirm", type=int, default=None,
+                    help="short list: v8 charts to confirm, most traded first (default: the scanner's 200; 0 = all)")
     a = ap.parse_args(argv)
 
     em = load_entry_module()
@@ -350,6 +424,40 @@ def main(argv=None):
                        r_net="%.3f" % (net / risk), pct_net="%.3f" % (100.0 * net / entry))
         new_rows.append(row)
 
+    short_all = short_today = None
+    short_err = ""
+    if a.short:
+        try:
+            ss = load_short_module()
+            xm = ss.load_exit_module()
+            if a.short_watchlist:
+                with open(a.short_watchlist, encoding="utf-8") as fh:
+                    swl = json.load(fh)
+                sdir = charts
+            else:
+                if a.offline:
+                    raise RuntimeError("--offline needs --short-watchlist for the short arm")
+                sdir = os.path.join(tmp, "charts_short")
+                swl = ss.build_short_list(data, day, today, wl, sdir, em, max_confirm=a.max_confirm)
+            ssyms = []
+            for h in swl.get("hits", []):
+                s_ = str(h.get("symbol") or "").upper()
+                if s_ and s_ not in ssyms:
+                    ssyms.append(s_)
+            short_today = ss.run_short(ssyms, day, today, sdir, em, xm, SELF, a.cost, a.list_time, FIELDS)
+            spath = os.path.join(out_dir, "trades_short.csv")
+            old_s = reclassify([r for r in read_rows(spath) if r.get("date") != day.isoformat()], a.cost)
+            short_all = old_s + short_today
+            short_all.sort(key=lambda r: (r["date"], clock_minutes(r["trigger_time"]), r["symbol"]))
+            with open(spath, "w", encoding="utf-8", newline="") as fh:
+                w = csv.DictWriter(fh, fieldnames=FIELDS)
+                w.writeheader()
+                w.writerows(short_all)
+        except Exception as e:  # the short arm is a trial: it must never cost the long outputs
+            short_all = short_today = None
+            short_err = str(e)
+            print("::warning::short arm failed: %s" % e)
+
     old_rows = reclassify([r for r in read_rows(csv_path) if r.get("date") != day.isoformat()], a.cost)
     rows = old_rows + new_rows
     rows.sort(key=lambda r: (r["date"], clock_minutes(r["trigger_time"]), r["symbol"]))
@@ -357,7 +465,7 @@ def main(argv=None):
         w = csv.DictWriter(fh, fieldnames=FIELDS)
         w.writeheader()
         w.writerows(rows)
-    summary = write_summary(os.path.join(out_dir, "summary.md"), rows, a.cost)
+    summary = write_summary(os.path.join(out_dir, "summary.md"), rows, a.cost, short_all)
 
     traded = [r for r in new_rows if r["status"] == "traded"]
     s = stats(traded)
@@ -385,6 +493,13 @@ def main(argv=None):
     if allt:
         rep += ["- **Başlangıçtan beri (%d gün):** %d işlem, kazanma %%%.0f, ortalama %+.2fR, toplam %+.1fR, en kötü düşüş %.1fR" % (
                     n_days, allt["n"], allt["win_rate"], allt["avg"], allt["total"], allt["max_dd"])]
+    if a.short:
+        if short_today is None:
+            rep.append("- **Bugün, short kolu:** short listesi alınamadı")
+        else:
+            st = [r for r in short_today if r["status"] == "traded"]
+            sst = stats(st)
+            rep.append("- **Bugün, short kolu:** %d işlem, toplam %+.1fR" % (len(st), sst["total"] if sst else 0.0))
     rep += ["", "Ayrıntı: `results` dalı, `shadow/summary.md` ve `shadow/trades.csv`.",
             "1R = giriş ile stop arasındaki fark. Tek gün bir şey kanıtlamaz."]
     with open(os.path.join(out_dir, "today.md"), "w", encoding="utf-8") as fh:
