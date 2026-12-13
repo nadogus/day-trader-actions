@@ -18,6 +18,10 @@ on:
       timeout:
         type: number
         default: 60
+      short_list:
+        description: "also save today's short (breakdown) list for the shadow test (shadow_short.py)"
+        type: boolean
+        default: false
     secrets:
       SEC_USER_AGENT:
         required: false
@@ -65,6 +69,12 @@ jobs:
           flags=()
           if [ "$TRADING_DAY_ONLY" = "true" ]; then flags+=(--trading-day-only); fi
           python .github/automation/run_chain.py --data data "${flags[@]}" "${LIST[@]}"
+
+      - name: Short list (shadow trial, never fails the job)
+        if: always() && inputs.short_list
+        continue-on-error: true
+        timeout-minutes: 20
+        run: python .github/automation/shadow_short.py --data data
 
       - name: Artifact
         if: always() && steps.run.outputs.paths != ''

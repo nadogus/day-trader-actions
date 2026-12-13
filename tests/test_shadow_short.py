@@ -203,6 +203,14 @@ class Symmetry(unittest.TestCase):
         self.assertNotEqual(t["status"], "triggered")
         self.assertIsNone(t["trigger"])
 
+    def test_no_trigger_note_uses_real_positive_prices(self):
+        import datetime
+        ch = em.parse_chart(json.dumps(make_chart(bars_for(OR, {}), "TSLA")), "TSLA")
+        t = ss.short_trigger(ch, datetime.date(2026, 10, 19), em)
+        self.assertNotIn("$-", t["reason"])
+        self.assertIn("range low $100.00", t["reason"])
+        self.assertNotIn("high", t["reason"])
+
     def test_walk_on_negated_bars_is_the_mirror_walk(self):
         import datetime
         ch = em.parse_chart(json.dumps(make_chart(bars_for(OR, {13: (99.4, 101.5, 96.0, 99.0)}), "TSLA")), "TSLA")
@@ -311,8 +319,12 @@ class ScanShort(unittest.TestCase):
         os.makedirs(os.path.join(tmp, "trader"))
         with open(os.path.join(tmp, "trader", "universe.txt"), "w", encoding="utf-8") as fh:
             fh.write("DWN|Down Inc\nUPP|Up Inc\n")
-        down_bars = bars_for(OR, {4: (100.4, 100.5, 99.3, 99.5)})
-        text = json.dumps(make_chart(down_bars, "DWN"))
+        _, spark_down0 = self.full([100.0, 99.0, 99.2, 99.3, 99.4, 99.5])
+        full_down, _ = self.full([100.0, 99.0, 99.2, 99.3, 99.4, 99.5])
+        text = json.dumps({"chart": {"result": [{"meta": {"symbol": "DWN"}, "timestamp": full_down["t"],
+                                                  "indicators": {"quote": [{"open": full_down["o"], "high": full_down["h"],
+                                                                            "low": full_down["l"], "close": full_down["c"],
+                                                                            "volume": full_down["v"]}]}}], "error": None}})
         _, spark_down = self.full([100.0, 99.0, 99.2, 99.3, 99.4, 99.5])
         spark_down = dict(spark_down)
         _, spark_up = self.full([101.0, 102.0, 103.0, 104.0, 105.0, 106.0])
@@ -324,20 +336,20 @@ class ScanShort(unittest.TestCase):
         sc.PAUSE = 0
         self.addCleanup(lambda: (setattr(sc, "fetch_spark", saved[0]), setattr(sc, "yahoo_get", saved[1]),
                                  setattr(sc, "PAUSE", saved[2])))
-        # 5d window (day is not today), the chart's bars decide the hit: bar 4 closes 99.5 vs range low 100.0 -> too slow
+        # 5d window (day is not today). The v8 chart (bar 4 closes 99.5, range low 100.0 -> no hit by close) is NOT
+        # what decides here: the stub spark/v8 data below is, and the day's later bars are never read.
         wl = {"filters": {"min_price": 5, "min_volume": 0}, "or_minutes": 15}
         today = datetime.date(2026, 10, 20)
-        doc = ss.build_short_list(tmp, self.day, today, wl, os.path.join(tmp, "charts"), em, sc=sc)
+        doc = ss.build_short_list(tmp, self.day, today, wl, sc=sc)
         self.assertEqual(calls, [("5d", "5m")])
         self.assertEqual(doc["mode"], "orb_short")
         self.assertEqual(doc["as_of"], "2026-10-19 10:15 ET")
         self.assertEqual([h["symbol"] for h in doc["hits"]], ["DWN"])
-        self.assertTrue(os.path.exists(os.path.join(tmp, "charts", "DWN.json")))
-        self.assertFalse(os.path.exists(os.path.join(tmp, "charts", "UPP.json")))
+        self.assertEqual(doc["date"], "2026-10-19")
         with open(os.path.join(tmp, "shadow", "short_watchlist.json"), encoding="utf-8") as fh:
             self.assertEqual(json.load(fh)["hits"], doc["hits"])
         with self.assertRaises(sc.ScanError):
-            ss.build_short_list(tmp, self.day, datetime.date(2026, 10, 30), wl, os.path.join(tmp, "c2"), em, sc=sc)
+            ss.build_short_list(tmp, self.day, datetime.date(2026, 10, 30), wl, sc=sc)
 
 
 class LongUnchanged(ShortBase):
@@ -405,20 +417,128 @@ class LongUnchanged(ShortBase):
         self.assertIn("| Birlikte | 2 |", text)
         self.assertIn("| %s | +1.5 | -0.5 | +1.0 |" % DAY, text)
 
-    def test_a_failing_short_arm_still_writes_the_long_outputs(self):
+    def second_data(self):
+        data2 = os.path.join(self.tmp, "data2")
+        os.makedirs(os.path.join(data2, "trader"))
+        shutil.copy(os.path.join(self.data, "trader", "watchlist.json"), os.path.join(data2, "trader", "watchlist.json"))
+        return data2
+
+    def test_missing_short_list_skips_the_arm_with_a_note(self):
         charts = self.long_charts()
         self.write_charts(charts)
         self.write_lists(list(charts), [])
         self.run_main()
         plain = self.read("trades.csv")
-        data2 = os.path.join(self.tmp, "data2")
-        os.makedirs(os.path.join(data2, "trader"))
-        shutil.copy(os.path.join(self.data, "trader", "watchlist.json"), os.path.join(data2, "trader", "watchlist.json"))
-        out = self.run_main(["--short", "--short-watchlist", os.path.join(self.tmp, "missing.json")], data=data2)
+        data2 = self.second_data()
+        out = self.run_main(["--short"], data=data2)      # no short_watchlist.json saved at 10:15
         self.assertIn("::warning::", out)
         self.assertEqual(self.read("trades.csv", data2), plain)
         self.assertNotIn("Satış (short)", self.read("summary.md", data2))
-        self.assertIn("short listesi alınamadı", self.read("today.md", data2))
+        self.assertIn("short listesi 10:15'te alinamadi", self.read("today.md", data2))
+        self.assertFalse(os.path.exists(os.path.join(data2, "shadow", "trades_short.csv")))
+
+    def test_short_list_of_another_day_is_not_used(self):
+        charts = self.long_charts()
+        self.write_charts(charts)
+        self.write_lists(list(charts), [])
+        data2 = self.second_data()
+        os.makedirs(os.path.join(data2, "shadow"))
+        with open(os.path.join(data2, "shadow", "short_watchlist.json"), "w", encoding="utf-8") as fh:
+            json.dump({"mode": "orb_short", "date": "2026-10-16", "as_of": "2026-10-16 10:15 ET",
+                       "hits": [{"symbol": "EARLY"}]}, fh)
+        self.run_main(["--short"], data=data2)
+        self.assertIn("short listesi 10:15'te alinamadi", self.read("today.md", data2))
+        self.assertFalse(os.path.exists(os.path.join(data2, "shadow", "trades_short.csv")))
+
+    def test_saved_short_list_is_read_and_never_scanned(self):
+        rest = {12: (100.4, 100.5, 99.3, 99.4)}
+        fill(rest, 13, 100.5)
+        self.write_charts({"AAA": bars_for(OR, rest)})
+        self.write_lists([], [])
+        os.makedirs(os.path.join(self.data, "shadow"))
+        with open(os.path.join(self.data, "shadow", "short_watchlist.json"), "w", encoding="utf-8") as fh:
+            json.dump({"mode": "orb_short", "date": DAY, "as_of": DAY + " 10:15 ET", "hits": [{"symbol": "AAA"}]}, fh)
+        self.run_main(["--short"])
+        self.assertIn("AAA", self.read("trades_short.csv"))
+        self.assertIn("- **Bugün, short kolu:** 1 işlem", self.read("today.md"))
+
+    def test_short_arm_that_trades_leaves_trades_csv_identical(self):
+        charts = self.long_charts()
+        self.write_charts(charts)
+        self.write_lists(list(charts), [])
+        self.run_main()
+        plain = self.read("trades.csv")
+        rest = {12: (100.4, 100.5, 99.3, 99.4), 20: (99.4, 99.5, 96.1, 96.5)}
+        fill(rest, 21, 96.5)
+        self.write_charts({"SHT": bars_for(OR, rest)})
+        p = self.write_lists(list(charts), ["SHT"])
+        data2 = self.second_data()
+        self.run_main(["--short", "--short-watchlist", p], data=data2)
+        self.assertEqual(self.read("trades.csv", data2), plain)
+        self.assertIn("SHT,traded", self.read("trades_short.csv", data2))
+        summary = self.read("summary.md", data2)
+        self.assertIn("Satış (short) kolu - deneme", summary)
+        self.assertIn("- **Bugün, short kolu:** 1 işlem, toplam +1.9R", self.read("today.md", data2))
+
+    def test_short_arm_raising_mid_scan_keeps_long_files_and_old_short_section(self):
+        charts = self.long_charts()
+        self.write_charts(charts)
+        self.write_lists(list(charts), [])
+        self.run_main()
+        plain = self.read("trades.csv")
+        plain_today = self.read("today.md")
+        data2 = self.second_data()
+        # a day of short history is already saved
+        os.makedirs(os.path.join(data2, "shadow"))
+        row = {k: "" for k in shadow.FIELDS}
+        row.update(date="2026-10-16", symbol="OLD", status="traded", trigger_time="10:35 AM", r_net="1.0", risk="1.0",
+                   entry="100.0")
+        with open(os.path.join(data2, "shadow", "trades_short.csv"), "w", encoding="utf-8", newline="") as fh:
+            w = csv.DictWriter(fh, fieldnames=shadow.FIELDS)
+            w.writeheader()
+            w.writerow(row)
+        real = shadow.load_short_module
+
+        def boom_module():
+            m = real()
+
+            def boom(*a, **k):
+                raise RuntimeError("scan died halfway")
+            m.run_short = boom
+            return m
+        shadow.load_short_module = boom_module
+        self.addCleanup(setattr, shadow, "load_short_module", real)
+        p = self.write_lists(list(charts), ["EARLY"])
+        out = self.run_main(["--short", "--short-watchlist", p], data=data2)
+        self.assertIn("::warning::short arm failed: scan died halfway", out)
+        self.assertEqual(self.read("trades.csv", data2), plain)
+        self.assertIn("Satış (short) kolu - deneme", self.read("summary.md", data2))   # fallback to the saved rows
+        today = self.read("today.md", data2)
+        self.assertTrue(today.startswith(plain_today.split("- **Başlangıçtan")[0]))
+        self.assertIn("scan died halfway", today)
+
+    def test_long_files_exist_before_the_short_arm_starts(self):
+        charts = self.long_charts()
+        self.write_charts(charts)
+        p = self.write_lists(list(charts), ["EARLY"])
+        real = shadow.load_short_module
+        seen = {}
+
+        def spy():
+            m = real()
+            orig = m.run_short
+
+            def run_short(*a, **k):
+                seen["trades"] = os.path.exists(os.path.join(self.data, "shadow", "trades.csv"))
+                seen["summary"] = os.path.exists(os.path.join(self.data, "shadow", "summary.md"))
+                seen["today"] = os.path.exists(os.path.join(self.data, "shadow", "today.md"))
+                return orig(*a, **k)
+            m.run_short = run_short
+            return m
+        shadow.load_short_module = spy
+        self.addCleanup(setattr, shadow, "load_short_module", real)
+        self.run_main(["--short", "--short-watchlist", p])
+        self.assertEqual(seen, {"trades": True, "summary": True, "today": True})
 
     def test_short_rerun_replaces_the_day(self):
         rest = {12: (100.4, 100.5, 99.3, 99.4)}

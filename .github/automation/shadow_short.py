@@ -19,6 +19,7 @@ import datetime
 import importlib.util
 import json
 import os
+import time
 from decimal import Decimal, ROUND_CEILING
 
 ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
@@ -136,9 +137,10 @@ def scan_orb_short(sc, stage1, symbols, day, cutoff, or_minutes, min_price=0.0, 
     return hits, counts, failed
 
 
-def build_short_list(data, day, today, wl, charts_dir, em, sc=None, list_time="10:15", max_confirm=None):
-    """Scan the universe for breakdowns as the 10:15 ORB scan does for breakouts, save the
-    confirmed candidates' raw v8 charts into charts_dir and write data/shadow/short_watchlist.json.
+def build_short_list(data, day, today, wl, sc=None, list_time="10:15", max_confirm=None):
+    """Scan the universe for breakdowns as the 10:15 ORB scan does for breakouts and write
+    data/shadow/short_watchlist.json. Meant to run LIVE at 10:15 (orb.yml): the volume
+    fallback (Yahoo's regularMarketVolume) is only free of lookahead at that moment.
     -> the document (dict). Raises sc.ScanError when it cannot be built."""
     sc = sc or load_scan_module()
     if (today - day).days > 6:
@@ -156,32 +158,49 @@ def build_short_list(data, day, today, wl, charts_dir, em, sc=None, list_time="1
     cutoff = datetime.datetime.combine(day, sc.parse_hhmm(list_time))
     rng = "1d" if day == today else "5d"
     stage1, failed1 = sc.fetch_spark(symbols, rng, "%dm" % sc.BAR_MIN, sc.PAUSE)
-    os.makedirs(charts_dir, exist_ok=True)
 
     def confirm(sym):
         if sc.PAUSE:
             sc.SLEEP(sc.PAUSE)
-        text = sc.yahoo_get(sc.chart_path(sym, rng, "%dm" % sc.BAR_MIN))
-        with open(os.path.join(charts_dir, em.yahoo_symbol(sym) + ".json"), "w", encoding="utf-8") as fh:
-            fh.write(text)
-        return sc.parse_chart(text, sym)
+        return sc.parse_chart(sc.yahoo_get(sc.chart_path(sym, rng, "%dm" % sc.BAR_MIN)), sym)
 
     hits, counts, failed2 = scan_orb_short(sc, stage1, symbols, day, cutoff, or_minutes, min_price, min_volume,
                                            confirm, sc.MAX_CONFIRM if max_confirm is None else max_confirm)
     nfailed = len(set(failed1) | set(failed2))
-    doc = {"created_by": "shadow_short", "mode": "orb_short", "as_of": "%s %s ET" % (day.isoformat(), list_time),
+    doc = {"created_by": "shadow_short", "mode": "orb_short", "date": day.isoformat(),
+           "as_of": "%s %s ET" % (day.isoformat(), list_time),
            "universe": len(symbols), "scanned": counts["scanned"], "failed": nfailed,
            "unconfirmed": counts["unconfirmed"], "source": "yahoo", "or_minutes": or_minutes, "interval": "5m",
            "filters": {"min_price": min_price, "min_volume": min_volume}, "counts": counts, "hits": hits}
     out = os.path.join(data, "shadow")
     os.makedirs(out, exist_ok=True)
-    with open(os.path.join(out, "short_watchlist.json"), "w", encoding="utf-8") as fh:
+    path = os.path.join(out, "short_watchlist.json")
+    with open(path + ".tmp", "w", encoding="utf-8") as fh:
         json.dump(doc, fh, indent=2)
         fh.write("\n")
+    os.replace(path + ".tmp", path)
     return doc
 
 
 # ---------------------------------------------------------------- entry + plan
+
+def real_reason(res):
+    """entry.py's reason for the negated chart talks about negative prices and the range HIGH.
+    Rewrite it with the real positive prices and the range low; other reasons carry no prices."""
+    lvl, last = res.get("level"), res.get("last")
+    if lvl is None or res.get("status") not in ("waiting", "expired"):
+        return res.get("reason") or ""
+    low = -lvl
+    if res["status"] == "expired":
+        return "no close below the range low $%.2f by %s, the last time for a new entry" % (
+            low, res.get("no_entries_after"))
+    if not last:
+        return res.get("reason") or ""
+    close = -last["close"]
+    gap = close - low
+    return "last close $%.2f (%s bar), $%.2f %s the range low $%.2f (%+.2f%%)" % (
+        close, last["bar_start"], abs(gap), "over" if gap >= 0 else "under", low, 100.0 * (close / low - 1))
+
 
 def short_trigger(chart, day, em):
     """trader-entry's rule on the negated chart, mapped back to real prices.
@@ -189,7 +208,7 @@ def short_trigger(chart, day, em):
     now = em.eastern_to_utc(datetime.datetime.combine(day, datetime.time(15, 55)))
     res = em.evaluate(negate_chart(chart), now)
     if res.get("status") != "triggered":
-        return {"status": res.get("status"), "reason": res.get("reason"), "trigger": None,
+        return {"status": res.get("status"), "reason": real_reason(res), "trigger": None,
                 "or_high": None, "or_low": None}
     tr = dict(res["trigger"])
     tr["price"] = -tr["price"] + 0.0
@@ -307,3 +326,48 @@ def run_short(symbols, day, today, charts_dir, em, xm, sh, cost, list_time, fiel
                        r_net="%.3f" % (net / risk), pct_net="%.3f" % (100.0 * net / entry))
         rows.append(row)
     return rows
+
+
+def main(argv=None):
+    """Live entry point for the 10:15 ORB job: build and save today's short list."""
+    import argparse
+    ap = argparse.ArgumentParser(description="Save today's short (breakdown) list, run at 10:15 New York.")
+    ap.add_argument("--data", required=True)
+    ap.add_argument("--date", help="YYYY-MM-DD New York (default today)")
+    ap.add_argument("--list-time", default="10:15")
+    ap.add_argument("--max-confirm", type=int, default=None,
+                    help="v8 charts to confirm, most traded first (default: the scanner's 200; 0 = all)")
+    a = ap.parse_args(argv)
+    sc = load_scan_module()
+    data = os.path.abspath(a.data)
+    today = sc.to_eastern(sc.parse_now(None)).date()
+    day = datetime.date.fromisoformat(a.date) if a.date else today
+    ok, why = sc.trading_day(day)
+    if not ok:
+        print("%s is not a trading day (%s): no short list." % (day, why))
+        return 0
+    wl = {}
+    try:
+        with open(os.path.join(data, "trader", "watchlist.json"), encoding="utf-8") as fh:
+            wl = json.load(fh)
+    except (OSError, ValueError):
+        pass  # same floors as the long scan when its file is missing
+    if not isinstance(wl, dict):
+        wl = {}
+    t0 = time.time()
+    try:
+        doc = build_short_list(data, day, today, wl, sc, a.list_time, a.max_confirm)
+    except sc.ScanError as e:
+        print("shadow_short.py: %s" % e)
+        return 1
+    print("Short list %s %s ET: %d hits, %d candidates, %d confirmed (%.0f s)." % (
+        day, a.list_time, len(doc["hits"]), doc["counts"]["candidates"], doc["counts"]["confirmed"], time.time() - t0))
+    for h in doc["hits"][:20]:
+        print("  %8s  %-6s %10.2f  range %.2f to %.2f  %.2f%% under" % (
+            h["at"], h["symbol"], h["price"], h["or_low"], h["or_high"], h["pct_under"]))
+    return 0
+
+
+if __name__ == "__main__":
+    import sys
+    sys.exit(main())

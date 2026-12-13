@@ -24,5 +24,6 @@ jobs:
       items: |
         trader-scanner|orb --at 10:15|okwrite=trader/watchlist.json
         trader-news||needs=trader/watchlist.json|ok=0,1
-      timeout: 30
+      timeout: 45
+      short_list: true
     secrets: inherit

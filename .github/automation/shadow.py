@@ -23,8 +23,9 @@ Writes data/shadow/trades.csv (one row per hit, re-running a day replaces that
 day) and data/shadow/summary.md.
 
 --short adds the mirror image (satış kolu, see shadow_short.py): breakdowns below
-the opening-range low, written to data/shadow/trades_short.csv and short_watchlist.json.
-trades.csv does not change.
+the opening-range low, written to data/shadow/trades_short.csv. It READS the list
+data/shadow/short_watchlist.json that orb.yml saves live at 10:15 (never a 16:20 scan:
+the day's volume would be lookahead). The long files are written first and do not change.
 """
 
 import argparse
@@ -279,6 +280,10 @@ def write_summary(path, rows, cost, short_rows=None):
     return lines
 
 
+class ShortListMissing(Exception):
+    pass
+
+
 class _Self(object):
     """The few shadow functions the short arm reuses (passed in, so shadow_short never imports shadow)."""
     min_risk = staticmethod(min_risk)
@@ -303,9 +308,8 @@ def main(argv=None):
     ap.add_argument("--cost", type=float, default=0.0005, help="cost per side as a fraction (default 0.0005)")
     ap.add_argument("--short", action="store_true",
                     help="also run the mirror-image short arm (trades_short.csv, short_watchlist.json)")
-    ap.add_argument("--short-watchlist", help="a ready short list (tests/offline): skips the universe scan")
-    ap.add_argument("--max-confirm", type=int, default=None,
-                    help="short list: v8 charts to confirm, most traded first (default: the scanner's 200; 0 = all)")
+    ap.add_argument("--short-watchlist", help="a short list file (tests); default <data>/shadow/short_watchlist.json, "
+                                              "saved live at 10:15 by shadow_short.py")
     a = ap.parse_args(argv)
 
     em = load_entry_module()
@@ -424,40 +428,7 @@ def main(argv=None):
                        r_net="%.3f" % (net / risk), pct_net="%.3f" % (100.0 * net / entry))
         new_rows.append(row)
 
-    short_all = short_today = None
-    short_err = ""
-    if a.short:
-        try:
-            ss = load_short_module()
-            xm = ss.load_exit_module()
-            if a.short_watchlist:
-                with open(a.short_watchlist, encoding="utf-8") as fh:
-                    swl = json.load(fh)
-                sdir = charts
-            else:
-                if a.offline:
-                    raise RuntimeError("--offline needs --short-watchlist for the short arm")
-                sdir = os.path.join(tmp, "charts_short")
-                swl = ss.build_short_list(data, day, today, wl, sdir, em, max_confirm=a.max_confirm)
-            ssyms = []
-            for h in swl.get("hits", []):
-                s_ = str(h.get("symbol") or "").upper()
-                if s_ and s_ not in ssyms:
-                    ssyms.append(s_)
-            short_today = ss.run_short(ssyms, day, today, sdir, em, xm, SELF, a.cost, a.list_time, FIELDS)
-            spath = os.path.join(out_dir, "trades_short.csv")
-            old_s = reclassify([r for r in read_rows(spath) if r.get("date") != day.isoformat()], a.cost)
-            short_all = old_s + short_today
-            short_all.sort(key=lambda r: (r["date"], clock_minutes(r["trigger_time"]), r["symbol"]))
-            with open(spath, "w", encoding="utf-8", newline="") as fh:
-                w = csv.DictWriter(fh, fieldnames=FIELDS)
-                w.writeheader()
-                w.writerows(short_all)
-        except Exception as e:  # the short arm is a trial: it must never cost the long outputs
-            short_all = short_today = None
-            short_err = str(e)
-            print("::warning::short arm failed: %s" % e)
-
+    # 1. the long arm is written FIRST, whatever the short arm does afterwards
     old_rows = reclassify([r for r in read_rows(csv_path) if r.get("date") != day.isoformat()], a.cost)
     rows = old_rows + new_rows
     rows.sort(key=lambda r: (r["date"], clock_minutes(r["trigger_time"]), r["symbol"]))
@@ -465,6 +436,10 @@ def main(argv=None):
         w = csv.DictWriter(fh, fieldnames=FIELDS)
         w.writeheader()
         w.writerows(rows)
+    spath = os.path.join(out_dir, "trades_short.csv")
+    # rows the short arm already saved (earlier days): kept in the summary even if the arm fails today
+    short_all = read_rows(spath) if a.short and os.path.exists(spath) else None
+    short_today = None
     summary = write_summary(os.path.join(out_dir, "summary.md"), rows, a.cost, short_all)
 
     traded = [r for r in new_rows if r["status"] == "traded"]
@@ -474,36 +449,89 @@ def main(argv=None):
     print(head)
     for r in new_rows:
         print("  %-6s %-10s %s %s %s" % (r["symbol"], r["status"], r["trigger_time"], r["outcome"], r["r_net"]))
-    # the daily report posted to the GitHub issue (shadow.yml)
-    ts = stats(traded)
-    day_first3 = first_three(traded)
-    f3 = stats(day_first3)
-    allt = stats([r for r in rows if r["status"] == "traded"])
-    n_days = len({r["date"] for r in rows})
-    rep = ["## %s gölge takip (sanal, para yok)" % day.isoformat(), "",
-           "Tarama sonucu: %d hisse, işleme dönüşen: %d." % (len(new_rows), len(traded)), ""]
-    if ts:
-        wins = sum(1 for r in traded if fnum(r["r_net"]) > 0)
-        rep += ["- **Bugün, tüm sinyaller:** %d işlem, %d kazanç / %d kayıp, toplam **%+.1fR**" % (
-                    ts["n"], wins, ts["n"] - wins, ts["total"]),
-                "- **Bugün, ilk 3 sinyal:** toplam **%+.1fR** (%s)" % (
-                    f3["total"], ", ".join("%s %s" % (r["symbol"], r["r_net"]) for r in day_first3))]
-    else:
-        rep.append("- Bugün işlem yok.")
-    if allt:
-        rep += ["- **Başlangıçtan beri (%d gün):** %d işlem, kazanma %%%.0f, ortalama %+.2fR, toplam %+.1fR, en kötü düşüş %.1fR" % (
-                    n_days, allt["n"], allt["win_rate"], allt["avg"], allt["total"], allt["max_dd"])]
-    if a.short:
-        if short_today is None:
-            rep.append("- **Bugün, short kolu:** short listesi alınamadı")
+
+    def write_today(short_line=None):
+        # the daily report posted to the GitHub issue (shadow.yml)
+        ts = stats(traded)
+        day_first3 = first_three(traded)
+        f3 = stats(day_first3)
+        allt = stats([r for r in rows if r["status"] == "traded"])
+        n_days = len({r["date"] for r in rows})
+        rep = ["## %s gölge takip (sanal, para yok)" % day.isoformat(), "",
+               "Tarama sonucu: %d hisse, işleme dönüşen: %d." % (len(new_rows), len(traded)), ""]
+        if ts:
+            wins = sum(1 for r in traded if fnum(r["r_net"]) > 0)
+            rep += ["- **Bugün, tüm sinyaller:** %d işlem, %d kazanç / %d kayıp, toplam **%+.1fR**" % (
+                        ts["n"], wins, ts["n"] - wins, ts["total"]),
+                    "- **Bugün, ilk 3 sinyal:** toplam **%+.1fR** (%s)" % (
+                        f3["total"], ", ".join("%s %s" % (r["symbol"], r["r_net"]) for r in day_first3))]
         else:
+            rep.append("- Bugün işlem yok.")
+        if allt:
+            rep += ["- **Başlangıçtan beri (%d gün):** %d işlem, kazanma %%%.0f, ortalama %+.2fR, toplam %+.1fR, en kötü düşüş %.1fR" % (
+                        n_days, allt["n"], allt["win_rate"], allt["avg"], allt["total"], allt["max_dd"])]
+        if short_line:
+            rep.append(short_line)
+        rep += ["", "Ayrıntı: `results` dalı, `shadow/summary.md` ve `shadow/trades.csv`.",
+                "1R = giriş ile stop arasındaki fark. Tek gün bir şey kanıtlamaz."]
+        with open(os.path.join(out_dir, "today.md"), "w", encoding="utf-8") as fh:
+            fh.write("\n".join(rep) + "\n")
+
+    write_today()
+
+    # 2. the short arm (deneme): reads the list saved live at 10:15, never scans at 16:20
+    if a.short:
+        short_line = None
+        try:
+            ss = load_short_module()
+            xm = ss.load_exit_module()
+            swl_path = a.short_watchlist or os.path.join(out_dir, "short_watchlist.json")
+            try:
+                with open(swl_path, encoding="utf-8") as fh:
+                    swl = json.load(fh)
+                if not isinstance(swl, dict) or swl.get("mode") != "orb_short" \
+                        or not str(swl.get("as_of", "")).startswith(day.isoformat()) \
+                        or str(swl.get("date") or day.isoformat()) != day.isoformat():
+                    raise ValueError("it is not the short list of %s" % day.isoformat())
+            except (OSError, ValueError) as e:
+                raise ShortListMissing("%s: %s" % (swl_path, e))
+            ssyms = []
+            for h in swl.get("hits", []):
+                s_ = str(h.get("symbol") or "").upper()
+                if s_ and s_ not in ssyms:
+                    ssyms.append(s_)
+            sdir = charts
+            if not a.offline:
+                sdir = os.path.join(tmp, "charts_short")
+                os.makedirs(sdir, exist_ok=True)
+                for sym in ssyms:
+                    try:
+                        text = em.yahoo_get(em.chart_path(sym, em.chart_range(day, today, "5m"), "5m"))
+                        with open(os.path.join(sdir, em.yahoo_symbol(sym) + ".json"), "w", encoding="utf-8") as fh:
+                            fh.write(text)
+                        time.sleep(0.4)
+                    except Exception:
+                        pass  # run_short marks the ticker as an error row
+            short_today = ss.run_short(ssyms, day, today, sdir, em, xm, SELF, a.cost, a.list_time, FIELDS)
+            old_s = reclassify([r for r in read_rows(spath) if r.get("date") != day.isoformat()], a.cost)
+            short_all = old_s + short_today
+            short_all.sort(key=lambda r: (r["date"], clock_minutes(r["trigger_time"]), r["symbol"]))
+            with open(spath, "w", encoding="utf-8", newline="") as fh:
+                w = csv.DictWriter(fh, fieldnames=FIELDS)
+                w.writeheader()
+                w.writerows(short_all)
             st = [r for r in short_today if r["status"] == "traded"]
             sst = stats(st)
-            rep.append("- **Bugün, short kolu:** %d işlem, toplam %+.1fR" % (len(st), sst["total"] if sst else 0.0))
-    rep += ["", "Ayrıntı: `results` dalı, `shadow/summary.md` ve `shadow/trades.csv`.",
-            "1R = giriş ile stop arasındaki fark. Tek gün bir şey kanıtlamaz."]
-    with open(os.path.join(out_dir, "today.md"), "w", encoding="utf-8") as fh:
-        fh.write("\n".join(rep) + "\n")
+            short_line = "- **Bugün, short kolu:** %d işlem, toplam %+.1fR" % (len(st), sst["total"] if sst else 0.0)
+        except ShortListMissing as e:
+            print("::warning::short list missing: %s" % e)
+            short_line = "- **Bugün, short kolu:** short listesi 10:15'te alinamadi (%s)" % e
+        except Exception as e:  # the short arm is a trial: it must never cost the long outputs
+            print("::warning::short arm failed: %s" % e)
+            short_line = "- **Bugün, short kolu:** hata verdi, atlandı (%s)" % e
+        summary = write_summary(os.path.join(out_dir, "summary.md"), rows, a.cost, short_all)
+        write_today(short_line)
+
     if os.environ.get("GITHUB_STEP_SUMMARY"):
         with open(os.environ["GITHUB_STEP_SUMMARY"], "a", encoding="utf-8") as fh:
             fh.write("## Bugün: %s\n\n" % head + "\n".join(summary) + "\n")
