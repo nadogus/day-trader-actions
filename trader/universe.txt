@@ -15,6 +15,7 @@ AAP|Advance Auto Parts Inc.
 AAPG|Ascentage Pharma Group International - American Depository Shares
 AAPL|Apple Inc. - Common Stock
 AARD|Aardvark Therapeutics, Inc. - Common Stock
+AASE|Agassi Sports Entertainment Corp. - Common stock
 AAT|American Assets Trust, Inc. Common Stock
 AAUC|Allied Gold Corporation Common Shares
 AB|AllianceBernstein Holding L.P. Units
@@ -132,7 +133,6 @@ AEYE|AudioEye, Inc. - Common Stock
 AFB|AllianceBernstein National Municipal Income Fund Inc
 AFCG|Advanced Flower Capital Inc. - Common Stock
 AFG|American Financial Group, Inc. Common Stock
-AFJK|Aimei Health Technology Co., Ltd - Ordinary Share
 AFL|AFLAC Incorporated Common Stock
 AFRI|Forafric Global PLC - Ordinary Shares
 AFRM|Affirm Holdings, Inc. - Class A Common Stock
@@ -226,7 +226,6 @@ ALGS|Aligos Therapeutics, Inc. - Common stock
 ALGT|Allegiant Travel Company - Common Stock
 ALH|Alliance Laundry Holdings Inc. Common Stock
 ALHC|Alignment Healthcare, Inc. - Common Stock
-ALIS|Calisa Acquisition Corp - Ordinary shares
 ALIT|Alight, Inc. Class A Common Stock
 ALK|Alaska Air Group, Inc. Common Stock
 ALKS|Alkermes plc - Ordinary Shares
@@ -333,6 +332,7 @@ ANTA|Antalpha Platform Holding Company - Class A Ordinary Shares
 ANTX|AN2 Therapeutics, Inc. - Common Stock
 ANVS|Annovis Bio, Inc. Common Stock
 AOD|abrdn Total Dynamic Dividend Fund Common Shares of Beneficial Interest
+AOMC|American Ocean Minerals Corporation - Common Stock
 AOMR|Angel Oak Mortgage REIT, Inc. Common Stock
 AON|Aon plc Class A Ordinary Shares (Ireland)
 AORT|Artivion, Inc. Common Stock
@@ -438,7 +438,6 @@ ASMB|Assembly Biosciences, Inc. - Common Stock
 ASML|ASML Holding N.V. - New York Registry Shares
 ASND|Ascendis Pharma A/S - Ordinary Share
 ASO|Academy Sports and Outdoors, Inc. - Common Stock
-ASPC|A SPAC III Acquisition Corp. - Class A Ordinary Shares
 ASPE|Aspen Neuroscience, Inc. - Common Stock
 ASPI|ASP Isotopes Inc. - Common Stock
 ASPN|Aspen Aerogels, Inc. Common Stock
@@ -521,6 +520,7 @@ AVNW|Aviat Networks, Inc. - Common Stock
 AVO|Mission Produce, Inc. - Common Stock
 AVPT|AvePoint, Inc. - Class A Common Stock
 AVR|Anteris Technologies Global Corp. - Common Stock
+AVRX|Avere Therapeutics, Inc. - Common Stock
 AVT|Avnet, Inc. - Common Stock
 AVTR|Avantor, Inc. Common Stock
 AVTX|Avalo Therapeutics, Inc. - Common Stock
@@ -666,7 +666,6 @@ BF.B|Brown Forman Inc Class B Common Stock
 BFAM|Bright Horizons Family Solutions Inc. Common Stock
 BFC|Bank First Corporation - Common Stock
 BFH|Bread Financial Holdings, Inc. Common Stock
-BFLR|BlueFlare, Inc. - Common Stock
 BFLY|Butterfly Network, Inc. Class A Common Stock
 BFRG|Bullfrog AI Holdings, Inc. - Common Stock
 BFRI|Biofrontera Inc. - Common Stock
@@ -691,6 +690,7 @@ BGX|Blackstone Long Short Credit Income Fund Common Shares
 BGY|Blackrock Enhanced International Dividend Trust
 BH|Biglari Holdings Inc. Class B Common Stock
 BH.A|Biglari Holdings Inc. Class A Common Stock
+BHAI|BHAV Acquisition Corp II - Class A Ordinary Shares
 BHAV|BHAV Acquisition Corp - Class A Ordinary Shares
 BHB|Bar Harbor Bankshares, Inc. Common Stock
 BHC|Bausch Health Companies Inc. Common Stock
@@ -748,7 +748,7 @@ BLLN|BillionToOne, Inc. - Class A common stock
 BLMN|Bloomin' Brands, Inc. - Common Stock
 BLND|Blend Labs, Inc. Class A Common Stock
 BLNE|Beeline Holdings, Inc. - Common Stock
-BLNK|Blink Charging Co. - Common Stock
+BLNK|Blink Energy Co. - Common Stock
 BLRK|Bluerock Acquisition Corp. - Class A Ordinary Shares
 BLRX|BioLineRx Ltd. - American Depositary Shares
 BLSH|Bullish Ordinary Shares
@@ -890,7 +890,6 @@ BUI|BlackRock Utility, Infrastructure & Power Opportunities Trust
 BULL|Webull Corporation - Class A Ordinary Shares
 BUR|Burford Capital Limited Ordinary Shares
 BURL|Burlington Stores, Inc. Common Stock
-BURU|Nuburu, Inc. Common Stock
 BUSE|First Busey Corporation - Common Stock
 BUUU|BUUU Group Limited - Class A Ordinary Share
 BV|BrightView Holdings, Inc. Common Stock
@@ -1590,7 +1589,6 @@ DRH|Diamondrock Hospitality Company - Common Stock
 DRI|Darden Restaurants, Inc. Common Stock
 DRIO|DarioHealth Corp. - Common Stock
 DRK|DarkHorse Technologies Inc. - Common Shares
-DRMA|Dermata Therapeutics, Inc. - Common Stock
 DRS|Leonardo DRS, Inc. - Common Stock
 DRTS|Alpha Tau Medical Ltd. - Ordinary Shares
 DRUG|Bright Minds Biosciences Inc. - common stock
@@ -1915,6 +1913,7 @@ FBIZ|First Business Financial Services, Inc. - Common Stock
 FBK|FB Financial Corporation Common Stock
 FBLA|FB Bancorp, Inc. - Common Stock
 FBLG|FibroBiologics, Inc. - Common Stock
+FBLL|Football Manager SPAC Inc. - Class A ordinary shares
 FBNC|First Bancorp - Common Stock
 FBP|First BanCorp. New Common Stock
 FBRT|Franklin BSP Realty Trust, Inc. Common Stock
@@ -2033,6 +2032,7 @@ FMC|FMC Corporation Common Stock
 FMFC|Kandal M Venture Limited - Class A ordinary Shares
 FMN|Federated Hermes Premier Municipal Income Fund
 FMNB|Farmers National Banc Corp. - Common Stock
+FMND|Formind Group Inc. - Class A Ordinary Shares
 FMS|Fresenius Medical Care AG American Depositary Shares (Each representing 1/2 of an Ordinary Share)
 FMST|Foremost Clean Energy Ltd. - Common Shares
 FMX|Fomento Economico Mexicano S.A.B. de C.V. Common Stock
@@ -2126,7 +2126,6 @@ FTW|Presidio Production Company Class A Common Stock
 FUBO|FuboTV Inc. Class A Common Stock
 FUFU|BitFuFu Inc. - Class A Ordinary Shares
 FUL|H. B. Fuller Company Common Stock
-FULC|Fulcrum Therapeutics, Inc. - Common Stock
 FULT|Fulton Financial Corporation - Common Stock
 FUN|Six Flags Entertainment Corporation Common Stock New
 FUNC|First United Corporation - Common Stock
@@ -2392,6 +2391,7 @@ GURE|Gulf Resources, Inc. - Common Stock
 GUT|Gabelli Utility Trust (The) Common Stock
 GUTS|Fractyl Health, Inc. - Common Stock
 GVA|Granite Construction Incorporated Common Stock
+GVAI|Goodvision AI Holding Limited - Class A Ordinary shares
 GVH|Globavend Holdings Limited - Ord Shares
 GWAV|Greenwave Technology Solutions, Inc. - Common Stock
 GWRE|Guidewire Software, Inc. Common Stock
@@ -2744,7 +2744,6 @@ INTT|inTest Corporation Common Stock
 INTU|Intuit Inc. - Common Stock
 INTZ|Intrusion Inc. - Common Stock
 INUV|Inuvo, Inc.
-INV|Innventure, Inc. - Common Stock
 INVA|Innoviva, Inc. - Common Stock
 INVE|INVE Technologies, Inc. - Common Stock
 INVH|Invitation Homes Inc. Common Stock
@@ -2826,15 +2825,12 @@ IZEA|IZEA Worldwide, Inc. - Common Stock
 IZM|ICZOOM Group Inc. - Class A Ordinary Shares
 J|Jacobs Solutions Inc. Common Stock
 JACK|Jack In The Box Inc. - Common Stock
-JACS|Jackson Acquisition Company II Class A Ordinary Shares
 JAGU|Jaguar Uranium Corp. Class A Common Shares
 JAGX|Jaguar Health, Inc. - Common Stock
 JAKK|JAKKS Pacific, Inc. - Common Stock
 JAN|Janus Living, Inc. Class A-1 Common Stock
 JANX|Janux Therapeutics, Inc. - Common Stock
-JATT|JATT II Acquisition Corp - Ordinary Shares
 JAZZ|Jazz Pharmaceuticals plc - Ordinary Shares
-JBDI|JBDI Holdings Limited - Class A Ordinary Shares
 JBGS|JBG SMITH Properties Common Shares
 JBHT|J.B. Hunt Transport Services, Inc. - Common Stock
 JBI|Janus International Group, Inc. Common Stock
@@ -2996,7 +2992,7 @@ KRO|Kronos Worldwide Inc Common Stock
 KROS|Keros Therapeutics, Inc. - common stock
 KRP|Kimbell Royalty Partners Common Units Representing Limited Partner Interests
 KRRO|Korro Bio, Inc. - Common Stock
-KRSA|Korsana Biosciences, Inc. - Common Stock
+KRSA|Korsana Biosciences, Inc. - Ordinary Shares
 KRSP|Rice Acquisition Corporation 3 Class A Ordinary Shares
 KRT|Karat Packaging Inc. - Common Stock
 KRUS|Kura Sushi USA, Inc. - Class A Common Stock
@@ -3025,7 +3021,6 @@ KYNB|Kyntra Bio, Inc. - Common Stock
 KYTX|Kyverna Therapeutics, Inc. - Common Stock
 KZIA|Kazia Therapeutics Limited - American Depositary Shares
 L|Loews Corporation Common Stock
-LAB|Standard BioTools Inc. - Common Stock
 LABT|Lakewood-Amedex Biotherapeutics Inc. - Common Stock
 LAC|Lithium Americas Corp. Common Shares
 LAD|Lithia Motors, Inc. Common Stock
@@ -3556,6 +3551,7 @@ MYFW|First Western Financial, Inc. - Common Stock
 MYGN|Myriad Genetics, Inc. - Common Stock
 MYI|Blackrock MuniYield Quality Fund III, Inc Common Stock
 MYN|Blackrock MuniYield New York Quality Fund, Inc.Common Stock
+MYND|Mynd.ai, Inc. American Depositary Shares, each representing seventy-five (75) Class A Ordinary Shares
 MYO|Myomo Inc. Common Stock
 MYPS|PLAYSTUDIOS, Inc. - Class A Common Stock
 MYRG|MYR Group, Inc. - Common Stock
@@ -3568,6 +3564,7 @@ NA|Nano Labs Ltd - Class A Ordinary Shares
 NAAS|NaaS Technology Inc. - American Depositary Shares
 NABL|N-able, Inc. Common Stock
 NAC|Nuveen California Quality Municipal Income Fund
+NACB|National Capital Bancorp, Inc. - Common Stock
 NAD|Nuveen Municipal Income Fund Shares of Beneficial Interest
 NAGE|Niagen Bioscience, Inc. - Common Stock
 NAII|Natural Alternatives International, Inc. - Common Stock
@@ -3846,7 +3843,6 @@ NXPL|NextPlat Corp - Common Stock
 NXRT|NexPoint Residential Trust, Inc. Common Stock
 NXST|Nexstar Media Group, Inc. - Common Stock
 NXT|Nextpower Inc. - Common Stock
-NXTC|NextCure, Inc. - Common Stock
 NXTS|Nexentis Technologies Inc. - Common Stock
 NXTT|Next Technology Holding Inc. - Ordinary Shares
 NYAX|Nayax Ltd. - Ordinary Shares
@@ -3897,7 +3893,6 @@ OGE|OGE Energy Corp Common Stock
 OGEN|Oragenics Inc. Common Stock
 OGG|Osisko Gold Group Inc. Common Shares
 OGI|Organigram Global Inc. - Common Shares
-OGN|Organon & Co. Common Stock
 OGS|ONE Gas, Inc. Common Stock
 OHAC|Oceanhawk Acquisition Corp. - Class A Ordinary Shares
 OHI|Omega Healthcare Investors, Inc. Common Stock
@@ -3926,10 +3921,9 @@ OMC|Omnicom Group Inc. Common Stock
 OMCL|Omnicell, Inc. - Common Stock
 OMDA|Omada Health, Inc. - Common Stock
 OMER|Omeros Corporation - Common Stock
-OMEX|Odyssey Marine Exploration, Inc. - Common Stock
 OMF|OneMain Holdings, Inc. Common Stock
-OMH|Ohmyhome Limited - Class A Ordinary Shares
 OMSE|OMS Energy Technologies Inc. - Ordinary Shares
+OMSW|Ohmyswift Limited - Class A Ordinary Shares
 ON|ON Semiconductor Corporation - Common Stock
 ONB|Old National Bancorp - Common Stock
 ONC|BeOne Medicines Ltd. - American Depositary Shares
@@ -4463,7 +4457,6 @@ RECT|Rectitude Holdings Ltd - Ordinary Shares
 REED|Reed's, Inc. Common Stock
 REF|Reformation Inc. Common Stock
 REFI|Chicago Atlantic Real Estate Finance, Inc. - Common Stock
-REFR|Research Frontiers Incorporated - Common Stock
 REG|Regency Centers Corporation - Common Stock
 REGN|Regeneron Pharmaceuticals, Inc. - Common Stock
 REI|Ring Energy, Inc. Common Stock
@@ -4516,6 +4509,7 @@ RIME|Algorhythm Holdings, Inc. - Common Stock
 RIO|Rio Tinto Plc Common Stock
 RIOT|Riot Platforms, Inc. - Common Stock
 RITM|Rithm Capital Corp. Common Stock
+RITR|Reitar Logtech Holdings Limited - Class A Ordinary Shares
 RIV|RiverNorth Opportunities Fund, Inc. Common Stock
 RIVN|Rivian Automotive, Inc. - Class A Common Stock
 RJET|Republic Airways Holdings Inc. - Common Stock
@@ -4579,7 +4573,6 @@ RPAY|Repay Holdings Corporation - Class A Common Stock
 RPC|Ridgepost Capital, Inc. Class A Common Stock
 RPD|Rapid7, Inc. - Common Stock
 RPGL|Republic Power Group Limited - Class A Ordinary Shares
-RPID|Rapid Micro Biosystems, Inc. - Class A Common Stock
 RPM|RPM International Inc. Common Stock
 RPRX|Royalty Pharma plc - Class A Ordinary Shares
 RPT|Rithm Property Trust Inc. Common stock
@@ -4628,7 +4621,6 @@ RYAAY|Ryanair Holdings plc - American Depositary Shares, each representing five 
 RYAM|Rayonier Advanced Materials Inc. Common Stock
 RYAN|Ryan Specialty Holdings, Inc. Class A Common Stock
 RYDE|Ryde Group Ltd. Class A Ordinary Shares
-RYET|Ruanyun Edai Technology Inc. - Ordinary shares
 RYM|RYTHM, Inc. - Common Stock
 RYN|Rayonier Inc. REIT Common Stock
 RYOJ|rYojbaba Co., Ltd. - Common Shares
@@ -4845,6 +4837,7 @@ SLRC|SLR Investment Corp. - Closed End Fund
 SLS|SELLAS Life Sciences Group, Inc. - Common Stock
 SLSN|Solesence, Inc. - Common stock
 SLSR|Solaris Resources Inc. Common Shares
+SLTE|Slate Medicines, Inc. - Common Stock
 SLVM|Sylvamo Corporation Common Stock
 SLXN|Silexion Therapeutics Corp - Ordinary Shares
 SM|SM Energy Company Common Stock
@@ -4853,6 +4846,7 @@ SMBC|Southern Missouri Bancorp, Inc. - Common Stock
 SMBK|SmartFinancial, Inc. Common Stock
 SMC|Summit Midstream Corporation Common Stock
 SMCI|Super Micro Computer, Inc. - Common Stock
+SMDS|DS Smith plc American Depositary Shares, each representing five (5) ordinary shares
 SMFG|Sumitomo Mitsui Financial Group Inc Unsponsored American Depositary Shares (Japan)
 SMG|Scotts Miracle-Gro Company (The) Common Stock
 SMHI|SEACOR Marine Holdings Inc. Common Stock
@@ -4991,7 +4985,6 @@ STBA|S&T Bancorp, Inc. - Common Stock
 STC|Stewart Information Services Corporation Common Stock
 STDN|Standard Nuclear, Inc. Class A Common Stock
 STE|STERIS plc (Ireland) Ordinary Shares
-STEM|Stem, Inc. Class A Common Stock
 STEP|StepStone Group Inc. - Class A Common Stock
 STEW|SRH Total Return Fund, Inc. Common Stock
 STEX|Streamex Corp. - Common Stock
@@ -5165,7 +5158,6 @@ TG|Tredegar Corporation Common Stock
 TGB|Trekor Metals Limited Common Shares
 TGE|The Generation Essentials Group Class A Ordinary Shares
 TGEN|Tecogen Inc. Common Stock
-TGHL|The GrowHub Limited - Class A Ordinary Shares
 TGLS|Tecnoglass Holdings Inc. Common Stock
 TGS|Transportadora de Gas del Sur SA TGS Common Stock
 TGT|Target Corporation Common Stock
@@ -5212,6 +5204,7 @@ TLRY|Tilray Brands, Inc. - Common Stock
 TLS|Telos Corporation - Common Stock
 TLSA|Tiziana Life Sciences Ltd - Common Shares
 TLSI|TriSalus Life Sciences, Inc. - Common Stock
+TLWR|Talawar Tx Inc. - Common stock
 TLX|Telix Pharmaceuticals Limited - American Depositary Shares
 TLYS|Tilly's, Inc. Common Stock
 TM|Toyota Motor Corporation Common Stock
@@ -5278,6 +5271,7 @@ TRI|Thomson Reuters Corp - Common Shares
 TRIB|Trinity Biotech plc - American Depositary Shares
 TRIN|Trinity Capital Inc. Common Stock
 TRIP|TripAdvisor, Inc. - Common Stock
+TRLN|Treeline Biosciences, Inc. - Common Stock
 TRLV|Trulieve Cannabis Corp. Subordinate Voting Shares
 TRMB|Trimble Inc. - Common Stock
 TRMD|TORM plc - Class A Common Stock
@@ -5907,4 +5901,5 @@ ZVRA|Zevra Therapeutics, Inc. - Common Stock
 ZWS|Zurn Elkay Water Solutions Corporation Common Stock
 ZYBT|Zhengye Biotechnology Holding Limited - Class A Ordinary Shares
 ZYME|Zymeworks Inc. - Common Stock
+ZYMX|JBDI Holdings Limited - Class A Ordinary Shares
 ZYN|PTL LTD - Class A Ordinary Shares
