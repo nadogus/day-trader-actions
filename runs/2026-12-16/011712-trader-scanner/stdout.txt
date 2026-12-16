@@ -1,0 +1,57 @@
+Daily scan, Wed 2026-12-16 01:17 ET, closes through 2026-12-14 (Yahoo spark, daily closes only).
+Fetched 5,905 of 5,905 charts. 1,535 passed the liquidity filter ($5+ and 1,000,000+ shares), 2 had under 30 days; 1,533 scanned.
+374 charts matched a setup: 61 20-day closing-high breakout, 80 bull flag, 57 reclaimed the 20-day average, 169 oversold (RSI under 30), 37 oversold bounce.
+Most traded first (price x volume):
+  SPCX      $146.95  RSI  58.0  20-day closing-high breakout
+  MSFT      $428.19  RSI  29.2  oversold (RSI under 30)
+  JPM       $294.09  RSI  25.3  oversold (RSI under 30)
+  CSCO      $119.01  RSI  67.3  bull flag
+  RYTM      $127.75  RSI  69.1  20-day closing-high breakout
+  BAC        $44.26  RSI  22.0  oversold (RSI under 30)
+  SHOP      $164.23  RSI  62.9  20-day closing-high breakout
+  XOM       $151.23  RSI  29.0  oversold (RSI under 30)
+  APP       $431.93  RSI  61.1  bull flag
+  STX       $525.71  RSI  47.0  reclaimed the 20-day average
+  DIS       $132.21  RSI  70.1  bull flag
+  CVX       $196.88  RSI  28.3  oversold (RSI under 30)
+  MSTR       $59.05  RSI  27.3  oversold (RSI under 30)
+  UBER       $60.23  RSI  28.0  oversold (RSI under 30)
+  CRM       $164.50  RSI  23.7  oversold (RSI under 30)
+  ANET      $189.23  RSI  50.9  bull flag
+  BA        $151.17  RSI  29.6  oversold (RSI under 30)
+  AMGN      $474.83  RSI  56.3  bull flag
+  C         $106.32  RSI  27.7  oversold (RSI under 30)
+  TJX       $138.39  RSI  51.2  reclaimed the 20-day average
+  WFC        $73.94  RSI  24.3  oversold (RSI under 30)
+  NOW        $77.99  RSI  27.1  oversold (RSI under 30), oversold bounce
+  DDOG      $176.00  RSI  45.2  reclaimed the 20-day average
+  MCD       $287.52  RSI  65.7  20-day closing-high breakout
+  LNG       $314.00  RSI  53.8  reclaimed the 20-day average
+  COF       $168.14  RSI  22.3  oversold (RSI under 30)
+  RKLB       $56.92  RSI  51.8  bull flag
+  INSM      $170.47  RSI  80.9  bull flag
+  COP       $125.27  RSI  29.9  oversold (RSI under 30)
+  PRM        $31.50  RSI  57.9  reclaimed the 20-day average
+  ABSI       $10.28  RSI  53.5  bull flag
+  HWM       $237.61  RSI  60.8  20-day closing-high breakout
+  SPOT      $619.63  RSI  52.5  bull flag
+  RBLX       $70.50  RSI  74.3  bull flag
+  ROST      $192.96  RSI  31.3  oversold bounce
+  CDNS      $305.74  RSI  49.3  reclaimed the 20-day average
+  LSCC      $153.72  RSI  69.3  20-day closing-high breakout
+  PPL        $32.56  RSI  24.9  oversold (RSI under 30)
+  SLB        $42.68  RSI  28.2  oversold (RSI under 30)
+  PCG        $14.43  RSI  58.2  reclaimed the 20-day average
+  PLD       $127.13  RSI  49.6  reclaimed the 20-day average
+  RKT        $15.71  RSI  62.0  20-day closing-high breakout
+  CVNA       $78.21  RSI  62.1  20-day closing-high breakout
+  CI        $255.42  RSI  28.3  oversold (RSI under 30)
+  HBAN       $12.83  RSI  22.7  oversold (RSI under 30), oversold bounce
+  WMB        $69.60  RSI  48.7  reclaimed the 20-day average
+  USB        $51.39  RSI  23.1  oversold (RSI under 30)
+  MET        $88.03  RSI  23.9  oversold (RSI under 30)
+  VST       $127.60  RSI  47.1  reclaimed the 20-day average
+  TFC        $41.16  RSI  21.3  oversold (RSI under 30)
+  ... and 324 more in the watchlist (--show N for more).
+Wrote trader/watchlist.json (mode daily, 374 hits).
+A scan is a list of charts that match a rule, not a list of stocks to buy. Next: pick one chart, then /trader-news TICKER.
