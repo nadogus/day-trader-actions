@@ -1,0 +1,57 @@
+Opening-range breakout scan, Wed 2026-12-16 10:15 AM ET: 15-minute range (9:30 to 9:45 AM), 5-minute bars, Yahoo.
+Fetched 5,905 of 5,905 charts; 2,258 usable (513 under the price / volume floor); 796 candidates, 200 confirmed with real highs and lows.
+PARTIAL: 596 more candidates were not checked (only the 200 most traded are; --max-confirm 0 checks all).
+112 of the 200 checked charts closed above their opening-range high by 10:15 AM:
+   9:50 AM  ABBV      $279.53  range 275.78 to 279.27  +0.09% over
+   9:50 AM  ALNY      $167.08  range 164.41 to 166.77  +0.19% over
+   9:50 AM  AMGN      $463.77  range 459.44 to 463.36  +0.09% over
+   9:50 AM  BIIB      $297.17  range 288.32 to 295.82  +0.46% over
+   9:50 AM  CNC        $58.73  range 56.65 to 58.69  +0.07% over
+   9:50 AM  DHR       $225.37  range 221.44 to 224.33  +0.46% over
+   9:50 AM  DLR       $167.40  range 165.09 to 167.21  +0.11% over
+   9:50 AM  ECHO       $95.17  range 94.00 to 95.07  +0.11% over
+   9:50 AM  EXEL       $66.64  range 65.64 to 66.40  +0.37% over
+   9:50 AM  FIVE      $191.42  range 185.66 to 189.21  +1.17% over
+   9:50 AM  ILMN      $216.80  range 211.45 to 215.40  +0.65% over
+   9:50 AM  IQV       $260.66  range 255.00 to 259.72  +0.36% over
+   9:50 AM  IRM       $108.41  range 106.62 to 108.04  +0.34% over
+   9:50 AM  NTRA      $308.06  range 299.31 to 305.94  +0.69% over
+   9:50 AM  NVS       $148.36  range 147.24 to 148.21  +0.10% over
+   9:50 AM  SBAC      $181.14  range 178.38 to 180.94  +0.11% over
+   9:50 AM  SYY        $76.68  range 75.50 to 76.52  +0.20% over
+   9:50 AM  TEVA       $39.11  range 38.69 to 39.09  +0.05% over
+   9:50 AM  TMO       $673.38  range 651.91 to 673.25  +0.02% over
+   9:50 AM  ULTA      $601.52  range 595.03 to 600.95  +0.09% over
+   9:50 AM  VRTX      $520.06  range 512.81 to 518.50  +0.30% over
+   9:50 AM  WCN       $170.07  range 168.53 to 169.46  +0.36% over
+   9:55 AM  ALL       $245.92  range 243.80 to 245.71  +0.09% over
+   9:55 AM  CASY      $764.49  range 753.88 to 760.99  +0.46% over
+   9:55 AM  CHTR      $174.07  range 171.04 to 173.70  +0.22% over
+   9:55 AM  CI        $247.80  range 242.75 to 247.57  +0.09% over
+   9:55 AM  ELV       $356.79  range 345.01 to 355.01  +0.50% over
+   9:55 AM  GEHC       $75.93  range 75.06 to 75.60  +0.44% over
+   9:55 AM  GH        $171.60  range 166.13 to 170.65  +0.56% over
+   9:55 AM  GIS        $30.63  range 30.02 to 30.58  +0.15% over
+   9:55 AM  GM         $82.11  range 80.33 to 81.94  +0.21% over
+   9:55 AM  HUM       $422.19  range 400.00 to 417.59  +1.10% over
+   9:55 AM  KMB       $102.71  range 102.14 to 102.69  +0.01% over
+   9:55 AM  KMX        $48.49  range 47.65 to 48.39  +0.21% over
+   9:55 AM  KOD       $126.03  range 116.69 to 124.86  +0.94% over
+   9:55 AM  ORKA      $113.65  range 105.00 to 112.00  +1.48% over
+   9:55 AM  OVV        $53.00  range 52.39 to 52.95  +0.09% over
+   9:55 AM  RKT        $15.26  range 14.97 to 15.23  +0.23% over
+   9:55 AM  TJX       $137.70  range 135.14 to 137.51  +0.13% over
+  10:00 AM  A         $177.83  range 175.72 to 177.82  +0.01% over
+  10:00 AM  ABT       $103.28  range 102.25 to 103.26  +0.02% over
+  10:00 AM  AMT       $192.14  range 190.00 to 192.00  +0.07% over
+  10:00 AM  BDX       $202.88  range 200.50 to 202.44  +0.22% over
+  10:00 AM  CCI        $85.77  range 84.93 to 85.76  +0.01% over
+  10:00 AM  D          $62.70  range 62.32 to 62.64  +0.10% over
+  10:00 AM  DLTR      $144.29  range 140.53 to 143.99  +0.21% over
+  10:00 AM  EXC        $42.65  range 42.35 to 42.57  +0.18% over
+  10:00 AM  F          $11.52  range 11.20 to 11.47  +0.39% over
+  10:00 AM  HAS       $115.61  range 114.18 to 115.39  +0.20% over
+  10:00 AM  HCA       $472.34  range 460.25 to 472.32  +0.00% over
+  ... and 62 more in the watchlist (--show N for more).
+Wrote trader/watchlist.json (mode orb, 112 hits).
+A scan is a list of charts that match a rule, not a list of stocks to buy. Next: pick one chart, then /trader-news TICKER and /trader-entry TICKER.
