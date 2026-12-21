@@ -550,7 +550,6 @@ AXTA|Axalta Coating Systems Ltd. Common Shares
 AXTI|AXT Inc - Common Stock
 AYA|Aya Gold & Silver Inc. - Common Shares
 AYI|Acuity Inc. Common Stock
-AYTU|Aytu BioPharma, Inc. - Common Stock
 AZ|A2Z Cust2Mate Solutions Corp. - Common Shares
 AZI|Autozi Internet Technology (Global) Ltd. - Class A Ordinary Shares
 AZIO|Azio AI Holdings, Inc. - Common stock
@@ -796,7 +795,7 @@ BOE|Blackrock Enhanced Global Dividend Trust Common Shares of Beneficial Interes
 BOF|BranchOut Food Inc. - Common Stock
 BOH|Bank of Hawaii Corporation Common Stock
 BOKF|BOK Financial Corporation - Common Stock
-BOLD|Boundless Bio, Inc. - Common Stock
+BOLD|Serapha Bio, Inc. - Common Stock
 BOLT|Bolt Biotherapeutics, Inc. - Common Stock
 BON|Bon Natural Life Limited - Class A Ordinary Shares
 BOOM|DMC Global Inc. - Common Stock
@@ -837,7 +836,7 @@ BRNX|BrenX Ltd. - Ordinary Shares
 BRO|Brown & Brown, Inc. Common Stock
 BROS|Dutch Bros Inc. Class A Common Stock
 BRRK|Bluerock Acquisition Corp. II - Class A Ordinary Shares
-BRSL|Brightstar Lottery PLC Trading under the Legal Name to begin at the market open on July 21, 2025. Ordinary Shares
+BRSL|Brightstar Lottery PLC
 BRSP|BrightSpire Capital, Inc. Class A Common Stock
 BRT|BRT Apartments Corp. (MD) Common Stock
 BRTM|B&R Technology Merger Corp. - Class A Ordinary Shares
@@ -1103,7 +1102,6 @@ CHH|Choice Hotels International, Inc. Common Stock
 CHI|Calamos Convertible Opportunities and Income Fund - Closed End Fund
 CHKP|Check Point Software Technologies Ltd. - Ordinary Shares
 CHMG|Chemung Financial Corp - Common Stock
-CHMI|Cherry Hill Mortgage Investment Corporation Common Stock
 CHNR|China Natural Resources, Inc. - Common Shares
 CHOW|ChowChow Cloud International Holdings Limited Ordinary Shares
 CHPG|ChampionsGate Acquisition Corporation - Class A Ordinary Share
@@ -1963,6 +1961,7 @@ FFAI|Faraday Future Intelligent Electric Inc. - Class A Common Stock
 FFBC|First Financial Bancorp. - Common Stock
 FFIN|First Financial Bankshares, Inc. - Common Stock
 FFIV|F5, Inc. - Common Stock
+FFM|Fairmount Biotech Opportunities Corp. - Class A Ordinary Shares
 FFR|FF EAI Robotics Ecosystem Inc. - Common Stock
 FFTT|Masonglory Limited - Class A Ordinary Shares
 FG|F&G Annuities & Life, Inc. Common Stock
@@ -2780,7 +2779,6 @@ IQV|IQVIA Holdings, Inc. Common Stock
 IR|Ingersoll Rand Inc. Common Stock
 IRAB|Iris Acquisition Corp II Class A Ordinary Shares
 IRD|Opus Genetics, Inc. - Common Stock
-IRDM|Iridium Communications Inc - Common Stock
 IREN|IREN Limited - Ordinary Shares
 IRHO|Iron Horse Acquisitions II Corp. - Common Stock
 IRIX|IRIDEX Corporation - Common Stock
@@ -2849,7 +2847,7 @@ JD|JD.com, Inc. - American Depositary Shares
 JDZG|JIADE LIMITED - Class A Ordinary Shares
 JEF|Jefferies Financial Group Inc. Common Stock
 JELD|JELD-WEN Holding, Inc. Common Stock
-JEM|707 Cayman Holdings Limited - Ordinary Shares
+JEM|707 Cayman Holdings Limited - Class A Ordinary Shares
 JENA|Jena Acquisition Corporation II Class A Ordinary Shares
 JF|J and Friends Holdings Limited - American Depositary Shares
 JFIN|Jiayin Group Inc. - American Depositary Shares
@@ -2979,7 +2977,6 @@ KPET|KPET Ultra Paceline Corporation Class A Ordinary Shares
 KPLT|Katapult Holdings, Inc. - Common Stock
 KPRX|Kiora Pharmaceuticals, Inc. - Common Stock
 KR|Kroger Company (The) Common Stock
-KRAQ|KRAKacquisition Corp - Class A Ordinary Shares
 KRC|Kilroy Realty Corporation Common Stock
 KREF|KKR Real Estate Finance Trust Inc. Common Stock
 KRG|Kite Realty Group Trust Common Stock
@@ -3038,7 +3035,6 @@ LASR|nLIGHT, Inc. - Common Stock
 LATA|Galata Acquisition Corp. II - Class A Ordinary Shares
 LAUR|Laureate Education, Inc. - Common Stock
 LAW|CS Disco, Inc. Common Stock
-LAWR|Robot Consulting Co., Ltd. - ADS
 LAZ|Lazard, Inc. Common Stock
 LB|LandBridge Corporation Class A Common Stock
 LBGJ|Li Bang International Corporation Inc. - Class A Ordinary Shares
@@ -3117,6 +3113,7 @@ LINE|Lineage, Inc. - Common Stock
 LINK|Interlink Electronics, Inc. - Common Stock
 LION|Lionsgate Studios Corp Common Shares
 LIQT|LiqTech International, Inc. - Common Stock
+LIS|LIS Technologies Inc. - Common Stock
 LITB|LightInTheBox Holding Co., Ltd. American Depositary Shares, each representing twelve ordinary shares
 LITE|Lumentum Holdings Inc. - Common Stock
 LITS|Lite Strategy, Inc. - Common Stock
@@ -3173,7 +3170,6 @@ LPX|Louisiana-Pacific Corporation Common Stock
 LQDA|Liquidia Corporation - Common Stock
 LQDT|Liquidity Services, Inc. - Common Stock
 LRCX|Lam Research Corporation - Common Stock
-LRE|Lead Real Estate Co., Ltd - American Depositary Shares
 LRMR|Larimar Therapeutics, Inc. - Common Stock
 LRN|Stride, Inc. Common Stock
 LSAK|Lesaka Technologies, Inc. - Common Stock
@@ -3382,7 +3378,6 @@ MKL|Markel Group Inc. Common Stock
 MKLY|McKinley Acquisition Corporation - Class A Ordinary Shares
 MKSI|MKS Inc. - Common Stock
 MKTW|MarketWise, Inc. - Class A Common Stock
-MKTX|MarketAxess Holdings, Inc. - Common Stock
 MKZR|MacKenzie Realty Capital, Inc. - Common Stock
 MLAA|Mountain Lake Acquisition Corp. II - Class A Ordinary Shares
 MLAB|Mesa Laboratories, Inc. - Common Stock
@@ -3674,7 +3669,7 @@ NIO|NIO Inc. American depositary shares, each representing one Class A ordinary 
 NIPG|NIP Group Inc. - American Depositary Shares
 NIQ|NIQ Global Intelligence plc Ordinary Shares
 NIU|Niu Technologies - American Depositary Shares
-NIVF|NewGenIvf Group Limited - Class A Ordinary Shares
+NIVF|NewGen Global Limited - Class A Ordinary Shares
 NIXX|Nixxy, Inc. - Common Stock
 NJR|NewJersey Resources Corporation Common Stock
 NKE|Nike, Inc. Common Stock
@@ -3766,6 +3761,7 @@ NSSC|NAPCO Security Technologies, Inc. - Common Stock
 NSTR|NorthStar Earth & Space Enterprises, Inc. Common Shares
 NSYS|Nortech Systems Incorporated - Common Stock
 NTAP|NetApp, Inc. - Common Stock
+NTAQ|KRAKacquisition Corp - Class A Ordinary Shares
 NTB|Bank of N.T. Butterfield & Son Limited (The) Voting Ordinary Shares
 NTCL|NETCLASS TECHNOLOGY INC - Class A Ordinary Shares
 NTCT|NetScout Systems, Inc. - Common Stock
@@ -3786,6 +3782,7 @@ NTSK|Netskope, Inc. - Class A Common Stock
 NTST|NetSTREIT Corp. Common Stock
 NTWK|NETSOL Technologies Inc. - Common Stock
 NTWO|Newbury Street II Acquisition Corp - Class A Ordinary Shares
+NTZ|Natuzzi S.p.A. American Depositary Shares (each representing five Ordinary Shares)
 NU|Nu Holdings Ltd. Class A Ordinary Shares
 NUAI|New Era Energy & Digital, Inc. - Common Stock
 NUCL|Eagle Nuclear Energy Corp. - Common stock
@@ -4960,7 +4957,7 @@ SRRK|Scholar Rock Holding Corporation - Common Stock
 SRTA|Strata Critical Medical, Inc. - Class A Common Stock
 SRTM|Stratum Holdings Corp. - Common Stock
 SRTS|Sensus Healthcare, Inc. - Common Stock
-SRV|NXG Cushing Midstream Energy Fund Common Shares of Beneficial Interest
+SRV|NXG Cushing Energy Infrastructure Fund Common Shares of Beneficial Interest
 SRXH|SRX Global Inc. Common Stock
 SRZN|Surrozen, Inc. - Common Stock
 SSAC|SPACSphere Acquisition Corp. - Class A Ordinary Shares
@@ -5075,7 +5072,7 @@ SYNA|Synaptics Incorporated - Common Stock
 SYNX|Silynxcom Ltd. Ordinary Shares
 SYPR|Sypris Solutions, Inc. - Common Stock
 SYRE|Spyre Therapeutics, Inc. - Common Stock
-SYY|Sysco Corporation Common Stock
+SYY|Sysco Holdings Corporation Common Stock
 SZZL|Sizzle Acquisition Corp. II - Class A ordinary shares
 T|AT&T Inc.
 TAC|TransAlta Corporation Ordinary Shares
@@ -5268,7 +5265,6 @@ TREX|Trex Company, Inc. Common Stock
 TRGP|Targa Resources, Inc. Common Stock
 TRGS|TRG Latin America Acquisitions Corp. - Class A Ordinary Shares
 TRI|Thomson Reuters Corp - Common Shares
-TRIB|Trinity Biotech plc - American Depositary Shares
 TRIN|Trinity Capital Inc. Common Stock
 TRIP|TripAdvisor, Inc. - Common Stock
 TRLN|Treeline Biosciences, Inc. - Common Stock
