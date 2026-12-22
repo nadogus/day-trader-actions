@@ -1,0 +1,57 @@
+Opening-range breakout scan, Tue 2026-12-22 10:15 AM ET: 15-minute range (9:30 to 9:45 AM), 5-minute bars, Yahoo.
+Fetched 5,901 of 5,901 charts; 2,062 usable (476 under the price / volume floor); 1,033 candidates, 200 confirmed with real highs and lows.
+PARTIAL: 833 more candidates were not checked (only the 200 most traded are; --max-confirm 0 checks all).
+93 of the 200 checked charts closed above their opening-range high by 10:15 AM:
+   9:50 AM  AEM       $169.29  range 165.40 to 168.58  +0.42% over
+   9:50 AM  AGLT       $16.32  range 15.15 to 16.16  +0.96% over
+   9:50 AM  B          $35.21  range 34.46 to 35.08  +0.38% over
+   9:50 AM  BABA       $83.60  range 82.74 to 83.47  +0.16% over
+   9:50 AM  CDE        $12.39  range 12.19 to 12.38  +0.09% over
+   9:50 AM  CEG       $280.46  range 277.00 to 280.40  +0.02% over
+   9:50 AM  CL         $95.94  range 95.16 to 95.91  +0.03% over
+   9:50 AM  COP       $135.75  range 134.03 to 135.47  +0.21% over
+   9:50 AM  DVN        $43.00  range 42.60 to 42.95  +0.12% over
+   9:50 AM  EOG       $146.71  range 145.08 to 146.51  +0.13% over
+   9:50 AM  EQT        $47.58  range 46.90 to 47.56  +0.02% over
+   9:50 AM  EXE        $83.80  range 82.86 to 83.67  +0.16% over
+   9:50 AM  FANG      $175.55  range 173.18 to 175.37  +0.10% over
+   9:50 AM  FCX        $51.01  range 50.21 to 50.85  +0.32% over
+   9:50 AM  FSLR      $152.00  range 149.55 to 151.63  +0.24% over
+   9:50 AM  HAS       $107.19  range 105.81 to 107.16  +0.03% over
+   9:50 AM  HL         $11.50  range 11.28 to 11.48  +0.22% over
+   9:50 AM  HSY       $171.06  range 169.76 to 171.04  +0.01% over
+   9:50 AM  JCI       $140.70  range 139.00 to 140.59  +0.08% over
+   9:50 AM  JD         $26.48  range 26.29 to 26.47  +0.02% over
+   9:50 AM  LYV       $192.84  range 190.84 to 192.39  +0.23% over
+   9:50 AM  NEM       $107.42  range 105.40 to 107.00  +0.39% over
+   9:50 AM  NSC       $324.42  range 320.66 to 324.00  +0.13% over
+   9:50 AM  NUE       $266.75  range 264.86 to 266.64  +0.04% over
+   9:50 AM  OKE        $93.18  range 92.11 to 93.07  +0.11% over
+   9:50 AM  OXY        $52.27  range 51.66 to 52.24  +0.06% over
+   9:50 AM  PDD        $88.57  range 87.28 to 88.39  +0.20% over
+   9:50 AM  PWR       $654.54  range 644.85 to 654.03  +0.08% over
+   9:50 AM  RIO        $77.74  range 77.02 to 77.64  +0.14% over
+   9:50 AM  SHEL       $97.47  range 96.86 to 97.46  +0.01% over
+   9:50 AM  SHOP      $174.93  range 171.03 to 174.52  +0.23% over
+   9:50 AM  TEVA       $40.07  range 39.67 to 40.01  +0.15% over
+   9:50 AM  TSN        $62.89  range 62.34 to 62.81  +0.13% over
+   9:50 AM  URI     $1,105.74  range 1,093.56 to 1,103.65  +0.19% over
+   9:50 AM  VALE        $9.67  range 9.56 to 9.67  +0.03% over
+   9:50 AM  VG         $11.56  range 11.28 to 11.55  +0.17% over
+   9:55 AM  AKAM      $119.48  range 117.48 to 119.13  +0.29% over
+   9:55 AM  MA        $668.40  range 662.04 to 667.96  +0.07% over
+   9:55 AM  NU         $12.94  range 12.70 to 12.94  +0.04% over
+   9:55 AM  O          $58.80  range 58.56 to 58.75  +0.09% over
+   9:55 AM  ORKA      $119.24  range 117.13 to 118.82  +0.35% over
+   9:55 AM  PHM       $112.52  range 111.86 to 112.42  +0.09% over
+   9:55 AM  PPL        $33.02  range 32.86 to 33.01  +0.03% over
+   9:55 AM  SN        $253.76  range 250.61 to 253.64  +0.05% over
+   9:55 AM  SRE        $78.83  range 78.25 to 78.63  +0.25% over
+  10:00 AM  BE        $203.49  range 197.44 to 203.30  +0.10% over
+  10:00 AM  CASY      $771.43  range 762.00 to 771.04  +0.05% over
+  10:00 AM  CMG        $36.46  range 36.13 to 36.44  +0.06% over
+  10:00 AM  GE        $348.25  range 342.50 to 347.87  +0.11% over
+  10:00 AM  LSCC      $184.43  range 180.20 to 183.80  +0.34% over
+  ... and 43 more in the watchlist (--show N for more).
+Wrote trader/watchlist.json (mode orb, 93 hits).
+A scan is a list of charts that match a rule, not a list of stocks to buy. Next: pick one chart, then /trader-news TICKER and /trader-entry TICKER.
