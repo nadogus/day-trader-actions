@@ -1,0 +1,57 @@
+Opening-range breakout scan, Wed 2026-12-23 10:15 AM ET: 15-minute range (9:30 to 9:45 AM), 5-minute bars, Yahoo.
+Fetched 5,901 of 5,901 charts; 1,968 usable (492 under the price / volume floor); 1,082 candidates, 200 confirmed with real highs and lows.
+PARTIAL: 882 more candidates were not checked (only the 200 most traded are; --max-confirm 0 checks all).
+116 of the 200 checked charts closed above their opening-range high by 10:15 AM:
+   9:50 AM  AAOI       $31.72  range 30.64 to 31.62  +0.30% over
+   9:50 AM  ADI       $355.33  range 351.31 to 355.17  +0.05% over
+   9:50 AM  AGLT       $17.49  range 16.01 to 17.23  +1.52% over
+   9:50 AM  ALAB      $208.93  range 202.43 to 208.51  +0.20% over
+   9:50 AM  ALM         $9.44  range 8.80 to 9.33  +1.17% over
+   9:50 AM  ANT       $147.24  range 140.45 to 145.85  +0.95% over
+   9:50 AM  ARM       $188.11  range 183.69 to 187.71  +0.21% over
+   9:50 AM  AXTI       $34.90  range 32.65 to 34.85  +0.13% over
+   9:50 AM  BE        $209.34  range 201.08 to 207.84  +0.72% over
+   9:50 AM  CAT       $576.38  range 569.80 to 575.97  +0.07% over
+   9:50 AM  CBRS      $131.56  range 124.64 to 131.19  +0.28% over
+   9:50 AM  CDNS      $277.52  range 271.77 to 277.34  +0.06% over
+   9:50 AM  CIEN      $272.65  range 267.48 to 272.36  +0.11% over
+   9:50 AM  CIFR        $6.66  range 6.34 to 6.62  +0.67% over
+   9:50 AM  COHR      $253.32  range 239.45 to 250.94  +0.95% over
+   9:50 AM  CRDO       $93.54  range 90.90 to 93.26  +0.29% over
+   9:50 AM  CRWV       $53.39  range 50.88 to 52.83  +1.06% over
+   9:50 AM  CVNA       $81.57  range 80.61 to 81.51  +0.07% over
+   9:50 AM  DE        $633.31  range 626.80 to 632.88  +0.07% over
+   9:50 AM  DELL      $353.18  range 340.34 to 352.88  +0.09% over
+   9:50 AM  ECHO      $101.98  range 100.50 to 101.81  +0.17% over
+   9:50 AM  EMR       $162.84  range 161.25 to 162.69  +0.09% over
+   9:50 AM  ENTG      $145.34  range 141.40 to 144.42  +0.64% over
+   9:50 AM  FCX        $51.36  range 50.61 to 51.35  +0.03% over
+   9:50 AM  FISV       $49.36  range 48.96 to 49.35  +0.02% over
+   9:50 AM  FIX     $1,178.37  range 1,165.55 to 1,178.28  +0.01% over
+   9:50 AM  FTAI      $191.62  range 188.80 to 191.50  +0.06% over
+   9:50 AM  GEV       $804.76  range 794.15 to 803.99  +0.10% over
+   9:50 AM  GLW       $107.22  range 104.76 to 107.18  +0.05% over
+   9:50 AM  HPE        $49.65  range 47.96 to 49.54  +0.22% over
+   9:50 AM  INTC       $56.65  range 55.36 to 56.22  +0.76% over
+   9:50 AM  IR         $84.89  range 84.32 to 84.81  +0.09% over
+   9:50 AM  IREN       $12.34  range 11.84 to 12.28  +0.49% over
+   9:50 AM  IRM       $113.83  range 112.93 to 113.76  +0.06% over
+   9:50 AM  KEYS      $313.95  range 311.10 to 313.81  +0.04% over
+   9:50 AM  KLAC      $137.31  range 135.12 to 136.90  +0.30% over
+   9:50 AM  LITE      $632.76  range 615.00 to 632.29  +0.07% over
+   9:50 AM  LSCC      $188.97  range 184.00 to 187.68  +0.69% over
+   9:50 AM  MCHP       $66.58  range 65.08 to 66.41  +0.26% over
+   9:50 AM  MELI    $1,513.85  range 1,497.20 to 1,512.58  +0.08% over
+   9:50 AM  MPWR    $1,417.61  range 1,385.02 to 1,416.06  +0.11% over
+   9:50 AM  MRVL      $161.27  range 157.13 to 161.15  +0.08% over
+   9:50 AM  MU        $776.39  range 755.64 to 773.35  +0.39% over
+   9:50 AM  NBIS       $94.20  range 90.71 to 93.32  +0.95% over
+   9:50 AM  NEE        $83.54  range 83.22 to 83.53  +0.01% over
+   9:50 AM  NTAP      $204.10  range 200.00 to 203.76  +0.17% over
+   9:50 AM  NXPI      $264.28  range 260.10 to 264.08  +0.08% over
+   9:50 AM  PCAR      $106.37  range 104.85 to 106.10  +0.25% over
+   9:50 AM  QCOM      $164.34  range 160.24 to 163.91  +0.26% over
+   9:50 AM  RIOT       $17.32  range 16.90 to 17.20  +0.68% over
+  ... and 66 more in the watchlist (--show N for more).
+Wrote trader/watchlist.json (mode orb, 116 hits).
+A scan is a list of charts that match a rule, not a list of stocks to buy. Next: pick one chart, then /trader-news TICKER and /trader-entry TICKER.
