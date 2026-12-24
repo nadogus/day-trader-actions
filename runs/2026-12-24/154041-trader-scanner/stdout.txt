@@ -1,0 +1,57 @@
+Opening-range breakout scan, Thu 2026-12-24 10:15 AM ET: 15-minute range (9:30 to 9:45 AM), 5-minute bars, Yahoo.
+Fetched 5,901 of 5,901 charts; 1,916 usable (484 under the price / volume floor); 1,284 candidates, 200 confirmed with real highs and lows.
+PARTIAL: 1,084 more candidates were not checked (only the 200 most traded are; --max-confirm 0 checks all).
+136 of the 200 checked charts closed above their opening-range high by 10:15 AM:
+   9:50 AM  AMD       $489.07  range 481.76 to 489.00  +0.01% over
+   9:50 AM  ANET      $234.24  range 231.45 to 233.80  +0.19% over
+   9:50 AM  APH        $78.32  range 77.75 to 78.31  +0.01% over
+   9:50 AM  C         $112.27  range 111.75 to 112.27  +0.00% over
+   9:50 AM  DELL      $367.83  range 358.00 to 365.76  +0.57% over
+   9:50 AM  DIS       $135.90  range 135.25 to 135.89  +0.01% over
+   9:50 AM  F          $12.62  range 12.56 to 12.62  +0.04% over
+   9:50 AM  GEV       $819.29  range 810.01 to 818.77  +0.06% over
+   9:50 AM  GNRC      $236.09  range 228.72 to 235.83  +0.11% over
+   9:50 AM  HONA      $174.16  range 171.92 to 173.65  +0.29% over
+   9:50 AM  IREN       $12.98  range 12.42 to 12.96  +0.15% over
+   9:50 AM  JPM       $311.22  range 309.92 to 311.18  +0.01% over
+   9:50 AM  MAR       $402.30  range 398.85 to 402.29  +0.00% over
+   9:50 AM  MSTR       $64.18  range 62.51 to 64.13  +0.07% over
+   9:50 AM  NTAP      $204.04  range 202.12 to 203.97  +0.03% over
+   9:50 AM  NTSK       $39.87  range 38.75 to 39.74  +0.31% over
+   9:50 AM  NVDA      $143.21  range 139.88 to 142.36  +0.60% over
+   9:50 AM  ON         $69.70  range 68.94 to 69.61  +0.13% over
+   9:50 AM  PCG        $14.91  range 14.82 to 14.91  +0.03% over
+   9:50 AM  SMCI       $27.96  range 27.26 to 27.74  +0.80% over
+   9:50 AM  SN        $248.57  range 244.68 to 247.79  +0.32% over
+   9:55 AM  ADI       $365.79  range 360.00 to 364.70  +0.30% over
+   9:55 AM  ADP       $315.59  range 312.79 to 315.47  +0.04% over
+   9:55 AM  AGLT       $17.37  range 15.28 to 17.05  +1.88% over
+   9:55 AM  AKAM      $119.00  range 116.96 to 118.84  +0.14% over
+   9:55 AM  AXON      $438.00  range 424.50 to 437.70  +0.07% over
+   9:55 AM  BABA       $85.75  range 85.15 to 85.73  +0.03% over
+   9:55 AM  BB         $13.57  range 13.09 to 13.46  +0.82% over
+   9:55 AM  CBRS      $131.77  range 127.54 to 131.75  +0.02% over
+   9:55 AM  COHR      $259.99  range 254.06 to 258.97  +0.39% over
+   9:55 AM  CRWD      $261.50  range 258.02 to 261.00  +0.19% over
+   9:55 AM  CRWV       $56.84  range 54.90 to 56.60  +0.42% over
+   9:55 AM  CTAS      $226.47  range 225.43 to 226.34  +0.06% over
+   9:55 AM  CVS        $80.06  range 79.38 to 80.00  +0.07% over
+   9:55 AM  EQIX    $1,065.38  range 1,061.44 to 1,064.90  +0.05% over
+   9:55 AM  FTNT      $203.51  range 199.89 to 202.90  +0.30% over
+   9:55 AM  GE        $359.23  range 355.29 to 358.80  +0.12% over
+   9:55 AM  HLT       $354.96  range 351.60 to 354.65  +0.09% over
+   9:55 AM  HWM       $248.21  range 246.99 to 248.18  +0.01% over
+   9:55 AM  KHC        $24.15  range 23.91 to 24.14  +0.04% over
+   9:55 AM  LSCC      $185.18  range 181.01 to 184.38  +0.43% over
+   9:55 AM  MA        $681.41  range 675.03 to 680.63  +0.11% over
+   9:55 AM  MCHP       $67.11  range 66.34 to 67.08  +0.04% over
+   9:55 AM  MPWR    $1,464.09  range 1,432.17 to 1,463.47  +0.04% over
+   9:55 AM  NVO        $39.52  range 39.24 to 39.49  +0.09% over
+   9:55 AM  ORCL      $120.67  range 118.90 to 120.57  +0.08% over
+   9:55 AM  PANW      $505.42  range 496.80 to 504.84  +0.12% over
+   9:55 AM  PEP       $140.64  range 139.90 to 140.42  +0.16% over
+   9:55 AM  PLTR      $209.36  range 206.94 to 209.35  +0.01% over
+   9:55 AM  PWR       $668.04  range 663.01 to 667.45  +0.09% over
+  ... and 86 more in the watchlist (--show N for more).
+Wrote trader/watchlist.json (mode orb, 136 hits).
+A scan is a list of charts that match a rule, not a list of stocks to buy. Next: pick one chart, then /trader-news TICKER and /trader-entry TICKER.
