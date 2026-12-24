@@ -2364,3 +2364,119 @@ date,symbol,status,trigger_time,entry,stop,target,risk,exit_time,exit_price,outc
 2026-12-22,NOC,traded,10:15 AM,576.5800,574.2900,581.1600,2.2900,10:40,574.2900,stop,-1.000,-1.251,-0.497,,10:15
 2026-12-22,OKLO,traded,10:15 AM,21.3300,20.9500,22.0900,0.3800,10:55,20.9500,stop,-1.000,-1.056,-1.881,,10:15
 2026-12-22,V,traded,10:15 AM,439.1100,437.1900,442.9500,1.9200,14:15,437.1900,stop,-1.000,-1.228,-0.537,,10:15
+2026-12-23,AAOI,traded,9:50 AM,31.2500,31.1300,31.4900,0.1200,10:15,31.1300,stop,-1.000,-1.260,-0.484,"late entry: triggered 9:50 AM, bought at the 10:15 open",10:15
+2026-12-23,ADI,traded,9:50 AM,355.1450,353.2400,358.9550,1.9050,10:15,353.2400,stop,-1.000,-1.186,-0.636,"late entry: triggered 9:50 AM, bought at the 10:15 open",10:15
+2026-12-23,AGLT,stale,9:50 AM,,,,,,,,,,,"at 10:15 the price 15.76 was already at/below the stop 16.62: setup dead, not bought",
+2026-12-23,ALAB,traded,9:50 AM,206.6900,205.4700,209.1300,1.2200,10:15,205.4700,stop,-1.000,-1.169,-0.690,"late entry: triggered 9:50 AM, bought at the 10:15 open",10:15
+2026-12-23,ALM,traded,9:50 AM,9.3250,9.0600,9.8550,0.2650,15:55,9.2695,flat,-0.209,-0.245,-0.695,"late entry: triggered 9:50 AM, bought at the 10:15 open",10:15
+2026-12-23,ANT,traded,9:50 AM,150.9468,143.1500,166.5404,7.7968,15:55,152.2800,flat,0.171,0.152,0.783,"late entry: triggered 9:50 AM, bought at the 10:15 open",10:15
+2026-12-23,ARM,no risk,9:50 AM,185.8400,185.7000,,0.1400,,,,,,,risk 0.1400 is below the minimum 0.1858 (round-trip cost): not counted,10:15
+2026-12-23,AXTI,traded,9:50 AM,34.3594,33.7500,35.5782,0.6094,10:35,33.7500,stop,-1.000,-1.056,-1.873,"late entry: triggered 9:50 AM, bought at the 10:15 open",10:15
+2026-12-23,BE,traded,9:50 AM,210.4700,204.4600,222.4900,6.0100,15:55,216.0100,flat,0.922,0.886,2.531,"late entry: triggered 9:50 AM, bought at the 10:15 open",10:15
+2026-12-23,CAT,traded,9:50 AM,576.3500,572.8800,583.2899,3.4700,13:35,583.2899,target,2.000,1.833,1.104,"late entry: triggered 9:50 AM, bought at the 10:15 open",10:15
+2026-12-23,CBRS,traded,9:50 AM,131.3300,127.9100,138.1700,3.4200,15:55,130.0750,flat,-0.367,-0.405,-1.055,"late entry: triggered 9:50 AM, bought at the 10:15 open",10:15
+2026-12-23,CDNS,traded,9:50 AM,276.7000,274.5500,281.0000,2.1500,10:15,274.5500,stop,-1.000,-1.128,-0.877,"late entry: triggered 9:50 AM, bought at the 10:15 open",10:15
+2026-12-23,CIEN,traded,9:50 AM,271.8525,269.9200,275.7175,1.9325,10:15,269.9200,stop,-1.000,-1.140,-0.811,"late entry: triggered 9:50 AM, bought at the 10:15 open",10:15
+2026-12-23,CIFR,traded,9:50 AM,6.5850,6.4800,6.7950,0.1050,10:15,6.4800,stop,-1.000,-1.062,-1.694,"late entry: triggered 9:50 AM, bought at the 10:15 open",10:15
+2026-12-23,COHR,traded,9:50 AM,255.7200,245.1900,276.7800,10.5300,15:55,260.5200,flat,0.456,0.431,1.776,"late entry: triggered 9:50 AM, bought at the 10:15 open",10:15
+2026-12-23,CRDO,traded,9:50 AM,94.1050,92.0800,98.1550,2.0250,10:35,92.0800,stop,-1.000,-1.046,-2.251,"late entry: triggered 9:50 AM, bought at the 10:15 open",10:15
+2026-12-23,CRWV,traded,9:50 AM,53.1700,51.8500,55.8100,1.3200,14:20,55.8100,target,2.000,1.959,4.863,"late entry: triggered 9:50 AM, bought at the 10:15 open",10:15
+2026-12-23,CVNA,traded,9:50 AM,81.6000,81.0600,82.6800,0.5400,15:55,81.5550,flat,-0.083,-0.234,-0.155,"late entry: triggered 9:50 AM, bought at the 10:15 open",10:15
+2026-12-23,DE,traded,9:50 AM,632.1350,629.8400,636.7250,2.2950,10:20,629.8400,stop,-1.000,-1.275,-0.463,"late entry: triggered 9:50 AM, bought at the 10:15 open",10:15
+2026-12-23,DELL,traded,9:50 AM,353.7000,346.6100,367.8800,7.0900,15:55,360.1400,flat,0.908,0.858,1.720,"late entry: triggered 9:50 AM, bought at the 10:15 open",10:15
+2026-12-23,ECHO,traded,9:50 AM,102.6700,101.1500,105.7100,1.5200,15:55,103.2500,flat,0.382,0.314,0.465,"late entry: triggered 9:50 AM, bought at the 10:15 open",10:15
+2026-12-23,EMR,traded,9:50 AM,162.1900,161.9700,162.6300,0.2200,10:15,161.9700,stop,-1.000,-1.737,-0.236,"late entry: triggered 9:50 AM, bought at the 10:15 open",10:15
+2026-12-23,ENTG,traded,9:50 AM,146.5900,142.9100,153.9500,3.6800,15:55,147.1056,flat,0.140,0.100,0.252,"late entry: triggered 9:50 AM, bought at the 10:15 open",10:15
+2026-12-23,FCX,stale,9:50 AM,,,,,,,,,,,"at 10:15 the price 50.91 was already at/below the stop 50.98: setup dead, not bought",
+2026-12-23,FISV,stale,9:50 AM,,,,,,,,,,,"at 10:15 the price 49.06 was already at/below the stop 49.15: setup dead, not bought",
+2026-12-23,FIX,traded,9:50 AM,1175.7400,1171.9100,1183.4000,3.8300,10:15,1171.9100,stop,-1.000,-1.306,-0.426,"late entry: triggered 9:50 AM, bought at the 10:15 open",10:15
+2026-12-23,FTAI,traded,9:50 AM,192.4500,190.1500,197.0500,2.3000,11:15,197.0500,target,2.000,1.915,2.289,"late entry: triggered 9:50 AM, bought at the 10:15 open",10:15
+2026-12-23,GEV,traded,9:50 AM,801.6900,799.0700,806.9300,2.6200,10:15,799.0700,stop,-1.000,-1.305,-0.427,"late entry: triggered 9:50 AM, bought at the 10:15 open",10:15
+2026-12-23,GLW,traded,9:50 AM,107.4500,105.9700,110.4100,1.4800,15:55,109.0900,flat,1.108,1.035,1.426,"late entry: triggered 9:50 AM, bought at the 10:15 open",10:15
+2026-12-23,HPE,traded,9:50 AM,49.6600,48.7500,51.4800,0.9100,15:55,49.9200,flat,0.286,0.231,0.423,"late entry: triggered 9:50 AM, bought at the 10:15 open",10:15
+2026-12-23,INTC,traded,9:50 AM,56.5500,55.7900,58.0700,0.7600,10:35,55.7900,stop,-1.000,-1.074,-1.443,"late entry: triggered 9:50 AM, bought at the 10:15 open",10:15
+2026-12-23,IR,stale,9:50 AM,,,,,,,,,,,"at 10:15 the price 84.38 was already at/below the stop 84.56: setup dead, not bought",
+2026-12-23,IREN,traded,9:50 AM,12.2188,12.0600,12.5364,0.1588,10:15,12.0600,stop,-1.000,-1.076,-1.399,"late entry: triggered 9:50 AM, bought at the 10:15 open",10:15
+2026-12-23,IRM,traded,9:50 AM,114.1250,113.3400,115.6950,0.7850,13:40,115.6950,target,2.000,1.854,1.275,"late entry: triggered 9:50 AM, bought at the 10:15 open",10:15
+2026-12-23,KEYS,stale,9:50 AM,,,,,,,,,,,"at 10:15 the price 311.84 was already at/below the stop 312.45: setup dead, not bought",
+2026-12-23,KLAC,traded,9:50 AM,137.4500,136.0100,140.3300,1.4400,10:15,136.0100,stop,-1.000,-1.095,-1.147,"late entry: triggered 9:50 AM, bought at the 10:15 open",10:15
+2026-12-23,LITE,traded,9:50 AM,634.0100,623.6400,654.7500,10.3700,10:35,623.6400,stop,-1.000,-1.061,-1.735,"late entry: triggered 9:50 AM, bought at the 10:15 open",10:15
+2026-12-23,LSCC,traded,9:50 AM,189.3750,185.8400,196.4450,3.5350,11:55,185.8400,stop,-1.000,-1.053,-1.966,"late entry: triggered 9:50 AM, bought at the 10:15 open",10:15
+2026-12-23,MCHP,traded,9:50 AM,65.8450,65.7400,66.0550,0.1050,10:15,65.7400,stop,-1.000,-1.627,-0.259,"late entry: triggered 9:50 AM, bought at the 10:15 open",10:15
+2026-12-23,MELI,traded,9:50 AM,1506.8500,1504.8900,1510.7699,1.9600,10:20,1504.8900,stop,-1.000,-1.768,-0.230,"late entry: triggered 9:50 AM, bought at the 10:15 open",10:15
+2026-12-23,MPWR,traded,9:50 AM,1412.2000,1400.5400,1435.5199,11.6600,10:35,1400.5400,stop,-1.000,-1.121,-0.925,"late entry: triggered 9:50 AM, bought at the 10:15 open",10:15
+2026-12-23,MRVL,traded,9:50 AM,161.2200,159.1400,165.3800,2.0800,10:35,159.1400,stop,-1.000,-1.077,-1.390,"late entry: triggered 9:50 AM, bought at the 10:15 open",10:15
+2026-12-23,MU,traded,9:50 AM,774.9200,764.4900,795.7799,10.4300,10:15,764.4900,stop,-1.000,-1.074,-1.445,"late entry: triggered 9:50 AM, bought at the 10:15 open",10:15
+2026-12-23,NBIS,traded,9:50 AM,93.5700,92.0100,96.6900,1.5600,10:20,92.0100,stop,-1.000,-1.059,-1.766,"late entry: triggered 9:50 AM, bought at the 10:15 open",10:15
+2026-12-23,NEE,traded,9:50 AM,83.5579,83.3700,83.9337,0.1879,10:50,83.3700,stop,-1.000,-1.444,-0.325,"late entry: triggered 9:50 AM, bought at the 10:15 open",10:15
+2026-12-23,NTAP,traded,9:50 AM,203.2100,201.8800,205.8700,1.3300,10:15,201.8800,stop,-1.000,-1.152,-0.754,"late entry: triggered 9:50 AM, bought at the 10:15 open",10:15
+2026-12-23,NXPI,traded,9:50 AM,263.5300,262.0900,266.4100,1.4400,10:15,262.0900,stop,-1.000,-1.183,-0.646,"late entry: triggered 9:50 AM, bought at the 10:15 open",10:15
+2026-12-23,PCAR,traded,9:50 AM,105.9000,105.4700,106.7600,0.4300,15:55,106.3100,flat,0.953,0.707,0.287,"late entry: triggered 9:50 AM, bought at the 10:15 open",10:15
+2026-12-23,QCOM,traded,9:50 AM,163.3000,162.0700,165.7600,1.2300,10:15,162.0700,stop,-1.000,-1.132,-0.853,"late entry: triggered 9:50 AM, bought at the 10:15 open",10:15
+2026-12-23,RIOT,traded,9:50 AM,17.2100,17.0500,17.5300,0.1600,10:15,17.0500,stop,-1.000,-1.107,-1.029,"late entry: triggered 9:50 AM, bought at the 10:15 open",10:15
+2026-12-23,SBUX,no risk,9:50 AM,105.0300,104.9900,,0.0400,,,,,,,risk 0.0400 is below the minimum 0.1050 (round-trip cost): not counted,10:15
+2026-12-23,SE,stale,9:50 AM,,,,,,,,,,,"at 10:15 the price 74.91 was already at/below the stop 75.29: setup dead, not bought",
+2026-12-23,SKHY,traded,9:50 AM,125.7400,123.9700,129.2800,1.7700,10:35,123.9700,stop,-1.000,-1.071,-1.507,"late entry: triggered 9:50 AM, bought at the 10:15 open",10:15
+2026-12-23,SMCI,traded,9:50 AM,26.7200,26.1600,27.8400,0.5600,15:55,27.3600,flat,1.143,1.095,2.294,"late entry: triggered 9:50 AM, bought at the 10:15 open",10:15
+2026-12-23,SNDK,traded,9:50 AM,86.1600,85.0200,88.4400,1.1400,10:15,85.0200,stop,-1.000,-1.075,-1.422,"late entry: triggered 9:50 AM, bought at the 10:15 open",10:15
+2026-12-23,SNPS,traded,9:50 AM,425.2450,420.8500,434.0350,4.3950,10:15,420.8500,stop,-1.000,-1.096,-1.133,"late entry: triggered 9:50 AM, bought at the 10:15 open",10:15
+2026-12-23,SOFI,traded,9:50 AM,12.9650,12.9300,13.0350,0.0350,10:15,12.9300,stop,-1.000,-1.370,-0.370,"late entry: triggered 9:50 AM, bought at the 10:15 open",10:15
+2026-12-23,SPCX,traded,9:50 AM,158.5600,153.4500,168.7800,5.1100,15:55,156.0400,flat,-0.493,-0.524,-1.689,"late entry: triggered 9:50 AM, bought at the 10:15 open",10:15
+2026-12-23,TECK,traded,9:50 AM,48.7700,48.4800,49.3500,0.2900,10:15,48.4800,stop,-1.000,-1.168,-0.694,"late entry: triggered 9:50 AM, bought at the 10:15 open",10:15
+2026-12-23,TER,stale,9:50 AM,,,,,,,,,,,"at 10:15 the price 220.44 was already at/below the stop 220.63: setup dead, not bought",
+2026-12-23,TLN,traded,9:50 AM,433.6100,422.5100,455.8100,11.1000,15:55,437.9350,flat,0.390,0.350,0.897,"late entry: triggered 9:50 AM, bought at the 10:15 open",10:15
+2026-12-23,TSM,traded,9:50 AM,344.9150,341.7400,351.2650,3.1750,15:55,349.1500,flat,1.334,1.225,1.127,"late entry: triggered 9:50 AM, bought at the 10:15 open",10:15
+2026-12-23,USAR,traded,9:50 AM,6.3400,6.2000,6.6200,0.1400,10:15,6.2000,stop,-1.000,-1.045,-2.307,"late entry: triggered 9:50 AM, bought at the 10:15 open",10:15
+2026-12-23,UUUU,traded,9:50 AM,6.6650,6.5800,6.8350,0.0850,10:15,6.5800,stop,-1.000,-1.078,-1.375,"late entry: triggered 9:50 AM, bought at the 10:15 open",10:15
+2026-12-23,VICR,traded,9:50 AM,132.0450,131.2900,133.5550,0.7550,10:20,131.1200,stop (gap),-1.225,-1.399,-0.800,"late entry: triggered 9:50 AM, bought at the 10:15 open",10:15
+2026-12-23,VRT,traded,9:50 AM,181.2000,179.3900,184.8200,1.8100,14:50,184.8200,target,2.000,1.899,1.897,"late entry: triggered 9:50 AM, bought at the 10:15 open",10:15
+2026-12-23,VST,traded,9:50 AM,151.3500,148.8000,156.4500,2.5500,11:05,148.8000,stop,-1.000,-1.059,-1.784,"late entry: triggered 9:50 AM, bought at the 10:15 open",10:15
+2026-12-23,WULF,traded,9:50 AM,10.0226,9.7900,10.4878,0.2326,10:20,9.7900,stop,-1.000,-1.043,-2.420,"late entry: triggered 9:50 AM, bought at the 10:15 open",10:15
+2026-12-23,XEL,traded,9:50 AM,79.1400,79.0300,79.3600,0.1100,10:50,79.0300,stop,-1.000,-1.719,-0.239,"late entry: triggered 9:50 AM, bought at the 10:15 open",10:15
+2026-12-23,ALNY,traded,9:55 AM,173.2400,172.9200,173.8800,0.3200,10:15,172.9200,stop,-1.000,-1.541,-0.285,"late entry: triggered 9:55 AM, bought at the 10:15 open",10:15
+2026-12-23,AMT,traded,9:55 AM,201.9840,201.2300,203.4920,0.7540,13:10,201.2300,stop (gap),-1.000,-1.267,-0.473,"late entry: triggered 9:55 AM, bought at the 10:15 open",10:15
+2026-12-23,CHKP,traded,9:55 AM,181.3200,179.1800,185.6000,2.1400,15:55,184.6700,flat,1.565,1.480,1.747,"late entry: triggered 9:55 AM, bought at the 10:15 open",10:15
+2026-12-23,CME,traded,9:55 AM,319.7900,318.8900,321.5900,0.9000,15:55,319.7600,flat,-0.033,-0.389,-0.109,"late entry: triggered 9:55 AM, bought at the 10:15 open",10:15
+2026-12-23,CVS,traded,9:55 AM,79.7900,79.6200,80.1300,0.1700,10:55,79.6200,stop,-1.000,-1.469,-0.313,"late entry: triggered 9:55 AM, bought at the 10:15 open",10:15
+2026-12-23,GM,traded,9:55 AM,90.4600,90.0000,91.3800,0.4600,15:55,90.6300,flat,0.370,0.173,0.088,"late entry: triggered 9:55 AM, bought at the 10:15 open",10:15
+2026-12-23,HUM,traded,9:55 AM,430.5900,425.9000,439.9700,4.6900,15:55,434.4800,flat,0.829,0.737,0.803,"late entry: triggered 9:55 AM, bought at the 10:15 open",10:15
+2026-12-23,ICE,no risk,9:55 AM,180.1700,180.0100,,0.1600,,,,,,,risk 0.1600 is below the minimum 0.1802 (round-trip cost): not counted,10:15
+2026-12-23,RBLX,traded,9:55 AM,76.2900,75.8900,77.0900,0.4000,10:50,77.0900,target,2.000,1.808,0.948,"late entry: triggered 9:55 AM, bought at the 10:15 open",10:15
+2026-12-23,ROK,traded,9:55 AM,400.2401,397.2600,406.2003,2.9801,11:25,397.2600,stop,-1.000,-1.134,-0.844,"late entry: triggered 9:55 AM, bought at the 10:15 open",10:15
+2026-12-23,SN,traded,9:55 AM,237.4500,234.5900,243.1700,2.8600,15:10,243.1700,target,2.000,1.916,2.308,"late entry: triggered 9:55 AM, bought at the 10:15 open",10:15
+2026-12-23,SNOW,stale,9:55 AM,,,,,,,,,,,"at 10:15 the price 294.30 was already at/below the stop 294.50: setup dead, not bought",
+2026-12-23,T,stale,9:55 AM,,,,,,,,,,,"at 10:15 the price 24.06 was already at/below the stop 24.08: setup dead, not bought",
+2026-12-23,UNH,traded,9:55 AM,347.5000,345.7800,350.9400,1.7200,13:05,345.7800,stop,-1.000,-1.202,-0.595,"late entry: triggered 9:55 AM, bought at the 10:15 open",10:15
+2026-12-23,VZ,no risk,9:55 AM,50.7000,50.7000,,0.0000,,,,,,,risk 0.0000 is below the minimum 0.0507 (round-trip cost): not counted,10:15
+2026-12-23,ACN,traded,10:00 AM,224.7200,223.7700,226.6200,0.9500,10:15,223.7700,stop,-1.000,-1.236,-0.523,"late entry: triggered 10:00 AM, bought at the 10:15 open",10:15
+2026-12-23,ANET,traded,10:00 AM,232.2800,227.2400,242.3600,5.0400,15:55,231.1100,flat,-0.232,-0.278,-0.603,"late entry: triggered 10:00 AM, bought at the 10:15 open",10:15
+2026-12-23,AVGO,traded,10:00 AM,397.9350,389.9900,413.8250,7.9450,15:55,399.9999,flat,0.260,0.210,0.419,"late entry: triggered 10:00 AM, bought at the 10:15 open",10:15
+2026-12-23,BHP,traded,10:00 AM,75.7100,75.3000,76.5300,0.4100,15:55,76.2900,flat,1.415,1.229,0.666,"late entry: triggered 10:00 AM, bought at the 10:15 open",10:15
+2026-12-23,BKNG,no risk,10:00 AM,152.7850,152.7500,,0.0350,,,,,,,risk 0.0350 is below the minimum 0.1528 (round-trip cost): not counted,10:15
+2026-12-23,BRK.B,stale,10:00 AM,,,,,,,,,,,"at 10:15 the price 587.00 was already at/below the stop 587.04: setup dead, not bought",
+2026-12-23,CASY,traded,10:00 AM,779.8500,773.7700,792.0099,6.0800,11:10,792.0099,target,2.000,1.871,1.458,"late entry: triggered 10:00 AM, bought at the 10:15 open",10:15
+2026-12-23,CMCSA,stale,10:00 AM,,,,,,,,,,,"at 10:15 the price 27.07 was already at/below the stop 27.08: setup dead, not bought",
+2026-12-23,CPRT,stale,10:00 AM,,,,,,,,,,,"at 10:15 the price 33.85 was already at/below the stop 33.86: setup dead, not bought",
+2026-12-23,CSCO,traded,10:00 AM,132.3000,130.9000,135.1000,1.4000,15:55,131.0850,flat,-0.868,-0.962,-1.018,"late entry: triggered 10:00 AM, bought at the 10:15 open",10:15
+2026-12-23,FICO,stale,10:00 AM,,,,,,,,,,,"at 10:15 the price 619.11 was already at/below the stop 622.74: setup dead, not bought",
+2026-12-23,HCA,traded,10:00 AM,511.5000,508.6100,517.2800,2.8900,14:45,508.6100,stop,-1.000,-1.176,-0.665,"late entry: triggered 10:00 AM, bought at the 10:15 open",10:15
+2026-12-23,LYV,traded,10:00 AM,196.4900,195.7300,198.0100,0.7600,11:45,195.7300,stop,-1.000,-1.258,-0.487,"late entry: triggered 10:00 AM, bought at the 10:15 open",10:15
+2026-12-23,MA,traded,10:00 AM,672.9821,671.9800,674.9864,1.0021,15:55,673.7550,flat,0.771,0.099,0.015,"late entry: triggered 10:00 AM, bought at the 10:15 open",10:15
+2026-12-23,NFLX,traded,10:00 AM,64.1100,63.7300,64.8700,0.3800,10:40,64.8700,target,2.000,1.830,1.085,"late entry: triggered 10:00 AM, bought at the 10:15 open",10:15
+2026-12-23,ON,traded,10:00 AM,68.2200,67.5000,69.6600,0.7200,10:35,67.5000,stop,-1.000,-1.094,-1.155,"late entry: triggered 10:00 AM, bought at the 10:15 open",10:15
+2026-12-23,PGR,stale,10:00 AM,,,,,,,,,,,"at 10:15 the price 229.14 was already at/below the stop 229.20: setup dead, not bought",
+2026-12-23,PLD,traded,10:00 AM,130.7000,130.2200,131.6600,0.4800,12:50,131.6600,target,2.000,1.727,0.634,"late entry: triggered 10:00 AM, bought at the 10:15 open",10:15
+2026-12-23,PLTR,traded,10:00 AM,206.6900,205.2800,209.5100,1.4100,10:15,205.2800,stop,-1.000,-1.146,-0.782,"late entry: triggered 10:00 AM, bought at the 10:15 open",10:15
+2026-12-23,UNP,traded,10:00 AM,287.2500,286.6900,288.3700,0.5600,10:45,288.3900,target (gap),2.036,1.522,0.297,"late entry: triggered 10:00 AM, bought at the 10:15 open",10:15
+2026-12-23,MO,traded,10:05 AM,77.0450,76.8700,77.3950,0.1750,10:20,77.3950,target,2.000,1.559,0.354,"late entry: triggered 10:05 AM, bought at the 10:15 open",10:15
+2026-12-23,PM,traded,10:05 AM,183.8100,183.4400,184.5500,0.3700,11:20,184.5500,target,2.000,1.502,0.302,"late entry: triggered 10:05 AM, bought at the 10:15 open",10:15
+2026-12-23,TRGP,traded,10:05 AM,312.3900,311.4800,314.2100,0.9100,10:25,311.4800,stop,-1.000,-1.343,-0.391,"late entry: triggered 10:05 AM, bought at the 10:15 open",10:15
+2026-12-23,TT,traded,10:05 AM,394.7700,393.2300,397.8500,1.5400,14:45,397.8500,target,2.000,1.743,0.680,"late entry: triggered 10:05 AM, bought at the 10:15 open",10:15
+2026-12-23,CAH,traded,10:10 AM,277.5800,277.0600,278.6200,0.5200,10:55,278.6200,target,2.000,1.465,0.274,"late entry: triggered 10:10 AM, bought at the 10:15 open",10:15
+2026-12-23,CEG,traded,10:10 AM,281.4700,279.8600,284.6900,1.6100,11:05,279.8600,stop,-1.000,-1.174,-0.672,"late entry: triggered 10:10 AM, bought at the 10:15 open",10:15
+2026-12-23,FTNT,traded,10:10 AM,199.1600,197.3600,202.7600,1.8000,15:55,198.9100,flat,-0.139,-0.249,-0.225,"late entry: triggered 10:10 AM, bought at the 10:15 open",10:15
+2026-12-23,HLT,traded,10:10 AM,352.3900,351.5700,354.0300,0.8200,11:20,351.5700,stop,-1.000,-1.429,-0.333,"late entry: triggered 10:10 AM, bought at the 10:15 open",10:15
+2026-12-23,AMD,traded,10:15 AM,479.1600,473.2600,490.9600,5.9000,10:35,473.2600,stop,-1.000,-1.081,-1.331,,10:15
+2026-12-23,ASML,traded,10:15 AM,1352.3000,1342.6800,1371.5400,9.6200,10:35,1342.6800,stop,-1.000,-1.140,-0.811,,10:15
+2026-12-23,EQIX,traded,10:15 AM,1061.0000,1054.5000,1074.0000,6.5000,15:55,1061.5050,flat,0.078,-0.086,-0.052,,10:15
+2026-12-23,GE,traded,10:15 AM,352.0500,350.3000,355.5500,1.7500,15:30,355.5500,target,2.000,1.798,0.894,,10:15
