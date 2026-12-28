@@ -1,0 +1,6 @@
+Fetching daily closes for 5,895 symbols (295 spark requests)...
+  spark 50 of 295 requests
+  spark 100 of 295 requests
+  spark 150 of 295 requests
+  spark 200 of 295 requests
+  spark 250 of 295 requests
