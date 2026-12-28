@@ -1,0 +1,4 @@
+Nasdaq Trader symbol directories, files of 2026-12-28 15:41 ET: 13,301 rows.
+Kept 5,895 US-listed common stocks, ordinary shares and ADRs.
+Dropped: 5,884 ETF, 370 not a plain ticker, 349 warrant, 246 unit, 163 note, 122 unit / warrant / right suffix, 100 right, 94 coupon, 38 test issue, 21 preferred, 15 depositary, 3 bond, 1 unit or right.
+Wrote trader/universe.txt (one SYMBOL|Name a line).
