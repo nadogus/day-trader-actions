@@ -1,0 +1,17 @@
+facts: ARM: no quarterly revenue or net income in the XBRL facts
+facts: TRP: no quarterly revenue or net income in the XBRL facts
+facts: FRO: no quarterly revenue or net income in the XBRL facts
+facts: STM: no quarterly revenue or net income in the XBRL facts
+facts: ITUB: no quarterly revenue or net income in the XBRL facts
+facts: DHT: no quarterly revenue or net income in the XBRL facts
+facts: ALM: no quarterly revenue or net income in the XBRL facts
+facts: TRMD: no quarterly revenue or net income in the XBRL facts
+facts: VOD: no quarterly revenue or net income in the XBRL facts
+facts: EXK: no quarterly revenue or net income in the XBRL facts
+facts: NAT: no quarterly revenue or net income in the XBRL facts
+facts: ARQQ: no quarterly revenue or net income in the XBRL facts
+facts: GENI: no quarterly revenue or net income in the XBRL facts
+facts: EMBJ: no quarterly revenue or net income in the XBRL facts
+facts: HAFN: no quarterly revenue or net income in the XBRL facts
+facts: EGG: no quarterly revenue or net income in the XBRL facts
+facts: ZGN: no quarterly revenue or net income in the XBRL facts
