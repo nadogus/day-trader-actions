@@ -1,0 +1,10 @@
+Stage 1: 5-minute closes for 5,895 symbols (295 spark requests)...
+  spark 50 of 295 requests
+  spark 100 of 295 requests
+  spark 150 of 295 requests
+  spark 200 of 295 requests
+  spark 250 of 295 requests
+  stage 2: 50 v8 charts so far
+  stage 2: 100 v8 charts so far
+  stage 2: 150 v8 charts so far
+  stage 2: 200 v8 charts so far
