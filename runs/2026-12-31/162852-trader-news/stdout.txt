@@ -1,0 +1,666 @@
+ACN    234.04 +1.21% vs yesterday's close 231.25 at 16:00 ET  
+ADM    62.85 +1.34% vs yesterday's close 62.02 at 16:00 ET  
+ADP    317.76 -1.17% vs yesterday's close 321.51 at 16:00 ET  
+AGNC   7.89 +0.13% vs yesterday's close 7.88 at 16:00 ET  
+AJG    282.79 -0.73% vs yesterday's close 284.88 at 16:00 ET  
+AMGN   470.33 -0.54% vs yesterday's close 472.89 at 16:00 ET  
+AMT    195.84 -0.47% vs yesterday's close 196.76 at 16:00 ET  
+BB     14.34 -0.83% vs yesterday's close 14.46 at 16:00 ET  
+CB     363.74 -0.13% vs yesterday's close 364.23 at 16:00 ET  
+CBOE   384.87 +0.66% vs yesterday's close 382.36 at 16:00 ET  
+CI     264.13 -0.05% vs yesterday's close 264.25 at 16:00 ET  
+CL     94.06 -0.15% vs yesterday's close 94.20 at 16:00 ET  
+CME    323.80 -0.13% vs yesterday's close 324.22 at 16:00 ET  
+CPRT   33.93 +0.80% vs yesterday's close 33.66 at 16:00 ET  
+CRWD   269.57 -0.93% vs yesterday's close 272.10 at 16:00 ET  
+CSX    49.15 -0.95% vs yesterday's close 49.62 at 16:00 ET  
+CVS    79.63 -0.08% vs yesterday's close 79.69 at 16:00 ET  
+DDOG   200.73 -0.84% vs yesterday's close 202.44 at 16:00 ET  
+DUK    127.08 -0.71% vs yesterday's close 127.99 at 16:00 ET  
+EBAY   95.55 +0.22% vs yesterday's close 95.34 at 16:00 ET  
+EQT    46.98 -0.17% vs yesterday's close 47.06 at 16:02 ET  
+ETSY   70.49 +2.40% vs yesterday's close 68.84 at 16:00 ET  
+EXE    82.69 +0.19% vs yesterday's close 82.53 at 16:00 ET  
+F      12.39 -0.32% vs yesterday's close 12.43 at 16:02 ET  
+FDX    308.42 -0.75% vs yesterday's close 310.75 at 16:00 ET  
+FFIV   466.28 +0.10% vs yesterday's close 465.82 at 16:00 ET  
+FICO   599.32 -0.89% vs yesterday's close 604.73 at 16:00 ET  
+FTNT   213.67 -0.54% vs yesterday's close 214.82 at 16:00 ET  
+ISRG   430.44 +0.16% vs yesterday's close 429.76 at 16:00 ET  
+JNJ    257.09 -0.33% vs yesterday's close 257.93 at 16:00 ET  
+LYB    47.43 +1.02% vs yesterday's close 46.95 at 16:00 ET  
+MDB    281.72 -1.28% vs yesterday's close 285.37 at 16:00 ET  
+MPC    379.12 +0.79% vs yesterday's close 376.13 at 16:00 ET  
+MS     163.47 -0.55% vs yesterday's close 164.37 at 16:02 ET  
+MSI    565.59 -1.41% vs yesterday's close 573.65 at 16:00 ET  
+NET    410.41 -1.58% vs yesterday's close 417.01 at 16:02 ET  
+NKE    32.44 -0.09% vs yesterday's close 32.47 at 16:00 ET  
+NLY    17.10 +0.47% vs yesterday's close 17.02 at 16:00 ET  
+NOW    81.63 +0.75% vs yesterday's close 81.02 at 16:00 ET  
+NTNX   53.09 +1.30% vs yesterday's close 52.41 at 16:00 ET  
+NWSA   26.12 -0.99% vs yesterday's close 26.38 at 16:00 ET  
+ODFL   168.60 -1.37% vs yesterday's close 170.94 at 16:00 ET  
+OKTA   248.97 -2.00% vs yesterday's close 254.05 at 16:00 ET  
+OLN    14.71 +5.98% vs yesterday's close 13.88 at 16:00 ET  MOVING
+OMC    89.82 -1.92% vs yesterday's close 91.58 at 16:00 ET  
+P      136.02 -2.26% vs yesterday's close 139.17 at 16:02 ET  
+PANW   514.17 -1.67% vs yesterday's close 522.92 at 16:00 ET  
+PAYX   113.88 -0.37% vs yesterday's close 114.30 at 16:00 ET  
+PCG    14.49 -0.38% vs yesterday's close 14.54 at 16:00 ET  
+PEP    139.26 +0.35% vs yesterday's close 138.78 at 16:00 ET  
+RBLX   78.70 -0.44% vs yesterday's close 79.05 at 16:02 ET  
+RSG    250.05 -0.44% vs yesterday's close 251.16 at 16:00 ET  
+S      39.29 -0.30% vs yesterday's close 39.41 at 16:00 ET  
+SNOW   312.80 +1.93% vs yesterday's close 306.89 at 16:00 ET  
+SPGI   466.76 -0.63% vs yesterday's close 469.74 at 16:00 ET  
+SPOT   624.02 +0.18% vs yesterday's close 622.88 at 16:00 ET  
+STM    44.22 -0.14% vs yesterday's close 44.28 at 16:00 ET  
+TRV    383.08 -0.61% vs yesterday's close 385.44 at 16:00 ET  
+TTWO   204.85 -0.45% vs yesterday's close 205.78 at 16:00 ET  
+UNP    288.77 -0.83% vs yesterday's close 291.18 at 16:00 ET  
+UPS    114.05 -0.35% vs yesterday's close 114.45 at 16:02 ET  
+VLO    378.55 +0.91% vs yesterday's close 375.14 at 16:00 ET  
+VMRK   66.08 -1.40% vs yesterday's close 67.02 at 16:00 ET  
+WCN    173.25 -0.36% vs yesterday's close 173.88 at 16:00 ET  
+WM     240.21 -0.25% vs yesterday's close 240.80 at 16:00 ET  
+ZS     301.12 -1.07% vs yesterday's close 304.39 at 16:00 ET  
+
+  2026-12-31 16:08 ET  CB          Yahoo Finance Chubb (CB) Stock Still Looks Cheap After Its 102% Five Year Run
+      tags: deal  https://finance.yahoo.com/markets/stocks/articles/chubb-cb-stock-still-looks-210806767.html?.tsrc=rss
+  2026-12-31 16:07 ET  BB          Yahoo Finance BlackBerry shares explode in a major year-end rally
+      https://www.thestreet.com/investing/stocks/bb-blackberry-limited-stock-jumps-12-percent-to-a-new-52-week-high-amid-cybersecurity-rally?.tsrc=rss
+  2026-12-31 15:20 ET  F           Yahoo Finance Sector Update: Consumer Stocks Lower in Late Afternoon Trading
+      https://finance.yahoo.com/markets/stocks/articles/sector-consumer-stocks-lower-afternoon-202026899.html?.tsrc=rss
+  2026-12-31 15:17 ET  FDX,UPS     Yahoo Finance UPS Yields Nearly 6% and Its Dividend Eats Up 90% of Projected Adjusted Earnings
+      tags: earnings, capital  https://247wallst.com/investing/2026/12/31/ups-yields-nearly-6-and-its-dividend-eats-up-90-of-projected-adjusted-earnings/?.tsrc=rss
+  2026-12-31 15:09 ET  PANW        Yahoo Finance What Is Driving Palo Alto Networks (PANW) Shares Higher On AI Cyberattack Fears?
+      tags: risk  https://finance.yahoo.com/technology/ai/articles/driving-palo-alto-networks-panw-200911996.html?.tsrc=rss
+  2026-12-31 15:09 ET  NLY         Yahoo Finance Does Annaly Capital Management (NLY) Trade At A Discount To Fair Value?
+      https://finance.yahoo.com/markets/stocks/articles/does-annaly-capital-management-nly-200910135.html?.tsrc=rss
+  2026-12-31 15:08 ET  UPS         Yahoo Finance What Does United Parcel Service (UPS) Need To Prove After 160,000 Parcels Were Stranded?
+      tags: legal, regulatory  https://finance.yahoo.com/markets/stocks/articles/does-united-parcel-ups-prove-200826669.html?.tsrc=rss
+  2026-12-31 15:08 ET  JNJ         Yahoo Finance My Top 3 Dividend Stocks to Buy for 2027 and Hold Forever
+      tags: capital  https://www.fool.com/investing/2026/12/31/my-top-3-dividend-stocks-to-buy-for-2027-and-hold-forever/?.tsrc=rss
+  2026-12-31 14:49 ET  DDOG        Yahoo Finance Sector Update: Tech Stocks Fall Late Afternoon
+      https://finance.yahoo.com/technology/articles/sector-tech-stocks-fall-afternoon-194944330.html?.tsrc=rss
+  2026-12-31 14:47 ET  AMT         Yahoo Finance 3 Cell Tower Dividend Stocks to Buy in January Including One That Has More Than Tripled Its Payout Since 2019
+      tags: capital  https://247wallst.com/investing/2026/12/31/3-cell-tower-dividend-stocks-to-buy-in-january-including-one-that-has-more-than-tripled-its-payout-since-2019/?.tsrc=rss
+  2026-12-31 14:26 ET  CL          Yahoo Finance JetBlue and Frontier plunge over 11% as oil’s surge hits airline and cruise stocks
+      https://finance.yahoo.com/markets/stocks/articles/jetblue-frontier-plunge-over-11-192605435.html?.tsrc=rss
+  2026-12-31 14:25 ET  BB,NOW      Yahoo Finance What Moved BlackBerry Stock On Wednesday?
+      tags: earnings  https://www.trefis.com/stock/bb/articles/640807/what-moved-blackberry-stock-on-wednesday/2026-12-31?.tsrc=rss
+  2026-12-31 14:20 ET  MS          Yahoo Finance If Starship Launches Every 5 Days Like Morgan Stanley Predicts, Here's What a $10,000 Investment in SpaceX Could Be Worth by 2030
+      https://www.fool.com/investing/2026/12/31/if-starship-launches-every-5-days-like-morgan-stanley-predicts-heres-what-a-10000-investment-in-spacex-could-be-worth-by-2030/?.tsrc=rss
+  2026-12-31 14:15 ET  PANW        Yahoo Finance Top Analyst Reports for Chevron, Palo Alto Networks & Intel
+      https://finance.yahoo.com/markets/stocks/articles/top-analyst-reports-chevron-palo-191500271.html?.tsrc=rss
+  2026-12-31 14:12 ET  EBAY,ETSY   Yahoo Finance The Resale Market Will Continue to Impact Consumer Spending in 2027
+      https://wwd.com/fashion-news/fashion-trends/resale-market-fashion-trends-poshmark-2027-1239517273/?.tsrc=rss
+  2026-12-31 14:09 ET  DDOG,FFIV,OKTA Yahoo Finance Datadog stock hit after a reported breach, as hackers come for the cybersecurity watchdogs
+      tags: risk  https://finance.yahoo.com/markets/article/datadog-stock-hit-after-a-reported-breach-as-hackers-come-for-the-cybersecurity-watchdogs-190936936.html?.tsrc=rss
+  2026-12-31 14:07 ET  ACN         Yahoo Finance Accenture vs. Adobe: Which Tech Stock Is a Better Buy for 2027?
+      https://www.fool.com/coverage/better-buy/2026/12/31/accenture-vs-adobe-which-tech-stock-is-a-better-buy-for-2027/?.tsrc=rss
+  2026-12-31 13:47 ET  PEP         Yahoo Finance Retirees With $500,000 in These 2 Pipeline Stocks Could Collect Over $2,000 a Month in Passive Income
+      https://247wallst.com/investing/2026/12/31/retirees-with-500000-in-these-2-pipeline-stocks-could-collect-over-2000-a-month-in-passive-income/?.tsrc=rss
+  2026-12-31 13:38 ET  FICO        Yahoo Finance The Company Behind Your Credit Score Is 2026’s Worst S&P 500 Stock. It Still Turned $1,000 Into More Than $4,500 in a Decade
+      tags: earnings  https://247wallst.com/investing/2026/12/31/the-company-behind-your-credit-score-is-2026s-worst-sp-500-stock-it-still-turned-1000-into-more-than-4500-in-a-decade/?.tsrc=rss
+  2026-12-31 13:35 ET  NOW         Yahoo Finance Arista Networks vs. ServiceNow: Which Technology Stock Is a Better Buy for 2027?
+      https://www.fool.com/coverage/better-buy/2026/12/31/arista-networks-vs-servicenow-which-technology-stock-is-a-better-buy-for-2027/?.tsrc=rss
+  2026-12-31 13:22 ET  CRWD,FTNT,PANW Yahoo Finance Cyber Budgets Are “Going to Double” Over the Next 2 or 3 Years, per Dan Ives. That’s Great News for Palo Alto
+      tags: risk  https://www.tikr.com/blog/cyber-budgets-are-going-to-double-over-the-next-2-or-3-years-per-dan-ives-thats-great-news-for-palo-alto?ref=yahoofinance&tlnk=yf-261231-pfw2hq7h&.tsrc=rss
+  2026-12-31 13:11 ET  ISRG        Yahoo Finance Tesla’s (TSLA) Global EV and Charging Infrastructure Supports Its Competitive Position
+      https://finance.yahoo.com/markets/stocks/articles/tesla-tsla-global-ev-charging-181104800.html?.tsrc=rss
+  2026-12-31 13:09 ET  DDOG        Yahoo Finance Sector Update: Tech Stocks Fall Thursday Afternoon
+      https://finance.yahoo.com/markets/stocks/articles/sector-tech-stocks-fall-thursday-180957041.html?.tsrc=rss
+  2026-12-31 13:07 ET  NLY         Yahoo Finance Is Annaly Capital Management (NLY) Undervalued Following Its Zacks Value Rating?
+      tags: capital  https://finance.yahoo.com/markets/stocks/articles/annaly-capital-management-nly-undervalued-180745102.html?.tsrc=rss
+  2026-12-31 13:07 ET  ISRG        Yahoo Finance Fund Highlights Nvidia’s (NVDA) Unappreciated Free Cash Flow Growth Potential
+      https://finance.yahoo.com/markets/stocks/articles/fund-highlights-nvidia-nvda-unappreciated-180716424.html?.tsrc=rss
+  2026-12-31 13:02 ET  F           Yahoo Finance He Sells His 20-Year-Old Supercar at 66 After Prices Jump 28% in a Year. Buying the Next One Inside His 401(k) Looks Like the Perfect Tax Shelter, and It’s the Opposite
+      https://247wallst.com/personal-finance/2026/12/31/he-sells-his-20-year-old-supercar-for-616000-at-66-after-prices-jump-28-in-a-year-buying-the-next-one-inside-his-401k-looks-like-the-perfect-tax-shelter-and-its-the-opposite/?.tsrc=rss
+  2026-12-31 13:02 ET  ISRG        Yahoo Finance Meta Platforms’ (META) New AI Agent Muse Is Reinforcing Investor Confidence in Its AI Strategy
+      https://finance.yahoo.com/markets/stocks/articles/meta-platforms-meta-ai-agent-180220372.html?.tsrc=rss
+  2026-12-31 12:58 ET  ISRG        Yahoo Finance Microsoft Corporation (MSFT) Beats Expectations, Powered by Cloud Momentum
+      https://finance.yahoo.com/markets/stocks/articles/microsoft-corporation-msft-beats-expectations-175837091.html?.tsrc=rss
+  2026-12-31 12:45 ET  DDOG        Yahoo Finance Datadog vs. Synopsys: Which Tech Stock Is a Better Buy for 2027?
+      https://www.fool.com/coverage/better-buy/2026/12/31/datadog-vs-synopsys-which-tech-stock-is-a-better-buy-for-2027/?.tsrc=rss
+  2026-12-31 12:34 ET  F           Yahoo Finance Ford Cut Its Recalls In 2026 And Still Had More Than Any Other Automaker
+      https://stocktwits.com/news-articles/markets/equity/ford-cut-its-recalls-in-2026-and-still-had-more-than-any-other-automaker/cN3bg8QRagj?.tsrc=rss
+  2026-12-31 12:05 ET  F           Yahoo Finance Ford's Biggest Headache Could Become a Little Less Painful
+      https://www.fool.com/investing/2026/12/31/fords-biggest-headache-could-become-a-little-less-painful/?.tsrc=rss
+  2026-12-31 12:05 ET  OKTA        Yahoo Finance Okta vs. UiPath: Which Software Infrastructure Stock Is a Better Buy for 2027?
+      https://www.fool.com/coverage/better-buy/2026/12/31/okta-vs-uipath-which-software-infrastructure-stock-is-a-better-buy-for-2027/?.tsrc=rss
+  2026-12-31 12:04 ET  MS          Yahoo Finance The $1 Trillion Satellite Opportunity Behind ASTS
+      https://247wallst.com/investing/2026/12/31/the-1-trillion-satellite-opportunity-behind-asts/?.tsrc=rss
+  2026-12-31 11:50 ET  SPGI        Yahoo Finance Credit Ratings and Indices Businesses Remain S&P Global’s (SPGI) Biggest Competitive Advantages
+      tags: macro  https://finance.yahoo.com/markets/stocks/articles/credit-ratings-indices-businesses-remain-165048345.html?.tsrc=rss
+  2026-12-31 11:47 ET  AMGN        Yahoo Finance These 3 Drugmakers Keep Raising Their Dividends and One Has Done It for 15 Straight Years
+      tags: earnings  https://247wallst.com/investing/2026/12/31/these-3-drugmakers-keep-raising-their-dividends-and-one-has-done-it-for-15-straight-years/?.tsrc=rss
+  2026-12-31 11:46 ET  SNOW        Yahoo Finance Strategy Expands Position in Snowflake (SNOW) as High-Upside Enterprise AI Beneficiary
+      https://finance.yahoo.com/technology/ai/articles/strategy-expands-position-snowflake-snow-164628157.html?.tsrc=rss
+  2026-12-31 11:36 ET  JNJ         Yahoo Finance Jim Cramer: J&J Has a “AAA Balance Sheet, Maybe the Only One.” That Makes a $5.5 Billion Talc Bill Affordable
+      https://www.tikr.com/blog/jim-cramer-jj-has-a-aaa-balance-sheet-maybe-the-only-one-that-makes-a-5-5-billion-talc-bill-affordable?ref=yahoofinance&tlnk=yf-261231-j276j3f2&.tsrc=rss
+  2026-12-31 11:30 ET  JNJ         Yahoo Finance Abbott Stock Turned $100,000 Into $87,000 In Five Years
+      https://www.trefis.com/stock/abt/articles/640883/abbott-stock-every-100-000-held-since-2021-is-now-87-000/2026-12-31?.tsrc=rss
+  2026-12-31 11:24 ET  NOW         Yahoo Finance Why Amazon.com (AMZN) Remains a Top Conviction Bet in Cloud Computing
+      https://finance.yahoo.com/markets/stocks/articles/why-amazon-com-amzn-remains-162453063.html?.tsrc=rss
+  2026-12-31 11:23 ET  F           Yahoo Finance Top Midday Stories: Trump Signs China Vehicle Ban, Imposes 15% Tariff on Copper Imports; Anthropic Targeted by Hackers
+      tags: risk, macro  https://finance.yahoo.com/economy/policy/articles/top-midday-stories-trump-signs-162340324.html?.tsrc=rss
+  2026-12-31 11:22 ET  NOW         Yahoo Finance Montaka Exited Taiwan Semiconductor Manufacturing Company Limited (TSM) Following Strong Gain
+      https://finance.yahoo.com/markets/stocks/articles/montaka-exited-taiwan-semiconductor-manufacturing-162231937.html?.tsrc=rss
+  2026-12-31 11:20 ET  CRWD,FTNT,PANW Yahoo Finance Rubrik Stock Is Cheaper Than Palo Alto On Sales
+      https://www.trefis.com/stock/rbrk/articles/640822/rubrik-stock-is-cheaper-than-palo-alto-on-sales/2026-12-31?.tsrc=rss
+  2026-12-31 11:20 ET  EBAY        Yahoo Finance eBay Stock Could Fall Further If The Market Turns
+      tags: earnings  https://www.trefis.com/stock/ebay/articles/640642/ebay-stock-could-fall-further-if-the-market-turns/2026-12-31?.tsrc=rss
+  2026-12-31 11:20 ET  MDB         Yahoo Finance Surging Earnings Estimates Signal Upside for MongoDB (MDB) Stock
+      tags: earnings  https://finance.yahoo.com/markets/stocks/articles/surging-earnings-estimates-signal-upside-162001589.html?.tsrc=rss
+  2026-12-31 11:15 ET  CB          Yahoo Finance Is $250,000 Of Flood Insurance Enough For Your House?
+      https://www.trefis.com/stock/np/articles/640555/is-250-000-of-flood-insurance-enough-for-your-house/2026-12-31?.tsrc=rss
+  2026-12-31 11:12 ET  MS          Yahoo Finance Wells Fargo Downgraded Freeport and Its Chairman Filed to Sell
+      tags: analyst  https://247wallst.com/investing/2026/12/31/wells-fargo-downgraded-freeport-and-its-chairman-filed-to-sell/?.tsrc=rss
+  2026-12-31 11:10 ET  NKE         Yahoo Finance Nike Stock Is Still Waiting On One Answer
+      tags: earnings, macro  https://www.trefis.com/stock/nke/articles/640779/nike-stock-is-still-waiting-on-one-answer/2026-12-31?.tsrc=rss
+  2026-12-31 10:55 ET  CRWD,PANW   Yahoo Finance AI was supposed to kill cybersecurity stocks. Now they're 2026's top AI trade.
+      https://finance.yahoo.com/markets/article/ai-was-supposed-to-kill-cybersecurity-stocks-now-theyre-2026s-top-ai-trade-155536391.html?.tsrc=rss
+  2026-12-31 10:55 ET  NKE         Yahoo Finance Is Nike Stock Finally Cheap Enough?
+      https://www.trefis.com/stock/nke/articles/640795/is-nike-stock-finally-cheap-enough/2026-12-31?.tsrc=rss
+  2026-12-31 10:50 ET  NET         Yahoo Finance What Next For Netskope Stock After The Jump?
+      tags: earnings  https://www.trefis.com/stock/ntsk/articles/640803/what-next-for-netskope-stock-after-the-jump/2026-12-31?.tsrc=rss
+  2026-12-31 10:45 ET  CRWD,FTNT,PANW,S,ZS Yahoo Finance Why SentinelOne's Losses Matter More Than Its Jump
+      tags: earnings  https://www.trefis.com/stock/s/articles/640799/why-sentinelone-s-losses-matter-more-than-its-jump/2026-12-31?.tsrc=rss
+  2026-12-31 10:45 ET  NOW         Yahoo Finance ServiceNow Dropped Half Its Value While Locking In 20% More Contracted Cash. I’m Still Buying
+      https://247wallst.com/investing/2026/12/31/servicenow-dropped-half-its-value-while-locking-in-20-more-contracted-cash-im-still-buying/?.tsrc=rss
+  2026-12-31 10:40 ET  SPOT        Yahoo Finance BL or SPOT: Which Is the Better Value Stock Right Now?
+      https://finance.yahoo.com/markets/stocks/articles/bl-spot-better-value-stock-154002729.html?.tsrc=rss
+  2026-12-31 10:38 ET  F           Yahoo Finance Slate Builds a $24,950 Truck as the Cybertruck Winds Down. That’s Bad News for Ford
+      https://www.tikr.com/blog/slate-builds-a-24950-truck-as-the-cybertruck-winds-down-thats-bad-news-for-ford?ref=yahoofinance&tlnk=yf-261231-wjc9qq4c&.tsrc=rss
+  2026-12-31 10:30 ET  CME         Yahoo Finance BC-Lumber Futures
+      tags: macro  https://finance.yahoo.com/markets/commodities/articles/bc-lumber-futures-153012696.html?.tsrc=rss
+  2026-12-31 10:30 ET  OKTA,ZS     Yahoo Finance Why Is Okta (OKTA) Up 20.8% Since Last Earnings Report?
+      tags: earnings  https://finance.yahoo.com/markets/stocks/articles/why-okta-okta-20-8-153004399.html?.tsrc=rss
+  2026-12-31 10:30 ET  CPRT        Yahoo Finance Copart (CPRT) Up 13.5% Since Last Earnings Report: Can It Continue?
+      tags: earnings  https://finance.yahoo.com/markets/stocks/articles/copart-cprt-13-5-since-153003577.html?.tsrc=rss
+  2026-12-31 10:30 ET  MDB         Yahoo Finance Why Is MongoDB (MDB) Up 5.4% Since Last Earnings Report?
+      tags: earnings  https://finance.yahoo.com/markets/stocks/articles/why-mongodb-mdb-5-4-153003096.html?.tsrc=rss
+  2026-12-31 10:30 ET  NKE         Yahoo Finance Nike, Birkenstock, On, Kith and More Footwear Companies Opening New Stores in 2027
+      https://wwd.com/footwear-news/shoe-industry-news/shoe-store-openings-2027-1239516696/?.tsrc=rss
+  2026-12-31 10:25 ET  ODFL        Yahoo Finance Does ArcBest's Lower Valuation Indicate a Buying Opportunity?
+      https://finance.yahoo.com/markets/stocks/articles/does-arcbests-lower-valuation-indicate-152500999.html?.tsrc=rss
+  2026-12-31 10:20 ET  MS          Yahoo Finance 2027: The Year AI Debt Passes $1 Trillion?
+      tags: risk  https://www.fool.com/investing/2026/12/31/2027-the-year-ai-debt-passes-1-trillion/?.tsrc=rss
+  2026-12-31 10:19 ET  CB,TRV      Yahoo Finance Chubb Builds Cyber and AI Expertise to Support Profitable Growth
+      https://finance.yahoo.com/technology/ai/articles/chubb-builds-cyber-ai-expertise-151900173.html?.tsrc=rss
+  2026-12-31 10:18 ET  F           Yahoo Finance China Knows How To Sell EVs. The US Doesn’t
+      tags: deal  https://247wallst.com/investing/2026/12/31/china-knows-how-to-sell-evs-the-us-doesnt/?.tsrc=rss
+  2026-12-31 10:14 ET  CRWD,NET,OKTA,PANW Yahoo Finance Cybersecurity Stocks Rally as Google and Anthropic Face AI Hacking Threats
+      tags: risk  https://finance.yahoo.com/technology/ai/articles/cybersecurity-stocks-rally-google-anthropic-151404830.html?.tsrc=rss
+  2026-12-31 10:09 ET  PEP         Yahoo Finance PepsiCo or Cummins: I Can Only Pick One Dividend Stock for the Next 10 Years. Here’s Mine
+      tags: capital, people  https://www.tikr.com/blog/pepsico-or-cummins-i-can-only-pick-one-dividend-stock-for-the-next-10-years-heres-mine?ref=yahoofinancedividend&tlnk=yf-261231-2wchvj56&.tsrc=rss
+  2026-12-31 10:09 ET  NOW         Yahoo Finance Did EY AI Rollout Just Shift ServiceNow (NOW) Stock Narrative?
+      https://finance.yahoo.com/markets/stocks/articles/did-ey-ai-rollout-just-150909593.html?.tsrc=rss
+  2026-12-31 10:05 ET  F           Yahoo Finance Markets wrap up trading year, restaurant bankruptcies surge in 2026
+      tags: people, risk  https://finance.yahoo.com/video/markets-wrap-up-trading-year-restaurant-bankruptcies-surge-in-2026-150521008.html?.tsrc=rss
+  2026-12-31 10:00 ET  PCG         Yahoo Finance PG&E Electric and Natural Gas Prices Decreasing in January 2027
+      https://finance.yahoo.com/energy/articles/pg-e-electric-natural-gas-150000323.html?.tsrc=rss
+  2026-12-31 09:52 ET  F           Yahoo Finance 3 US Auto Stocks to Watch After Trump's 15-Year Chinese Car Ban
+      https://beincrypto.com/3-us-auto-stocks-to-watch/?utm_source=yahoo&utm_medium=syndication&.tsrc=rss
+  2026-12-31 09:52 ET  JNJ         Yahoo Finance 9 Big Funds Bought AstraZeneca Last Quarter, While 12 Sold. Who’s Right?
+      https://www.tikr.com/blog/9-big-funds-bought-astrazeneca-last-quarter-while-12-sold-whos-right?ref=yahoofinance&tlnk=yf-261231-vwj388cg&.tsrc=rss
+  2026-12-31 09:50 ET  F           Yahoo Finance Whitney Tilson Lost Money Shorting Tesla More Than a Decade Ago. Now the Former Hedge Fund Manager Likes That the Stock Is Down 13% This Year
+      https://247wallst.com/investing/2026/12/31/whitney-tilson-lost-money-shorting-tesla-more-than-a-decade-ago-now-the-former-hedge-fund-manager-likes-that-the-stock-is-down-13-this-year/?.tsrc=rss
+  2026-12-31 09:42 ET  UPS         Yahoo Finance Who Will Use The 100,000 Robots Made Next Year?
+      tags: earnings  https://247wallst.com/investing/2026/12/31/who-will-use-the-100000-robots-made-next-year/?.tsrc=rss
+  2026-12-31 09:39 ET  NKE         Yahoo Finance Down 49% YTD, Is Nike Stock a Discount or a Bull Trap?
+      https://www.barchart.com/story/news/9494294/down-49-ytd-is-nike-stock-a-discount-or-a-bull-trap?.tsrc=rss
+  2026-12-31 09:38 ET  AGNC        Yahoo Finance Warning: These 4 ‘10%+ Yield’ Stocks Are Dividend Traps Waiting to Happen
+      tags: capital  https://247wallst.com/investing/2026/12/31/warning-these-4-10-yield-stocks-are-dividend-traps-waiting-to-happen/?.tsrc=rss
+  2026-12-31 09:32 ET  SPGI        Yahoo Finance 5 Dividend Stocks That Usually Kick Off the New Year With a Raise
+      tags: capital  https://247wallst.com/investing/2026/12/31/5-dividend-stocks-that-usually-kick-off-the-new-year-with-a-raise/?.tsrc=rss
+  2026-12-31 09:03 ET  NOW         Yahoo Finance ServiceNow Could Be Sitting on a Massive Opportunity as AI Moves Into Enterprise Workflows
+      tags: legal  https://247wallst.com/investing/2026/12/31/servicenow-could-be-sitting-on-a-massive-opportunity-as-ai-moves-into-enterprise-workflows/?.tsrc=rss
+  2026-12-31 08:57 ET  FDX,UPS     Yahoo Finance PostalAnnex in Fresno, CA Celebrates 20 Years Serving the Local Community with Long-time Owner
+      https://finance.yahoo.com/small-business/articles/postalannex-fresno-ca-celebrates-20-135700584.html?.tsrc=rss
+  2026-12-31 08:55 ET  MDB         Yahoo Finance Wall Street Analysts Think MongoDB (MDB) Could Surge 45.13%: Read This Before Placing a Bet
+      tags: earnings, analyst  https://finance.yahoo.com/markets/stocks/articles/wall-street-analysts-think-mongodb-135501813.html?.tsrc=rss
+  2026-12-31 08:55 ET  FDX,UPS     Yahoo Finance Sunshine Pack & Ship in Toms River, NJ Celebrates 20 Years Serving the Local Community with Long-time Owners
+      https://finance.yahoo.com/small-business/articles/sunshine-pack-ship-toms-river-135500197.html?.tsrc=rss
+  2026-12-31 08:54 ET  FDX,UPS     Yahoo Finance PostalAnnex in Santa Clara, CA Celebrates 20 Years Serving the Local Community with Long-time Owners
+      https://finance.yahoo.com/small-business/articles/postalannex-santa-clara-ca-celebrates-135400536.html?.tsrc=rss
+  2026-12-31 08:53 ET  FDX,UPS     Yahoo Finance PostalAnnex Owner in San Ysidro, CA Celebrates 30 Years Serving the Local Community
+      https://finance.yahoo.com/small-business/articles/postalannex-owner-san-ysidro-ca-135300561.html?.tsrc=rss
+  2026-12-31 08:53 ET  FDX,UPS     Yahoo Finance Parcel Plus Owner in McLean, VA Celebrates 30 Years Serving the Local Community
+      https://finance.yahoo.com/small-business/articles/parcel-plus-owner-mclean-va-135300931.html?.tsrc=rss
+  2026-12-31 08:52 ET  CRWD        Yahoo Finance Dan Ives Sees Up to 51% Upside in Microsoft From Here
+      https://247wallst.com/investing/2026/12/31/dan-ives-sees-up-to-51-upside-in-microsoft-from-here/?.tsrc=rss
+  2026-12-31 08:52 ET  FDX,UPS     Yahoo Finance PostalAnnex in Novato, CA Celebrates 30 Years Serving the Local Community with Long-time Owners
+      https://finance.yahoo.com/small-business/articles/postalannex-novato-ca-celebrates-30-135200417.html?.tsrc=rss
+  2026-12-31 08:51 ET  FDX,UPS     Yahoo Finance AIM Mail Center in Antioch, CA Celebrates 30 Years Serving the Local Community with Long-time Owners
+      https://finance.yahoo.com/small-business/articles/aim-mail-center-antioch-ca-135100879.html?.tsrc=rss
+  2026-12-31 08:48 ET  FDX         Yahoo Finance Earnings Preview: What To Expect From FedEx Freight’s Report
+      tags: earnings  https://www.barchart.com/story/news/9493477/earnings-preview-what-to-expect-from-fedex-freights-report?.tsrc=rss
+  2026-12-31 08:48 ET  FDX,UPS     Yahoo Finance AIM Mail Center in Baton Rouge, LA Celebrates 20 Years Serving the Local Community with Long-time Owners
+      https://finance.yahoo.com/small-business/articles/aim-mail-center-baton-rouge-134800381.html?.tsrc=rss
+  2026-12-31 08:44 ET  FDX,UPS     Yahoo Finance PostalAnnex in El Paso, TX Celebrates 35 Years Serving the Local Community with Long-time Owners
+      https://finance.yahoo.com/small-business/articles/postalannex-el-paso-tx-celebrates-134400112.html?.tsrc=rss
+  2026-12-31 08:31 ET  CRWD,PANW,S Yahoo Finance Did SentinelOne Change As Much As Its Stock?
+      tags: earnings  https://www.trefis.com/stock/s/articles/640685/did-sentinelone-change-as-much-as-its-stock/2026-12-31?.tsrc=rss
+  2026-12-31 08:31 ET  FDX,UPS     Yahoo Finance UPS Stock's Bigger Risk Is Its Margin, Not Oil
+      https://www.trefis.com/stock/ups/articles/640689/ups-stock-s-bigger-risk-is-its-margin-not-oil/2026-12-31?.tsrc=rss
+  2026-12-31 08:31 ET  CRWD,ZS     Yahoo Finance CrowdStrike vs. Palantir: Cyber Survival vs. Cult Multiple—One Stock Is About to Get Re-Rated
+      tags: earnings, deal  https://247wallst.com/investing/2026/12/31/crowdstrike-vs-palantir-cyber-survival-vs-cult-multiple-one-stock-is-about-to-get-re-rated/?.tsrc=rss
+  2026-12-31 08:30 ET  DUK         Yahoo Finance 4 Electric Utility Stocks to Buy Despite Mounting Industry Headwinds
+      https://finance.yahoo.com/energy/articles/4-electric-utility-stocks-buy-133000675.html?.tsrc=rss
+  2026-12-31 08:29 ET  F           Yahoo Finance GM vs Ford vs Stellantis: ranking the best hold through 2027
+      https://finance.yahoo.com/markets/stocks/articles/gm-vs-ford-vs-stellantis-132952275.html?.tsrc=rss
+  2026-12-31 08:28 ET  CRWD,FTNT,PANW Yahoo Finance Top cybersecurity stocks to watch for 2027: PANW, CRWD and FTNT
+      https://finance.yahoo.com/markets/stocks/articles/top-cybersecurity-stocks-watch-2027-132818795.html?.tsrc=rss
+  2026-12-31 08:28 ET  CL          Yahoo Finance Canada stocks flat on New Year’s Eve, on course to log 11.4% annual gain
+      https://finance.yahoo.com/markets/stocks/articles/canada-futures-flat-eve-caps-132812324.html?.tsrc=rss
+  2026-12-31 08:25 ET  PCG         Yahoo Finance PCG Stock Looks Cheap. What's The Biggest Threat?
+      tags: earnings  https://www.trefis.com/stock/pcg/articles/640691/pcg-stock-looks-cheap-what-s-the-biggest-threat/2026-12-31?.tsrc=rss
+  2026-12-31 08:24 ET  PEP         Yahoo Finance Dividend safety check: PEP, KMB, and WEC for a 2027 income portfolio
+      tags: capital  https://finance.yahoo.com/markets/stocks/articles/dividend-safety-check-pep-kmb-132421650.html?.tsrc=rss
+  2026-12-31 08:20 ET  SNOW        Yahoo Finance Buying Anthropic Now Is A Bet On 2026
+      tags: earnings  https://www.trefis.com/stock/ant/articles/640682/buying-anthropic-now-is-a-bet-on-2026/2026-12-31?.tsrc=rss
+  2026-12-31 08:12 ET  ISRG        Yahoo Finance 2 Stocks That Are Better Buys Than Nvidia Right Now
+      https://www.fool.com/investing/2026/12/31/2-stocks-that-are-better-buys-than-nvidia-right-now/?.tsrc=rss
+  2026-12-31 08:08 ET  FTNT        Yahoo Finance Missed Fortinet (FTNT)'s 176% Run? Here Is What Holders Saw
+      tags: earnings  https://finance.yahoo.com/markets/stocks/articles/missed-fortinet-ftnt-176-run-130840205.html?.tsrc=rss
+  2026-12-31 08:07 ET  CRWD,ZS     Yahoo Finance Zscaler (ZS) Agrees CrowdStrike Deal, Is The Stock Now Too Expensive?
+      tags: deal  https://finance.yahoo.com/markets/stocks/articles/zscaler-zs-agrees-crowdstrike-deal-130759332.html?.tsrc=rss
+  2026-12-31 08:07 ET  NET         Yahoo Finance US Stock Market Today: S&P 500 Futures Slip As Higher Yields Pressure Valuations
+      tags: macro  https://finance.yahoo.com/markets/stocks/articles/us-stock-market-today-p-130752277.html?.tsrc=rss
+  2026-12-31 08:05 ET  ISRG        Yahoo Finance $10,000 In Intuitive Surgical Could Lose $3,100
+      https://www.trefis.com/stock/isrg/articles/640746/10-000-in-intuitive-surgical-could-lose-3-100/2026-12-31?.tsrc=rss
+  2026-12-31 08:03 ET  NKE         Yahoo Finance A $600,000 Portfolio in Regions Financial, Nike and Atlantic Union Bankshares Pays $30,030 a Year in Dividends. Here’s What Happens if One Cuts
+      tags: earnings  https://www.tikr.com/blog/a-600000-portfolio-in-regions-financial-nike-and-atlantic-union-bankshares-pays-29235-a-year-in-dividends-heres-what-happens-if-one-cuts?ref=yahoofinancedividend&tlnk=yf-261231-q3m4c9xj&.tsrc=rss
+  2026-12-31 08:00 ET  SPOT        Yahoo Finance Spotify Technology (SPOT) is Attracting Investor Attention: Here is What You Should Know
+      https://finance.yahoo.com/markets/stocks/articles/spotify-technology-spot-attracting-investor-130004383.html?.tsrc=rss
+  2026-12-31 08:00 ET  UNP         Yahoo Finance Union Pacific Corporation Announces Fourth Quarter 2026 Earnings Release Date
+      tags: earnings  https://finance.yahoo.com/markets/stocks/articles/union-pacific-corporation-announces-fourth-130000152.html?.tsrc=rss
+  2026-12-31 07:50 ET  BB,CRWD,PANW Yahoo Finance What Could Still Send BlackBerry Stock Higher?
+      https://www.trefis.com/stock/bb/articles/640704/what-could-still-send-blackberry-stock-higher/2026-12-31?.tsrc=rss
+  2026-12-31 07:49 ET  MS          Yahoo Finance Morgan Stanley Sees 3 Rate Hikes In 4 Months – Citi Expects Fed’s ‘Push-Pull’ With Tight Financial Conditions To Persist In 2027
+      tags: macro  https://stocktwits.com/news-articles/markets/equity/morgan-stanley-sees-3-rate-hikes-in-4-months-citi-expects-fed-s-push-pull-with-tight-financial-conditions-to-persist-in-2027/cN3b4RwRagd?.tsrc=rss
+  2026-12-31 07:48 ET  FTNT        Yahoo Finance Fortinet Stock Hits a One-Year High With Billings Growing Faster Than Sales
+      https://finance.yahoo.com/markets/stocks/articles/fortinet-stock-hits-one-high-124822238.html?.tsrc=rss
+  2026-12-31 07:39 ET  CRWD,OKTA,PANW Yahoo Finance Google AI Breach Echoes SolarWinds. Here’s What Cybersecurity Stocks Did in the Year After.
+      tags: risk  https://247wallst.com/investing/2026/12/31/google-ai-breach-echoes-solarwinds-heres-what-cybersecurity-stocks-did-in-the-year-after/?.tsrc=rss
+  2026-12-31 07:38 ET  ADP,PAYX    Yahoo Finance NSP's Per-Employee Cost Gap Tightens: Can It Break Even Going Forward?
+      https://finance.yahoo.com/markets/stocks/articles/nsps-per-employee-cost-gap-123800112.html?.tsrc=rss
+  2026-12-31 07:24 ET  CL          Yahoo Finance Can Kimberly-Clark Sustain Its Operating Margin Momentum in 2027?
+      https://finance.yahoo.com/markets/stocks/articles/kimberly-clark-sustain-operating-margin-122400420.html?.tsrc=rss
+  2026-12-31 07:17 ET  VMRK        Yahoo Finance These 3 Dividend Stocks Let Retirees Collect Rental Income Without Becoming Landlords
+      tags: capital  https://247wallst.com/investing/2026/12/31/these-3-dividend-stocks-let-retirees-collect-rental-income-without-becoming-landlords/?.tsrc=rss
+  2026-12-31 07:15 ET  ACN         Yahoo Finance A White House Memo Targets Jobs Sent Overseas. 7% Of Accenture's Sales Could Be At Risk
+      https://www.trefis.com/stock/acn/articles/638502/a-white-house-memo-targets-jobs-sent-overseas-7-of-accenture-s-sales-could-be-at-risk/2026-12-31?.tsrc=rss
+  2026-12-31 07:12 ET  AGNC,NLY    Yahoo Finance Can Annaly Sustain Its Attractive Dividend Payouts in 2027?
+      tags: earnings, capital  https://finance.yahoo.com/markets/stocks/articles/annaly-sustain-attractive-dividend-payouts-121200407.html?.tsrc=rss
+  2026-12-31 07:10 ET  DUK         Yahoo Finance Duke Energy (DUK) Is Getting Attention, So What Is Behind It?
+      https://finance.yahoo.com/markets/stocks/articles/duke-energy-duk-getting-attention-121006727.html?.tsrc=rss
+  2026-12-31 07:09 ET  CRWD,OKTA,PANW Yahoo Finance 3 Funds With Software Exposure After Wyoming's Cyberattack Emergency
+      tags: risk  https://finance.yahoo.com/markets/stocks/articles/3-funds-software-exposure-wyomings-120945848.html?.tsrc=rss
+  2026-12-31 07:08 ET  MS          Yahoo Finance Morgan Stanley sees Fed hiking 3 times in 2027
+      tags: macro  https://finance.yahoo.com/economy/policy/articles/morgan-stanley-sees-fed-hiking-120826769.html?.tsrc=rss
+  2026-12-31 07:05 ET  F           Yahoo Finance Detroit's Dinosaurs Are Learning New Tricks -- About Time!
+      https://www.fool.com/investing/2026/12/31/detroit-s-dinosaurs-are-learning-new-tricks-about-time/?.tsrc=rss
+  2026-12-31 07:00 ET  MSI         Yahoo Finance Should I Buy Axon Stock Now?
+      https://www.trefis.com/stock/axon/articles/640661/should-i-buy-axon-stock-now/2026-12-31?.tsrc=rss
+  2026-12-31 06:55 ET  CME         Yahoo Finance How Much More Could You Lose In Coinbase Stock?
+      https://www.trefis.com/stock/coin/articles/640641/how-much-more-could-you-lose-in-coinbase-stock/2026-12-31?.tsrc=rss
+  2026-12-31 06:52 ET  TTWO        Yahoo Finance What You Need To Know Ahead of Take-Two Interactive’s Earnings Release
+      tags: earnings  https://www.barchart.com/story/news/9491485/what-you-need-to-know-ahead-of-take-two-interactives-earnings-release?.tsrc=rss
+  2026-12-31 06:50 ET  S           Yahoo Finance Netskope's Run Rewarded Patience More Than Foresight
+      https://www.trefis.com/stock/ntsk/articles/640620/netskope-s-run-rewarded-patience-more-than-foresight/2026-12-31?.tsrc=rss
+  2026-12-31 06:50 ET  S           Yahoo Finance Is Gen Digital Stock Still Saying The Same Thing?
+      https://www.trefis.com/stock/gen/articles/640621/is-gen-digital-stock-still-saying-the-same-thing/2026-12-31?.tsrc=rss
+  2026-12-31 06:47 ET  NOW         Yahoo Finance 3 AI Stocks to Watch for Balance Sheet Strength After the 2026 Selloff
+      https://finance.yahoo.com/markets/stocks/articles/3-ai-stocks-watch-balance-114700825.html?.tsrc=rss
+  2026-12-31 06:45 ET  DUK         Yahoo Finance Duke Energy Stock's Full Gain Needs Faster Power Sales
+      tags: capital  https://www.trefis.com/stock/duk/articles/640617/duke-energy-stock-s-full-gain-needs-faster-power-sales/2026-12-31?.tsrc=rss
+  2026-12-31 06:35 ET  JNJ         Yahoo Finance How Much Could Baby-Formula Lawsuits Cost Abbott?
+      https://www.trefis.com/stock/abt/articles/640329/how-much-could-baby-formula-lawsuits-cost-abbott/2026-12-31?.tsrc=rss
+  2026-12-31 06:30 ET  CB          Yahoo Finance Can AIG Protect Profit Margins as R&W Insurance Claims Rise?
+      https://finance.yahoo.com/markets/stocks/articles/aig-protect-profit-margins-r-113000174.html?.tsrc=rss
+  2026-12-31 06:23 ET  ACN         Yahoo Finance Accenture Stock Rallied. What Changed, And What Did Not?
+      tags: earnings  https://www.trefis.com/stock/acn/articles/640668/accenture-stock-rallied-what-changed-and-what-did-not/2026-12-31?.tsrc=rss
+  2026-12-31 06:22 ET  SPGI        Yahoo Finance PayPal vs. S&P Global: Which Stock Is a Better Buy for 2027?
+      https://www.fool.com/coverage/better-buy/2026/12/31/paypal-vs-sp-global-which-stock-is-a-better-buy-for-2027/?.tsrc=rss
+  2026-12-31 06:13 ET  ADM,CL      Yahoo Finance Can Colgate's Prime100 Acquisition Accelerate Pet Food Growth?
+      tags: deal  https://finance.yahoo.com/markets/stocks/articles/colgates-prime100-acquisition-accelerate-pet-111300504.html?.tsrc=rss
+  2026-12-31 06:07 ET  CRWD,ZS     Yahoo Finance Is Zscaler (ZS) Reasonably Priced Or Getting Stretched On Cash Flow?
+      tags: deal  https://finance.yahoo.com/markets/stocks/articles/zscaler-zs-reasonably-priced-getting-110708816.html?.tsrc=rss
+  2026-12-31 06:03 ET  UPS         Yahoo Finance UPS or Kraft Heinz: I Can Only Pick One Dividend Stock for the Next 10 Years. Here’s Mine
+      tags: capital  https://www.tikr.com/blog/ups-or-kraft-heinz-i-can-only-pick-one-dividend-stock-for-the-next-10-years-heres-mine?ref=yahoofinancedividend&tlnk=yf-261231-gh4hgjq2&.tsrc=rss
+  2026-12-31 06:00 ET  F           Yahoo Finance Can Tesla Stock Fall 40%?
+      https://www.trefis.com/stock/tsla/articles/640640/can-tesla-stock-fall-40/2026-12-31?.tsrc=rss
+  2026-12-31 05:43 ET  PANW        Yahoo Finance ‘The Oxygen Though Is Getting Thin,’ Michael Burry Wrote After Shorting Palo Alto Networks. The Stock Just Closed at a Record, Up 32% Since He Said He’d Short It
+      https://247wallst.com/investing/2026/12/31/the-oxygen-though-is-getting-thin-michael-burry-wrote-after-shorting-palo-alto-networks-the-stock-just-closed-at-a-record-up-32-since-he-said-hed-short-it/?.tsrc=rss
+  2026-12-31 05:22 ET  CL          Yahoo Finance Colgate-Palmolive vs. Hershey: Here's the Dividend Stock to Own in 2027
+      tags: capital  https://www.fool.com/coverage/better-buy/2026/12/31/colgate-palmolive-vs-hershey-here-s-the-dividend-stock-to-own-in-2027/?.tsrc=rss
+  2026-12-31 05:07 ET  CRWD,NET,OKTA,PANW Yahoo Finance Cybersecurity stocks extend rally as Google, Anthropic incidents spark alarm
+      https://finance.yahoo.com/technology/ai/articles/cybersecurity-stocks-extend-rally-google-100739543.html?.tsrc=rss
+  2026-12-31 05:05 ET  SNOW        Yahoo Finance Palantir vs. Snowflake: Which Is the Better AI Software Stock to Own for 2027?
+      https://www.fool.com/investing/2026/12/31/palantir-vs-snowflake-which-is-the-better-ai-software-stock-to-own-for-2027/?.tsrc=rss
+  2026-12-31 04:50 ET  PEP         Yahoo Finance Here's How Many Shares of PepsiCo You'd Need for $10,000 in Yearly Dividends
+      tags: capital  https://www.fool.com/investing/2026/12/31/heres-how-many-shares-of-pepsico-youd-need-for-10000-in-yearly-dividends/?.tsrc=rss
+  2026-12-31 03:23 ET  CVS         Yahoo Finance Eli Lilly Is at “About 5% of the Total Addressable Market” in Obesity and Diabetes, per Tengler. Time to Buy?
+      tags: earnings  https://www.tikr.com/blog/eli-lilly-is-at-about-5-of-the-total-addressable-market-in-obesity-and-diabetes-per-tengler-time-to-buy?ref=yahoofinance&tlnk=yf-261231-qr4m525m&.tsrc=rss
+  2026-12-31 03:21 ET  DDOG        Yahoo Finance Datadog Is Up 51% in 2026: Take Profits, or Buy More?
+      https://www.tikr.com/blog/datadog-is-up-51-in-2026-morningstar-just-cut-its-moat-to-narrow?ref=yahoofinance&tlnk=yf-261231-xv84cqrj&.tsrc=rss
+  2026-12-31 03:17 ET  CRWD,PANW   Yahoo Finance Palo Alto Networks Is Up 183% in 2026 and Just Hit a Record. StoneX Says Hold
+      tags: analyst, risk  https://www.tikr.com/blog/palo-alto-networks-is-up-183-in-2026-and-just-hit-a-record-stonex-says-hold?ref=yahoofinance&tlnk=yf-261231-vgv9988w&.tsrc=rss
+  2026-12-31 03:02 ET  PANW,PEP    Yahoo Finance Wall Street Wrap: Analysts Back SPCX, SHOP and ANT– GEV, PANW, PEP Draw Downgrades
+      tags: analyst  https://stocktwits.com/news-articles/markets/equity/wall-street-wrap-analysts-back-spcx-shop-and-ant-gev-panw-pep-draw-downgrades/cN3G6h1RaXr?.tsrc=rss
+  2026-12-31 02:30 ET  CVS         Yahoo Finance Is CVS open on New Year's Day 2027?
+      https://www.thestreet.com/retail/is-cvs-open-on-new-years-day-2027?.tsrc=rss
+  2026-12-31 01:56 ET  FDX,UPS     Yahoo Finance Zacks Industry Outlook Highlights United Parcel Service, FedEx and GXO Logistics
+      https://finance.yahoo.com/markets/stocks/articles/zacks-industry-outlook-highlights-united-065600924.html?.tsrc=rss
+  2026-12-31 01:41 ET  SNOW,UPS    Yahoo Finance The Zacks Analyst Blog Highlights Snowflake, Howmet, United Parcel, BranchOut Food and Zeo
+      https://finance.yahoo.com/markets/stocks/articles/zacks-analyst-blog-highlights-snowflake-064100646.html?.tsrc=rss
+  2026-12-31 01:31 ET  ADP,PAYX    Yahoo Finance Paychex Stock Rises 14.7% in Three Months: How Should Investors Play? (Revised)
+      https://finance.yahoo.com/markets/stocks/articles/paychex-stock-rises-14-7-063100755.html?.tsrc=rss
+  2026-12-31 01:08 ET  F           Yahoo Finance GM Stock Leads US Auto Picks As Trade Rules Reshape Competition
+      tags: legal  https://finance.yahoo.com/markets/stocks/articles/gm-stock-leads-us-auto-060816930.html?.tsrc=rss
+  2026-12-31 00:35 ET  BB          Yahoo Finance BlackBerry Stock Nears 300% Gain In 2026 — CEO, CFO Propose $1.6M In Share Sales, But Retail Bulls Shrug It Off
+      tags: people  https://stocktwits.com/news-articles/markets/equity/black-berry-stock-ceo-cfo-propose-share-sales-retail-bulls-shrug-it-off/cN3Gw0xRaXl?.tsrc=rss
+  2026-12-30 23:58 ET  CRWD,PANW   Yahoo Finance Google Files an SEC Cyber Incident Report After a Hacker Stole Gemini Code. That’s a Bigger Problem for Anthropic
+      tags: risk  https://www.tikr.com/blog/google-files-an-sec-cyber-incident-report-after-a-hacker-stole-gemini-code-thats-a-bigger-problem-for-anthropic?ref=yahoofinance&tlnk=yf-261231-58xwxcqf&.tsrc=rss
+  2026-12-30 23:09 ET  CRWD        Yahoo Finance Dan Ives Says MSFT Could Be A $700 Stock Despite A Rough 2026 — Calls It ‘Probably The Most Underestimated’ Large Cap
+      https://stocktwits.com/news-articles/markets/equity/dan-ives-msft-700-stock-rough-2026-probably-most-underestimated-large-cap/cN3GuI2RaXg?.tsrc=rss
+  2026-12-30 23:06 ET  NET,PANW    Yahoo Finance Gen Digital (GEN) Breaks New Ground With Shares at an All-Time High
+      tags: risk  https://finance.yahoo.com/markets/stocks/articles/gen-digital-gen-breaks-ground-040644184.html?.tsrc=rss
+  2026-12-30 23:04 ET  OKTA        Yahoo Finance Okta Inc. (OKTA) Just Surged to Fresh Records Ahead of 2027. Here’s What Lifted Sentiment
+      https://finance.yahoo.com/markets/stocks/articles/okta-inc-okta-just-surged-040423018.html?.tsrc=rss
+  2026-12-30 22:55 ET  S           Yahoo Finance SentinelOne (S) Smashes Record Ahead of 2027
+      tags: risk  https://finance.yahoo.com/markets/stocks/articles/sentinelone-smashes-record-ahead-2027-035551782.html?.tsrc=rss
+  2026-12-30 22:48 ET  BB          Yahoo Finance Why BlackBerry (BB) Just Hit a New High Ahead of 2027
+      tags: risk  https://finance.yahoo.com/markets/stocks/articles/why-blackberry-bb-just-hit-034832598.html?.tsrc=rss
+  2026-12-30 22:12 ET  SNOW        Yahoo Finance Missed Snowflake (SNOW)'s Run? What Holders Had To Believe
+      https://finance.yahoo.com/markets/stocks/articles/missed-snowflake-snow-run-holders-031242461.html?.tsrc=rss
+  2026-12-30 22:12 ET  MPC         Yahoo Finance Marathon Petroleum (MPC), Why Is Fresh Attention Building Around It?
+      https://finance.yahoo.com/markets/stocks/articles/marathon-petroleum-mpc-why-fresh-031200306.html?.tsrc=rss
+  2026-12-30 22:05 ET  SNOW        Yahoo Finance Fastly vs. Snowflake: Which Tech Stock Is a Better Buy for 2027?
+      https://www.fool.com/coverage/better-buy/2026/12/30/fastly-vs-snowflake-which-tech-stock-is-a-better-buy-for-2027/?.tsrc=rss
+  2026-12-30 21:17 ET  S           Yahoo Finance Bank of America sees $412 billion cybersecurity market as SentinelOne rallies
+      https://www.thestreet.com/investing/bank-of-america-sees-412-billion-cybersecurity-market-as-sentinelone-rallies?.tsrc=rss
+  2026-12-30 21:07 ET  MPC         Yahoo Finance Is Marathon Petroleum (MPC) Still A Bargain After A 7x Run?
+      tags: earnings  https://finance.yahoo.com/markets/stocks/articles/marathon-petroleum-mpc-still-bargain-020744416.html?.tsrc=rss
+  2026-12-30 20:55 ET  CRWD,ZS     Yahoo Finance Zscaler CEO Says ‘AI Attacks’ Were The ‘Catalyst’ For CrowdStrike Deal — ‘Hackers Have No Inertia’
+      tags: deal, people, risk  https://stocktwits.com/news-articles/markets/equity/zscaler-ceo-ai-attacks-cybersecurity-crowdstrike-deal-hackers/cN3GpZTRaX4?.tsrc=rss
+  2026-12-30 20:34 ET  CL          Yahoo Finance Oil prices jump over 6% as Houthi threats and Iran strike risk revive supply fears
+      https://finance.yahoo.com/energy/articles/brent-wti-set-biggest-annual-013449241.html?.tsrc=rss
+  2026-12-30 20:34 ET  NWSA        SEC EDGAR     NEWS CORP filed a 8-K: other events
+      https://www.sec.gov/Archives/edgar/data/1564708/000156470826000292/0001564708-26-000292-index.htm
+  2026-12-30 20:10 ET  NET         Yahoo Finance How AI Contract Wins At Cloudflare (NET) Has Changed Its Investment Story
+      tags: deal  https://finance.yahoo.com/technology/ai/articles/ai-contract-wins-cloudflare-net-011033032.html?.tsrc=rss
+  2026-12-30 20:09 ET  FTNT        Yahoo Finance Has Fortinet (FTNT) Run Too Far Following Its FortiAgent Launch?
+      https://finance.yahoo.com/technology/ai/articles/fortinet-ftnt-run-too-far-010919458.html?.tsrc=rss
+  2026-12-30 19:31 ET  CRWD        Yahoo Finance Aggressive: Hold AI Labs Liable “for the Rules They Are Already Breaking,” Demands Bill Gurley. Anthropic Is First Up
+      https://www.tikr.com/blog/aggressive-hold-ai-labs-liable-for-the-rules-they-are-already-breaking-demands-bill-gurley-anthropic-is-first-up?ref=yahoofinance&tlnk=yf-261230-fpcxx9gx&.tsrc=rss
+  2026-12-30 19:09 ET  FTNT        Yahoo Finance How Wyoming Cyberattack Attention And AI Launch Have Changed The Case For Fortinet Stock
+      https://finance.yahoo.com/technology/ai/articles/wyoming-cyberattack-attention-ai-launch-000956771.html?.tsrc=rss
+  2026-12-30 19:05 ET  CB,TRV      Yahoo Finance 4 Financial Stocks to Buy That Rose in 2022 While the Fed Raised Rates 7 Times
+      tags: macro  https://www.fool.com/investing/2026/12/30/4-financial-stocks-to-buy-that-rose-in-2022-while-the-fed-raised-rates-7-times/?.tsrc=rss
+  2026-12-30 18:22 ET  FTNT,OKTA,PANW Yahoo Finance Gemini Code Theft Triggers Cybersecurity Stock Rally: CRWD, OKTA, FTNT, PANW Longs Up Nearly $1B, Says S3 Partners
+      https://stocktwits.com/news-articles/markets/equity/gemini-code-theft-triggers-cybersecurity-stock-rally-crwd-okta-ftnt-panw-longs-up-nearly-1-b-says-s3-partners/cNdzLMARaXc?.tsrc=rss
+  2026-12-30 18:14 ET  OKTA        Yahoo Finance Okta Stock And 2 Identity Plays In The Digital Safety Compliance Shift
+      tags: earnings  https://finance.yahoo.com/markets/stocks/articles/okta-stock-2-identity-plays-231440037.html?.tsrc=rss
+  2026-12-30 18:12 ET  FTNT        Yahoo Finance Fortinet (FTNT) Unveiled FortiAgent For AI Driven Security Operations
+      https://finance.yahoo.com/technology/ai/articles/fortinet-ftnt-unveiled-fortiagent-ai-231232024.html?.tsrc=rss
+  2026-12-30 18:05 ET  AMGN        Yahoo Finance Amgen vs. Eli Lilly: Which Pharmaceutical Stock Is a Better Buy for 2027?
+      https://www.fool.com/coverage/better-buy/2026/12/30/amgen-vs-eli-lilly-which-pharmaceutical-stock-is-a-better-buy-for-2027/?.tsrc=rss
+  2026-12-30 17:57 ET  SPGI        Yahoo Finance Trinzic and Caris Life Sciences Set to Join S&P SmallCap 600
+      https://finance.yahoo.com/markets/stocks/articles/trinzic-caris-life-sciences-set-225700763.html?.tsrc=rss
+  2026-12-30 17:55 ET  PANW        Yahoo Finance Palo Alto Networks Stock Climbs to Record High Despite Rare StoneX Downgrade
+      tags: analyst  https://finance.yahoo.com/markets/stocks/articles/palo-alto-networks-stock-climbs-225556264.html?.tsrc=rss
+  2026-12-30 17:47 ET  JNJ         Yahoo Finance J&J's costly baby powder battle reaches a major turning point
+      tags: deal  https://www.thestreet.com/investing/stocks/jnj-johnson-johnson-moves-ahead-with-5-5-billion-talc-settlement-after-securing-broad-plaintiff-support?.tsrc=rss
+  2026-12-30 17:44 ET  PEP         Yahoo Finance McDonald's vs. PepsiCo: Which Iconic Consumer Stock Is a Better Buy for 2027?
+      https://www.fool.com/coverage/better-buy/2026/12/30/mcdonald-s-vs-pepsico-which-iconic-consumer-stock-is-a-better-buy-for-2027/?.tsrc=rss
+  2026-12-30 17:37 ET  FTNT,S      Yahoo Finance What Moved SentinelOne Stock On Tuesday?
+      tags: earnings, risk  https://www.trefis.com/stock/s/articles/640304/what-moved-sentinelone-stock-on-tuesday/2026-12-30?.tsrc=rss
+  2026-12-30 17:35 ET  BB          Yahoo Finance Stock Market Today, Dec. 30: Markets Slide, but Cybersecurity Stocks Gain
+      https://www.fool.com/coverage/stock-market-today/2026/12/30/stock-market-today-dec-30-markets-slide-but-cybersecurity-stocks-gain/?.tsrc=rss
+  2026-12-30 17:18 ET  BB          Yahoo Finance BlackBerry Stock Hits New High With One Big Warning
+      https://finance.yahoo.com/markets/stocks/articles/blackberry-stock-hits-high-one-221806787.html?.tsrc=rss
+  2026-12-30 17:15 ET  WM          Yahoo Finance Waste Management (WM) Declines More Than Market: Some Information for Investors
+      https://finance.yahoo.com/markets/stocks/articles/waste-management-wm-declines-more-221505079.html?.tsrc=rss
+  2026-12-30 17:00 ET  UPS         Yahoo Finance United Parcel Service (UPS) Sees a More Significant Dip Than Broader Market: Some Facts to Know
+      https://finance.yahoo.com/markets/stocks/articles/united-parcel-ups-sees-more-220006688.html?.tsrc=rss
+  2026-12-30 16:54 ET  S           Yahoo Finance SentinelOne Stock Jumps 11.7% to a One-Year High as Its Losses Shrink
+      https://finance.yahoo.com/markets/stocks/articles/sentinelone-stock-jumps-11-7-215409041.html?.tsrc=rss
+  2026-12-30 16:52 ET  OKTA        Yahoo Finance Okta Stock Rises 8.5% as Google Breach Puts Employee Logins in Focus
+      tags: risk  https://finance.yahoo.com/markets/stocks/articles/okta-stock-rises-8-5-215229417.html?.tsrc=rss
+  2026-12-30 16:51 ET  OKTA        Yahoo Finance Cybersecurity basics are 'more important than ever': Okta CEO on rising cyberattacks
+      tags: people  https://finance.yahoo.com/video/cybersecurity-basics-are-more-important-than-ever-okta-ceo-on-rising-cyberattacks-215154833.html?.tsrc=rss
+  2026-12-30 16:51 ET  NET         Yahoo Finance Cloudflare Stock Rises 7.7%. A $7.9 Billion AI Contract Matters More
+      https://finance.yahoo.com/markets/stocks/articles/cloudflare-stock-rises-7-7-215112321.html?.tsrc=rss
+  2026-12-30 16:50 ET  ZS          Yahoo Finance Why Zscaler Stock Now Moves Almost in Step With CrowdStrike
+      tags: deal  https://finance.yahoo.com/markets/stocks/articles/why-zscaler-stock-now-moves-215015648.html?.tsrc=rss
+  2026-12-30 16:50 ET  TTWO        Yahoo Finance Take-Two Interactive (TTWO) Dips More Than Broader Market: What You Should Know
+      https://finance.yahoo.com/markets/stocks/articles/two-interactive-ttwo-dips-more-215005616.html?.tsrc=rss
+  2026-12-30 16:50 ET  PEP         Yahoo Finance PepsiCo (PEP) Sees a More Significant Dip Than Broader Market: Some Facts to Know
+      https://finance.yahoo.com/markets/stocks/articles/pepsico-pep-sees-more-significant-215004729.html?.tsrc=rss
+  2026-12-30 16:50 ET  MS          Yahoo Finance Here's Why Morgan Stanley (MS) Fell More Than Broader Market
+      https://finance.yahoo.com/markets/stocks/articles/heres-why-morgan-stanley-ms-215003674.html?.tsrc=rss
+  2026-12-30 16:50 ET  AGNC        Yahoo Finance AGNC Investment (AGNC) Suffers a Larger Drop Than the General Market: Key Insights
+      https://finance.yahoo.com/markets/stocks/articles/agnc-investment-agnc-suffers-larger-215002076.html?.tsrc=rss
+  2026-12-30 16:40 ET  ZS          Yahoo Finance Zscaler Stock Just Hit a New 52-Week High. Here’s What Barchart’s Options Data Says Could Come Next
+      https://www.barchart.com/story/news/9485089/zscaler-stock-just-hit-a-new-52-week-high-heres-what-barcharts-options-data-says-could-come-next?.tsrc=rss
+  2026-12-30 16:39 ET  NKE         Yahoo Finance After a Nike deal collapsed, fitness brand faces bankruptcy woes
+      tags: deal, risk  https://www.thestreet.com/retail/peloton-rival-fitlab-assault-fitness-faces-chapter-11-bankruptcy-deadline?.tsrc=rss
+  2026-12-30 16:35 ET  S           Yahoo Finance Monday.com vs. SentinelOne: Which Stock Is a Better Buy for 2027?
+      https://www.fool.com/coverage/better-buy/2026/12/30/monday-com-vs-sentinelone-which-stock-is-a-better-buy-for-2027/?.tsrc=rss
+  2026-12-30 16:29 ET  OKTA        Yahoo Finance US Equity Indexes End Lower as Fed Minutes Signal Further Rate Increases
+      tags: macro  https://finance.yahoo.com/markets/stocks/articles/us-equity-indexes-end-lower-212956253.html?.tsrc=rss
+  2026-12-30 16:09 ET  CBOE        Yahoo Finance 3 US Exchange Stocks In Focus After Perpetual Futures Crackdown
+      tags: macro  https://finance.yahoo.com/markets/options/articles/3-us-exchange-stocks-focus-210942027.html?.tsrc=rss
+  2026-12-30 16:09 ET  CL          Yahoo Finance Colgate Palmolive (CL) Stock Looks Cheap Based On Future Cash Flow
+      https://finance.yahoo.com/markets/stocks/articles/colgate-palmolive-cl-stock-looks-210900793.html?.tsrc=rss
+  2026-12-30 15:59 ET  SNOW,UPS    Yahoo Finance Top Stock Reports for Snowflake, Howmet & UPS
+      https://finance.yahoo.com/markets/stocks/articles/top-stock-reports-snowflake-howmet-205900857.html?.tsrc=rss
+  2026-12-30 15:55 ET  F           Yahoo Finance Musk: Tesla vs Other Cars Is “Like Smartphone vs Flip Phone.” Near-Record Sales Say Tesla’s Car Business Is Back
+      https://www.tikr.com/blog/musk-tesla-vs-other-cars-is-like-smartphone-vs-flip-phone-near-record-sales-say-teslas-car-business-is-back?ref=yahoofinance&tlnk=yf-261230-xcgg6wr8&.tsrc=rss
+  2026-12-30 15:37 ET  AMGN        Yahoo Finance Amgen (AMGN) Is Up 45% This Year. Can MariTide Carry It Further?
+      https://finance.yahoo.com/healthcare/articles/amgen-amgn-45-maritide-carry-203754741.html?.tsrc=rss
+  2026-12-30 15:37 ET  JNJ         Yahoo Finance Enterprise Products or Johnson & Johnson: The One Dividend Stock I’d Hold for the Next 20 Years
+      tags: capital  https://www.tikr.com/blog/enterprise-products-or-johnson-johnson-the-one-dividend-stock-id-hold-for-the-next-20-years?ref=yahoofinancedividend&tlnk=yf-261230-6fj54q4g&.tsrc=rss
+  2026-12-30 15:36 ET  CVS         Yahoo Finance Billionaire Stephen Mandel’s Firm Grew a $43 Million Investment Into a $648 Million Position in This Healthcare Giant
+      https://247wallst.com/investing/2026/12/30/billionaire-stephen-mandels-firm-grew-a-43-million-investment-into-a-648-million-position-in-this-healthcare-giant/?.tsrc=rss
+  2026-12-30 15:24 ET  AMGN        Yahoo Finance Amgen’s (AMGN) Obesity Drug MariTide Could Be a Game Changer. Hedge Funds Are Taking Notice
+      https://finance.yahoo.com/healthcare/articles/amgen-amgn-obesity-drug-maritide-202417617.html?.tsrc=rss
+  2026-12-30 15:20 ET  CL          Yahoo Finance Celsius vs. Colgate-Palmolive: Which Consumer Products Business Has the Surperior Revenue Trend?
+      https://www.fool.com/coverage/charts/2026/12/30/celsius-vs-colgate-palmolive-which-consumer-products-business-has-the-surperior-revenue-trend/?.tsrc=rss
+  2026-12-30 15:17 ET  CL          Yahoo Finance This Dividend King Is Up Nearly 24% in 2026 but Its Latest Dividend Raise Was Less Than 2%
+      tags: capital  https://247wallst.com/investing/2026/12/30/this-dividend-king-is-up-nearly-24-in-2026-but-its-latest-dividend-raise-was-less-than-2/?.tsrc=rss
+  2026-12-30 15:08 ET  AJG         Yahoo Finance 3 Insurance Stocks With Pricing Power As Sticky US Inflation Tests Weaker Businesses
+      tags: macro  https://finance.yahoo.com/markets/stocks/articles/3-insurance-stocks-pricing-power-200827207.html?.tsrc=rss
+  2026-12-30 14:52 ET  CB          Yahoo Finance AM Best Places Credit Ratings of Reaseguradora América SPC Ltd. Under Review With Developing Implications
+      https://finance.yahoo.com/markets/stocks/articles/am-best-places-credit-ratings-195200485.html?.tsrc=rss
+  2026-12-30 14:37 ET  AGNC        Yahoo Finance Dynex Capital Is Down 28% in 2026. Is Its Dividend Yield a Bargain Now?
+      tags: capital  https://www.tikr.com/blog/dynex-capital-is-down-28-in-2026-is-its-dividend-yield-a-bargain-now?ref=yahoofinancedividend&tlnk=yf-261230-vpp2f27q&.tsrc=rss
+  2026-12-30 14:32 ET  FDX,UPS     Yahoo Finance UPS Stock Is Up 9 Straight Days While It Fights to Get Its Packages Back
+      tags: earnings, legal, capital  https://247wallst.com/investing/2026/12/30/ups-stock-is-up-9-straight-days-while-it-fights-to-get-its-packages-back/?.tsrc=rss
+  2026-12-30 14:19 ET  OKTA        Yahoo Finance Cyberattacks Pushed Wyoming Into a State of Emergency. CrowdStrike Stock Still Isn’t an Easy Buy.
+      https://www.barchart.com/story/news/9483545/cyberattacks-pushed-wyoming-into-a-state-of-emergency-crowdstrike-stock-still-isnt-an-easy-buy?.tsrc=rss
+  2026-12-30 14:02 ET  F           Yahoo Finance 50 Years on Top Isn’t Saving Ford Stock
+      https://247wallst.com/investing/2026/12/30/50-years-on-top-isnt-saving-ford-stock/?.tsrc=rss
+  2026-12-30 14:02 ET  CB          Yahoo Finance AM Best Places Credit Ratings of Lion Reinsurance Company Limited Under Review With Developing Implications
+      https://finance.yahoo.com/markets/stocks/articles/am-best-places-credit-ratings-190200564.html?.tsrc=rss
+  2026-12-30 14:00 ET  NKE         Yahoo Finance A 65-Year-Old With $500,000 in Portland General Electric, Regions Financial and Nike Collects $2,090 a Month in Dividends. How Safe Is Each Check?
+      tags: earnings, capital  https://www.tikr.com/blog/a-65-year-old-with-500000-in-portland-general-electric-regions-financial-and-nike-collects-2041-a-month-in-dividends-how-safe-is-each-check?ref=yahoofinancedividend&tlnk=yf-261230-f6g85pq7&.tsrc=rss
+  2026-12-30 13:50 ET  AGNC,NLY    Yahoo Finance Annaly Capital Management Is Down 23% in a Year. Is Its Dividend Yield a Bargain Now?
+      tags: capital  https://www.tikr.com/blog/annaly-capital-management-is-down-22-in-a-year-is-its-dividend-yield-a-bargain-now?ref=yahoofinancedividend&tlnk=yf-261230-278h794f&.tsrc=rss
+  2026-12-30 13:47 ET  AGNC,NLY    Yahoo Finance Want $1,000 a Month In Passive Income? These 3 Dividend Stocks Could Get You There for Less Than $115,000
+      tags: capital  https://247wallst.com/investing/2026/12/30/want-1000-a-month-in-passive-income-these-3-dividend-stocks-could-get-you-there-for-less-than-115000/?.tsrc=rss
+  2026-12-30 13:37 ET  CB          Yahoo Finance AM Best Places Credit Ratings of ASSA Compañía de Seguros S.A. Under Review With Developing Implications
+      https://finance.yahoo.com/markets/stocks/articles/am-best-places-credit-ratings-183700734.html?.tsrc=rss
+  2026-12-30 13:32 ET  JNJ         Yahoo Finance J&J Will Start Paying $3 Billion in Talc Claims in Early 2027
+      https://247wallst.com/investing/2026/12/30/jj-will-start-paying-3-billion-in-talc-claims-in-early-2027/?.tsrc=rss
+  2026-12-30 13:25 ET  JNJ         Yahoo Finance Johnson & Johnson's $2.2 Billion Bet on Future Growth
+      tags: earnings, capital  https://www.marketbeat.com/articles/johnson-and-johnsons-22-billion-bet-on-future-growth/?utm_source=yahoofinance&utm_medium=yahoofinance&.tsrc=rss
+  2026-12-30 13:17 ET  MS          Yahoo Finance The 10-Year Treasury Yield Is Above 5% and Morgan Stanley Has a Warning for Stock Investors
+      https://247wallst.com/investing/2026/12/30/the-10-year-treasury-yield-is-above-5-and-morgan-stanley-has-a-warning-for-stock-investors/?.tsrc=rss
+  2026-12-30 13:07 ET  UNP         Yahoo Finance Union Pacific (UNP), What Is Behind The Fresh Attention?
+      tags: deal  https://finance.yahoo.com/markets/stocks/articles/union-pacific-unp-behind-fresh-180715340.html?.tsrc=rss
+  2026-12-30 12:10 ET  EQT         Yahoo Finance EQT (EQT) Stock Could Be Cheap At Today’s Earnings Price
+      tags: earnings, deal  https://finance.yahoo.com/markets/stocks/articles/eqt-eqt-stock-could-cheap-171003695.html?.tsrc=rss
+  2026-12-30 12:09 ET  ACN         Yahoo Finance Accenture (ACN), What Is Behind Its Latest Update?
+      tags: earnings  https://finance.yahoo.com/markets/stocks/articles/accenture-acn-behind-latest-170938133.html?.tsrc=rss
+  2026-12-30 12:09 ET  UNP         Yahoo Finance Union Pacific (UNP) Stock Could Be 11% Overvalued After Merger Scrutiny
+      tags: deal  https://finance.yahoo.com/markets/stocks/articles/union-pacific-unp-stock-could-170917191.html?.tsrc=rss
+  2026-12-30 12:04 ET  AGNC        Yahoo Finance AGNC Is Down 24% in 2026 and Annaly 19%: Which Dividend Is the Better Buy?
+      tags: capital  https://www.tikr.com/blog/agnc-is-down-24-in-2026-and-annaly-19-which-dividend-is-the-better-buy?ref=yahoofinancedividend&tlnk=yf-261230-w8vvwjjf&.tsrc=rss
+  2026-12-30 11:40 ET  NKE         Yahoo Finance After a Brutal Year for Footwear Stocks, Can Steven Madden Find Its Footing?
+      tags: earnings, macro  https://www.marketbeat.com/articles/after-a-brutal-year-for-footwear-stocks-can-steven-madden-find-its-footing/?utm_source=yahoofinance&utm_medium=yahoofinance&.tsrc=rss
+  2026-12-30 11:38 ET  AMGN        Yahoo Finance Where Could Regeneron Stock Be In A Year?
+      https://www.trefis.com/stock/regn/articles/640219/where-could-regeneron-stock-be-in-a-year/2026-12-30?.tsrc=rss
+  2026-12-30 11:35 ET  F           Yahoo Finance Ford's Hybrid Sales Sputtered, but Its Strategy Is Far From Running Out of Gas
+      https://www.fool.com/investing/2026/12/30/fords-hybrid-sales-sputtered-but-its-strategy-is-far-from-running-out-of-gas/?.tsrc=rss
+  2026-12-30 11:28 ET  CL          Yahoo Finance EIA: U.S. crude stocks rise, gasoline inventories fall
+      tags: earnings  https://finance.yahoo.com/energy/articles/eia-u-crude-stocks-rise-162819458.html?.tsrc=rss
+  2026-12-30 11:27 ET  AMGN        Yahoo Finance Amgen (AMGN) Rose on Record Q2 Results and Guidance Raise
+      tags: earnings  https://finance.yahoo.com/markets/stocks/articles/amgen-amgn-rose-record-q2-162700755.html?.tsrc=rss
+  2026-12-30 11:17 ET  UNP         Yahoo Finance These 3 Industrial Giants Generate More Cash Than They Need to Cover Their Dividends
+      tags: deal  https://247wallst.com/investing/2026/12/30/these-3-industrial-giants-generate-more-cash-than-they-need-to-cover-their-dividends/?.tsrc=rss
+  2026-12-30 10:43 ET  FDX         Yahoo Finance Bushwick Warehouse Sells for $225M to TF Cornerstone
+      https://www.credaily.com/briefs/bushwick-warehouse-sells-for-225m-to-tf-cornerstone/?.tsrc=rss
+  2026-12-30 10:42 ET  TRV         Yahoo Finance Arch Capital's Investment Income Cushions Underwriting Pressure
+      tags: earnings  https://finance.yahoo.com/markets/stocks/articles/arch-capitals-investment-income-cushions-154200776.html?.tsrc=rss
+  2026-12-30 10:40 ET  JNJ         Yahoo Finance Johnson & Johnson Moves Ahead With $5.5 Billion Talc Settlement
+      https://finance.yahoo.com/healthcare/articles/johnson-johnson-moves-ahead-5-154051588.html?.tsrc=rss
+  2026-12-30 10:30 ET  FICO        Yahoo Finance Moderna Soared in 2026, Fair Isaac Crashed—Could Their Fortunes Reverse in 2027?
+      https://www.marketbeat.com/articles/moderna-soared-in-2026-fair-isaac-crashed-could-their-fortunes-reverse-in-2027/?utm_source=yahoofinance&utm_medium=yahoofinance&.tsrc=rss
+  2026-12-30 10:27 ET  ISRG        Yahoo Finance Truist’s Top MedTech Picks for 2027
+      https://finance.yahoo.com/healthcare/articles/truist-top-medtech-picks-2027-152723338.html?.tsrc=rss
+  2026-12-30 09:51 ET  MS          Yahoo Finance Opinion: “Don’t Hesitate. It’s Go Time,” per Morgan Stanley’s Mike Wilson. Is the Dip in Nvidia and Microsoft a Gift?
+      https://www.tikr.com/blog/opinion-dont-hesitate-its-go-time-per-morgan-stanleys-mike-wilson-is-the-dip-in-nvidia-and-microsoft-a-gift?ref=yahoofinance&tlnk=yf-261230-8rv8h86w&.tsrc=rss
+  2026-12-30 09:40 ET  CME         Yahoo Finance Gold price today, Wednesday, December 30, 2026: Gold prices dip below $3,600 on strong dollar, Fed expectations
+      tags: macro  https://finance.yahoo.com/personal-finance/investing/article/gold-price-today-wednesday-december-30-2026-gold-prices-dip-below-3600-on-strong-dollar-fed-expectations-144026133.html?.tsrc=rss
+  2026-12-30 09:32 ET  PEP         Yahoo Finance Retire on Dividends Alone: Why Boomers Are Locking In These High-Yield Stocks Forever
+      tags: capital  https://247wallst.com/investing/2026/12/30/retire-on-dividends-alone-why-boomers-are-locking-in-these-high-yield-stocks-forever/?.tsrc=rss
+  2026-12-30 09:30 ET  NKE         Yahoo Finance Under Armour Is Cheap For A Reason, Fairfax Aside
+      https://www.trefis.com/stock/uaa/articles/640371/under-armour-is-cheap-for-a-reason-fairfax-aside/2026-12-30?.tsrc=rss
+  2026-12-30 09:29 ET  FDX         Yahoo Finance 3 Air-Freight & Cargo Stocks to Watch Amid Improving Industry Trends
+      https://finance.yahoo.com/markets/stocks/articles/3-air-freight-cargo-stocks-142900739.html?.tsrc=rss
+  2026-12-30 09:24 ET  MS          Yahoo Finance Morgan Stanley Forecasts Three Federal Reserve Rate Increases in 2027 as Inflation Remains Above Target
+      tags: macro  https://investorshub.advfn.com/market-news/article/42282/morgan-stanley-forecasts-three-federal-reserve-rate-increases-in-2027-as-inflation-remains-above-target?.tsrc=rss
+  2026-12-30 09:22 ET  AGNC,NLY    Yahoo Finance AGNC Investment Is Down 25% in a Year. Is Its Dividend Yield a Bargain Now?
+      tags: capital  https://www.tikr.com/blog/agnc-investment-is-down-25-in-a-year-is-its-dividend-yield-a-bargain-now?ref=yahoofinancedividend&tlnk=yf-261230-vqv8xv3g&.tsrc=rss
+  2026-12-30 09:21 ET  DUK         Yahoo Finance 3 Utility Stocks for 2027 as AI Power Demand Tests U.S. Grid Capacity
+      https://finance.yahoo.com/energy/articles/3-utility-stocks-2027-ai-142100543.html?.tsrc=rss
+  2026-12-30 09:17 ET  DUK         Yahoo Finance Want $6,600 In Passive Income? Invest $100,000 In Each of These 2 Utility Stocks
+      tags: earnings  https://247wallst.com/investing/2026/12/30/want-6600-in-passive-income-invest-100000-in-each-of-these-2-utility-stocks/?.tsrc=rss
+  2026-12-30 09:10 ET  TTWO        Yahoo Finance Take Two Interactive Software (TTWO) After GTA VI Launch, Is The Valuation Already Priced In?
+      https://finance.yahoo.com/markets/stocks/articles/two-interactive-software-ttwo-gta-141036459.html?.tsrc=rss
+  2026-12-30 09:10 ET  CBOE,CME    Yahoo Finance Crypto Perpetuals Halt Leaves A Less Obvious ETF Split
+      tags: legal, halt  https://finance.yahoo.com/markets/crypto/articles/crypto-perpetuals-halt-leaves-less-141014058.html?.tsrc=rss
+  2026-12-30 08:49 ET  CME         Yahoo Finance Update: US Equity Futures Rise Pre-Bell as Traders Await Fed December Minutes
+      tags: macro  https://finance.yahoo.com/markets/stocks/articles/us-equity-futures-rise-pre-134918708.html?.tsrc=rss
+  2026-12-30 08:45 ET  AJG,MPC     Yahoo Finance Vanguard Mid-Cap Value ETF: $100,000 Became $263,000 In 10 Years
+      https://www.trefis.com/stock/voe/articles/638984/vanguard-mid-cap-value-etf-100-000-became-263-000-in-10-years/2026-12-30?.tsrc=rss
+  2026-12-30 08:41 ET  OMC         Yahoo Finance T-Bills Now Pay About What SPYD Does: Switch?
+      tags: capital  https://www.trefis.com/stock/spyd/articles/639887/t-bills-now-pay-about-what-spyd-dividend-etf-does-switch/2026-12-30?.tsrc=rss
+  2026-12-30 08:41 ET  PEP         Yahoo Finance Same Cash For 10 Years: Dividend Fund SCHD Left $434,000 Less Than An S&P 500 Fund
+      tags: capital  https://www.trefis.com/stock/schd/articles/638555/schd-or-an-s-p-500-fund-for-10-years-of-income/2026-12-30?.tsrc=rss
+  2026-12-30 08:36 ET  ADP,PAYX    Yahoo Finance Intuit Boosts Buybacks to $1.5B: Will Returns Improve?
+      tags: capital  https://finance.yahoo.com/markets/stocks/articles/intuit-boosts-buybacks-1-5b-133600529.html?.tsrc=rss
+  2026-12-30 08:30 ET  PEP         Yahoo Finance Staples Fund XLP Beat The S&P 500 By $9,100 On $100,000 In A Year. Buy More?
+      https://www.trefis.com/stock/xlp/articles/640056/staples-fund-xlp-beat-the-s-p-500-by-9-100-on-100-000-in-a-year-buy-more/2026-12-30?.tsrc=rss
+  2026-12-30 08:29 ET  JNJ         Yahoo Finance JNJ vs PG: dividend comparison and valuation breakdown
+      tags: capital  https://finance.yahoo.com/markets/stocks/articles/jnj-vs-pg-dividend-comparison-132923974.html?.tsrc=rss
+  2026-12-30 08:25 ET  CI,CVS      Yahoo Finance Why UnitedHealth's Calmer Year Could Still Set New Lows
+      https://www.trefis.com/stock/unh/articles/640199/why-unitedhealth-s-calmer-year-could-still-set-new-lows/2026-12-30?.tsrc=rss
+  2026-12-30 08:25 ET  JNJ         Yahoo Finance J&J Will Pay $5.5 Billion Over Baby Powder. It's $2.28 A Share, And No Reason To Buy The Stock
+      tags: deal  https://www.trefis.com/stock/jnj/articles/640034/j-j-will-pay-5-5-billion-over-baby-powder-it-s-2-28-a-share-and-no-reason-to-buy-the-stock/2026-12-30?.tsrc=rss
+  2026-12-30 08:17 ET  PEP         Yahoo Finance Forget Social Security: 5 Rock-Solid Dividend Stocks Paying Retirees Like Clockwork
+      tags: capital  https://247wallst.com/investing/2026/12/30/forget-social-security-5-rock-solid-dividend-stocks-paying-retirees-like-clockwork/?.tsrc=rss
+  2026-12-30 08:15 ET  EBAY,ETSY   Yahoo Finance eBay Owners Should Watch Profit, Not Sales
+      https://www.trefis.com/stock/ebay/articles/640172/ebay-owners-should-watch-profit-not-sales/2026-12-30?.tsrc=rss
+  2026-12-30 08:15 ET  EBAY        Yahoo Finance Are Options Traders Betting on a Big Move in eBay Stock?
+      https://finance.yahoo.com/markets/options/articles/options-traders-betting-big-move-131500796.html?.tsrc=rss
+  2026-12-30 08:10 ET  CL,JNJ      Yahoo Finance He Held His Coat Together With Safety Pins and Worked as a Janitor. His Investing Habit Left a Vermont Hospital and Library $6 Million
+      https://247wallst.com/investing/2026/12/30/he-held-his-coat-together-with-safety-pins-and-worked-as-a-janitor-his-investing-habit-left-a-vermont-hospital-and-library-6-million/?.tsrc=rss
+  2026-12-30 08:06 ET  CME         Yahoo Finance US Equity Futures Rise Pre-Bell as Traders Await Fed December Minutes
+      tags: macro  https://finance.yahoo.com/markets/stocks/articles/us-equity-futures-rise-pre-130607148.html?.tsrc=rss
+  2026-12-30 08:04 ET  TRV         Yahoo Finance RDN Gains From Portfolio Expansion and Higher Reinvestment Yields
+      https://finance.yahoo.com/markets/stocks/articles/rdn-gains-portfolio-expansion-higher-130400204.html?.tsrc=rss
+  2026-12-30 08:00 ET  JNJ         Yahoo Finance Johnson & Johnson (JNJ) is Attracting Investor Attention: Here is What You Should Know
+      https://finance.yahoo.com/markets/stocks/articles/johnson-johnson-jnj-attracting-investor-130006815.html?.tsrc=rss
+  2026-12-30 08:00 ET  CVS         Yahoo Finance CVS Health Corporation (CVS) is Attracting Investor Attention: Here is What You Should Know
+      https://finance.yahoo.com/markets/stocks/articles/cvs-health-corporation-cvs-attracting-130005724.html?.tsrc=rss
+  2026-12-30 08:00 ET  DUK         Yahoo Finance Duke Energy Corporation (DUK) Is a Trending Stock: Facts to Know Before Betting on It
+      https://finance.yahoo.com/markets/stocks/articles/duke-energy-corporation-duk-trending-130004648.html?.tsrc=rss
+  2026-12-30 08:00 ET  ACN         Yahoo Finance Here is What to Know Beyond Why Accenture PLC (ACN) is a Trending Stock
+      https://finance.yahoo.com/markets/stocks/articles/know-beyond-why-accenture-plc-130003355.html?.tsrc=rss
+  2026-12-30 08:00 ET  PCG         Yahoo Finance Aemetis Begins Operation of First RNG Fueling Station
+      https://finance.yahoo.com/energy/articles/aemetis-begins-operation-first-rng-130000820.html?.tsrc=rss
+  2026-12-30 07:59 ET  CB          Yahoo Finance THG Bets on Technology and AI to Drive Operating Efficiency
+      https://finance.yahoo.com/technology/ai/articles/thg-bets-technology-ai-drive-125900825.html?.tsrc=rss
+  2026-12-30 07:50 ET  AMT         Yahoo Finance AT&T's Device Offers Draw On Your Dividend's Cash
+      tags: earnings, capital, macro  https://www.trefis.com/stock/t/articles/640264/at-t-s-device-offers-draw-on-your-dividend-s-cash/2026-12-30?.tsrc=rss
+  2026-12-30 07:48 ET  LYB         Yahoo Finance Implied Volatility Surging for LyondellBasell Stock Options
+      https://finance.yahoo.com/markets/options/articles/implied-volatility-surging-lyondellbasell-stock-124800413.html?.tsrc=rss
+  2026-12-30 07:47 ET  PEP         Yahoo Finance PepsiCo Has Raised Its Dividend for 54 Straight Years but Its Financial Cushion Is Getting Thinner
+      tags: capital, people  https://247wallst.com/investing/2026/12/30/pepsico-has-raised-its-dividend-for-54-straight-years-but-its-financial-cushion-is-getting-thinner/?.tsrc=rss
+  2026-12-30 07:41 ET  NKE         Yahoo Finance There’s “Too Much Clearance in the Wholesale Channel” for Sneakers. That’s a Drag on Nike’s Margins
+      tags: macro  https://www.tikr.com/blog/theres-too-much-clearance-in-the-wholesale-channel-for-sneakers-thats-a-drag-on-nikes-margins?ref=yahoofinance&tlnk=yf-261230-jgxr7h6g&.tsrc=rss
+  2026-12-30 07:40 ET  JNJ         Yahoo Finance JNJ's Rich Valuation Makes Its Device Slowdown Matter
+      https://www.trefis.com/stock/jnj/articles/640240/jnj-s-rich-valuation-makes-its-device-slowdown-matter/2026-12-30?.tsrc=rss
+  2026-12-30 07:39 ET  PEP         Yahoo Finance Can PepsiCo Revive North American Beverage Sales Amid Weak Demand?
+      https://finance.yahoo.com/markets/stocks/articles/pepsico-revive-north-american-beverage-123900275.html?.tsrc=rss
+  2026-12-30 07:39 ET  SPGI        Yahoo Finance FactSet's ASV Rises 7% Y/Y: Can It Drive  FY27 Top Line Growth?
+      https://finance.yahoo.com/markets/stocks/articles/factsets-asv-rises-7-y-123900761.html?.tsrc=rss
+  2026-12-30 07:30 ET  ADP         Yahoo Finance Buying Intuit Cheap Only Works If QuickBooks Keeps Growing
+      https://www.trefis.com/stock/intu/articles/640205/buying-intuit-cheap-only-works-if-quickbooks-keeps-growing/2026-12-30?.tsrc=rss
+  2026-12-30 07:29 ET  MS          Yahoo Finance Morgan Stanley Top Pick Calls Back Resilient Earnings And Warn On China Weakness
+      tags: earnings  https://finance.yahoo.com/healthcare/articles/morgan-stanley-top-pick-calls-122930191.html?.tsrc=rss
+  2026-12-30 07:23 ET  NKE         Yahoo Finance Deckers Outdoor is Down Nearly 30% in 2026: 2027 Could Bring 80% Returns According to This UBS Analyst
+      tags: earnings  https://247wallst.com/investing/2026/12/30/deckers-outdoor-is-down-nearly-30-in-2026-2027-could-bring-80-returns-according-to-this-ubs-analyst/?.tsrc=rss
+  2026-12-30 07:22 ET  ACN         Yahoo Finance Ken Fisher and 10 Other Big Funds Sold Accenture Last Quarter, While 6 Bought. Who’s Right?
+      https://www.tikr.com/blog/ken-fisher-and-10-other-big-funds-sold-accenture-last-quarter-while-6-bought-whos-right?ref=yahoofinance&tlnk=yf-261230-7w2733g6&.tsrc=rss
+  2026-12-30 07:15 ET  JNJ         Yahoo Finance Own Eli Lilly? Its Supply Quiet Is Good News
+      tags: earnings  https://www.trefis.com/stock/lly/articles/640266/own-eli-lilly-its-supply-quiet-is-good-news/2026-12-30?.tsrc=rss
+  2026-12-30 07:05 ET  CVS         Yahoo Finance Mark Cuban Makes 10 Demands to Fix Healthcare and No. 1 Says Treat Insurance Giants Like AT&T: 'Break Them Up Fully'
+      https://finance.yahoo.com/healthcare/articles/mark-cuban-makes-10-demands-120550630.html?.tsrc=rss
+  2026-12-30 07:05 ET  CL          Yahoo Finance P&G's Rising Costs Are A Bigger Risk Than Demand
+      https://www.trefis.com/stock/pg/articles/640308/p-g-s-rising-costs-are-a-bigger-risk-than-demand/2026-12-30?.tsrc=rss
+  2026-12-30 06:38 ET  SPOT        Yahoo Finance 11 Big Funds Bought Spotify Last Quarter, While 15 Sold. Who’s Right?
+      https://www.tikr.com/blog/11-big-funds-bought-spotify-last-quarter-while-15-sold-whos-right?ref=yahoofinance&tlnk=yf-261230-h3v6x8mm&.tsrc=rss
+  2026-12-30 06:27 ET  CVS         Yahoo Finance CVS Health Targets Further Aetna Improvement, Pharmacy Growth in 2027
+      https://finance.yahoo.com/healthcare/articles/cvs-health-targets-further-aetna-112700882.html?.tsrc=rss
+  2026-12-30 05:51 ET  SPGI        Yahoo Finance DATAWATCH: Russia's services PMI falls to 48.9 in December
+      http://www.intellinews.com/datawatch-russias-services-pmi-falls-to-48-9-in-december/?.tsrc=rss
+  2026-12-30 05:27 ET  NKE         Yahoo Finance Nike vs. Procter & Gamble: Should Investors Bet on a Turnaround or Play It Safe in 2027?
+      https://www.fool.com/coverage/better-buy/2026/12/30/nike-vs-procter-and-gamble-should-investors-bet-on-a-turnaround-or-play-it-safe-in-2027/?.tsrc=rss
+  2026-12-30 04:15 ET  PEP         Yahoo Finance 1 Underrated Dividend Growth Stock Most Investors Overlook
+      tags: capital  https://www.fool.com/investing/2026/12/30/1-underrated-dividend-growth-stock-most-investors-overlook/?.tsrc=rss
+  2026-12-30 03:09 ET  NTNX        Yahoo Finance AI Infrastructure Stocks With Strong Balance Sheets As Rate Expectations Shift
+      tags: macro  https://finance.yahoo.com/technology/ai/articles/ai-infrastructure-stocks-strong-balance-080919985.html?.tsrc=rss
+  2026-12-30 02:41 ET  DUK         Yahoo Finance Zacks.com featured highlights include Ameren, Duke Energy, American Water and Altria
+      https://finance.yahoo.com/markets/stocks/articles/zacks-com-featured-highlights-ameren-074100305.html?.tsrc=rss
+  2026-12-30 01:48 ET  CB,TRV      Yahoo Finance The Zacks Analyst Blog Highlights Chubb, American International, The Travelers and AXIS Capital
+      https://finance.yahoo.com/markets/stocks/articles/zacks-analyst-blog-highlights-chubb-064800112.html?.tsrc=rss
+  2026-12-30 00:50 ET  NKE         Yahoo Finance 2 Consumer Stocks Down More Than 50% to Buy Now and Hold for the Next Decade
+      https://www.fool.com/investing/2026/12/30/2-consumer-stocks-down-more-than-50-to-buy-now-and-hold-for-the-next-decade/?.tsrc=rss
+  2026-12-30 00:38 ET  ACN         Yahoo Finance Citi’s 30% Vendor Savings Could Be “a Billion and a Half Dollars a Year.” Citigroup’s Margins Should Show It
+      tags: people  https://www.tikr.com/blog/citis-30-vendor-savings-could-be-a-billion-and-a-half-dollars-a-year-citigroups-margins-should-show-it?ref=yahoofinance&tlnk=yf-261230-x6wvvqcq&.tsrc=rss
+  2026-12-29 21:10 ET  CVS         Yahoo Finance Learn Why The Bull Case For McKesson Stock Could Change Following Fiscal 2027 Outlook
+      tags: deal  https://finance.yahoo.com/markets/stocks/articles/learn-why-bull-case-mckesson-021032127.html?.tsrc=rss
+  2026-12-29 20:46 ET  NWSA        SEC EDGAR     NEWS CORP filed a 8-K: other events
+      https://www.sec.gov/Archives/edgar/data/1564708/000156470826000291/0001564708-26-000291-index.htm
+  2026-12-29 20:29 ET  CL          Yahoo Finance Oil posts five-day losing streak after biggest U.S. inventory build since August
+      https://finance.yahoo.com/energy/articles/oil-falls-us-stockpile-build-012933343.html?.tsrc=rss
+  2026-12-29 19:44 ET  PCG         Yahoo Finance PG&E Mobilizes 4,000 Personnel for Powerful Winter Storm
+      https://finance.yahoo.com/energy/articles/pg-e-mobilizes-4-000-004400331.html?.tsrc=rss
+  2026-12-29 18:30 ET  UNP         Yahoo Finance Berkshire’s BNSF Could Add “Almost $600 Million a Year” Without a Single New Customer, per Kyle Grieve
+      tags: deal  https://www.tikr.com/blog/berkshires-bnsf-could-add-almost-600-million-a-year-without-a-single-new-customer-per-kyle-grieve?ref=yahoofinance&tlnk=yf-261229-r885mq62&.tsrc=rss
+  2026-12-29 18:18 ET  JNJ         Yahoo Finance Own Cooper Companies? You Own A Contact Lens Business
+      https://www.trefis.com/stock/coo/articles/639328/own-cooper-companies-you-own-a-contact-lens-business/2026-12-29?.tsrc=rss
+  2026-12-29 17:07 ET  SPGI        Yahoo Finance S&P Cotality Case-Shiller Index Reports Annual Gain in October 2026
+      tags: earnings  https://finance.yahoo.com/real-estate/articles/p-cotality-case-shiller-index-220700602.html?.tsrc=rss
+  2026-12-29 17:05 ET  AMGN        Yahoo Finance Is Amgen (AMGN) Reasonably Priced After Its $7.1B siRNA Deal?
+      tags: deal  https://finance.yahoo.com/markets/stocks/articles/amgen-amgn-reasonably-priced-7-220532446.html?.tsrc=rss
+  2026-12-29 16:52 ET  SPGI        Yahoo Finance A 65-Year-Old Invested $200 a Month in the S&P 500 for 40 Years, Starting in 1987. Dave Ramsey’s Math Says $2.5 Million. The Market Averaged 12% and He Still Came Up $1.1 Million Short
+      https://247wallst.com/investing/2026/12/29/a-65-year-old-invested-200-a-month-in-the-sp-500-for-40-years-starting-in-1987-dave-ramseys-math-says-2-5-million-the-market-averaged-12-and-he-still-came-up-1-1-million-short/?.tsrc=rss
+Checked 2026-12-31 16:28 ET. Headlines are leads, not facts; open the story before acting. Not financial advice.
