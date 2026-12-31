@@ -1,0 +1,7 @@
+facts: STM: no quarterly revenue or net income in the XBRL facts
+facts: JLHL: no quarterly revenue or net income in the XBRL facts
+facts: JBS: no quarterly revenue or net income in the XBRL facts
+facts: ALM: no quarterly revenue or net income in the XBRL facts
+facts: LI: no quarterly revenue or net income in the XBRL facts
+facts: VOD: no quarterly revenue or net income in the XBRL facts
+facts: ZGN: no quarterly revenue or net income in the XBRL facts

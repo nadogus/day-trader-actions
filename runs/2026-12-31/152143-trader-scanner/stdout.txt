@@ -1,0 +1,57 @@
+Daily scan, Thu 2026-12-31 15:21 ET, closes through 2026-12-30 (Yahoo spark, daily closes only).
+Fetched 5,895 of 5,895 charts. 687 passed the liquidity filter ($5+ and 1,000,000+ shares), 3 had under 30 days; 684 scanned.
+91 charts matched a setup: 33 20-day closing-high breakout, 40 bull flag, 7 reclaimed the 20-day average, 15 oversold (RSI under 30).
+Most traded first (price x volume):
+  SPCX      $151.00  RSI  56.1  bull flag
+  AMD       $473.05  RSI  50.1  bull flag
+  META      $705.19  RSI  56.9  bull flag
+  AVGO      $393.69  RSI  62.5  bull flag
+  PLTR      $212.92  RSI  70.7  20-day closing-high breakout, bull flag
+  PANW      $522.92  RSI  75.9  20-day closing-high breakout
+  CRWD      $272.10  RSI  63.9  20-day closing-high breakout
+  LITE      $620.41  RSI  49.4  bull flag
+  CSCO      $137.38  RSI  78.0  20-day closing-high breakout, bull flag
+  WDC       $352.82  RSI  54.7  bull flag
+  MRVL      $157.96  RSI  47.7  bull flag
+  RBRK      $164.62  RSI  74.7  20-day closing-high breakout
+  MRNA      $259.88  RSI  59.4  20-day closing-high breakout
+  STX       $606.58  RSI  55.1  bull flag
+  APP       $495.14  RSI  69.0  bull flag
+  SNOW      $306.89  RSI  58.5  20-day closing-high breakout
+  SHOP      $176.06  RSI  64.4  bull flag
+  NOW        $81.02  RSI  40.1  reclaimed the 20-day average
+  NET       $417.01  RSI  67.3  20-day closing-high breakout
+  ANET      $233.24  RSI  67.8  bull flag
+  BRK.B     $591.36  RSI  66.8  20-day closing-high breakout
+  OKTA      $254.05  RSI  69.8  20-day closing-high breakout
+  CRM       $152.95  RSI  24.9  oversold (RSI under 30)
+  FTNT      $214.82  RSI  77.7  20-day closing-high breakout
+  LSCC      $179.83  RSI  68.8  bull flag
+  BB         $14.46  RSI  78.4  20-day closing-high breakout
+  AAL        $12.37  RSI  49.7  reclaimed the 20-day average
+  S          $39.41  RSI  82.3  20-day closing-high breakout
+  ZS        $304.39  RSI  69.0  20-day closing-high breakout
+  ABT       $111.44  RSI  64.7  20-day closing-high breakout
+  RIVN       $12.73  RSI  53.0  bull flag
+  NTSK       $44.88  RSI  79.4  20-day closing-high breakout
+  AKAM      $125.32  RSI  73.5  20-day closing-high breakout
+  RBLX       $79.05  RSI  75.0  20-day closing-high breakout, bull flag
+  VST       $142.48  RSI  56.0  bull flag
+  FLEX       $85.99  RSI  57.2  bull flag
+  CPRT       $33.66  RSI  61.1  bull flag
+  MCHP       $65.90  RSI  54.0  bull flag
+  SAIL       $29.48  RSI  67.2  20-day closing-high breakout
+  LEN        $60.63  RSI  23.5  oversold (RSI under 30)
+  GEN        $34.86  RSI  71.8  20-day closing-high breakout
+  DFLI        $4.00  RSI  80.9  20-day closing-high breakout, reclaimed the 20-day average
+  STM        $44.28  RSI  50.5  bull flag
+  CLF        $13.66  RSI  64.8  bull flag
+  NRG       $106.74  RSI  58.1  bull flag
+  FIG        $13.89  RSI  28.4  oversold (RSI under 30)
+  ALK        $36.69  RSI  49.4  reclaimed the 20-day average
+  TENB       $62.28  RSI  71.6  20-day closing-high breakout
+  DT         $55.47  RSI  69.4  20-day closing-high breakout
+  NTNX       $52.41  RSI  55.2  20-day closing-high breakout
+  ... and 41 more in the watchlist (--show N for more).
+Wrote trader/watchlist.json (mode daily, 91 hits).
+A scan is a list of charts that match a rule, not a list of stocks to buy. Next: pick one chart, then /trader-news TICKER.
