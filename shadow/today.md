@@ -1,10 +1,10 @@
-## 2026-12-29 gölge takip (sanal, para yok)
+## 2026-12-30 gölge takip (sanal, para yok)
 
-Tarama sonucu: 109 hisse, işleme dönüşen: 77.
+Tarama sonucu: 88 hisse, işleme dönüşen: 78.
 
-- **Bugün, tüm sinyaller:** 77 işlem, 20 kazanç / 57 kayıp, toplam **-38.0R**
-- **Bugün, ilk 3 sinyal:** toplam **+2.8R** (ADP 1.246, BP -0.062, CAH 1.635)
-- **Başlangıçtan beri (26 gün):** 2610 işlem, kazanma %41, ortalama -0.13R, toplam -344.9R, en kötü düşüş -507.4R
+- **Bugün, tüm sinyaller:** 78 işlem, 7 kazanç / 71 kayıp, toplam **-68.6R**
+- **Bugün, ilk 3 sinyal:** toplam **-3.4R** (AAL -1.226, AKAM -1.067, ALAB -1.090)
+- **Başlangıçtan beri (27 gün):** 2688 işlem, kazanma %40, ortalama -0.15R, toplam -413.5R, en kötü düşüş -528.8R
 
 Ayrıntı: `results` dalı, `shadow/summary.md` ve `shadow/trades.csv`.
 1R = giriş ile stop arasındaki fark. Tek gün bir şey kanıtlamaz.
