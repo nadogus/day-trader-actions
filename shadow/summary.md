@@ -2,19 +2,19 @@
 
 Kural: orijinal ORB girişi, orijinal plan (stop = açılış aralığı ortası, hedef = 2R), 15:55'te kapanış. Liste 10:15'te çıktığı için ondan önce tetiklenenler 10:15 mumunun açılışından girilir (stop aynı, hedef yeni girişe göre 2R; fiyat o an stopun altındaysa işlem yok). Aynı mumda stop ve hedef = stop sayılır. Taraf başı maliyet %0.05. Riski gidiş-dönüş maliyetinden (veya 1 sentten) küçük olan işlem sayılmaz.
 
-Gün sayısı: 27. Toplam tarama sonucu: 2920, işleme dönüşen: 2688.
+Gün sayısı: 28. Toplam tarama sonucu: 2986, işleme dönüşen: 2741.
 
 ## Tüm sinyaller
 
 | İşlem | Kazanma oranı | Ortalama R | Toplam R | Ort. kazanç R | Ort. kayıp R | En kötü düşüş R |
 | --- | --- | --- | --- | --- | --- | --- |
-| 2688 | %40 | -0.15 | -413.5 | +1.03 | -0.94 | -528.8 |
+| 2741 | %39 | -0.17 | -474.9 | +1.03 | -0.95 | -590.2 |
 
 ## Her günün ilk 3 sinyali (gerçekçi senaryo)
 
 | İşlem | Kazanma oranı | Ortalama R | Toplam R | Ort. kazanç R | Ort. kayıp R | En kötü düşüş R |
 | --- | --- | --- | --- | --- | --- | --- |
-| 81 | %36 | -0.19 | -15.4 | +1.10 | -0.91 | -20.3 |
+| 84 | %35 | -0.23 | -19.5 | +1.10 | -0.94 | -22.4 |
 
 ## Günlük
 
@@ -47,6 +47,7 @@ Gün sayısı: 27. Toplam tarama sonucu: 2920, işleme dönüşen: 2688.
 | 2026-12-28 | 102 | -43.4 |
 | 2026-12-29 | 77 | -38.0 |
 | 2026-12-30 | 78 | -68.6 |
+| 2026-12-31 | 53 | -61.4 |
 
 1R = giriş ile stop arasındaki fark. +2R = riske edilenin iki katı kazanç.
 Bu bir geçmiş kaydıdır, tahmin değildir.
